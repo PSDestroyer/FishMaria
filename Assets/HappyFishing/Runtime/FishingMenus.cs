@@ -11,8 +11,7 @@ namespace HappyFishing
             Header("Shop", profile.coins.ToString("N0") + " coins");
             Choice rods = Button(new Rect(176, 187, 432, 346), "", () =>
             {
-                inspectedRod = profile.rod;
-                Show(Screen.Rods);
+                OpenRods(Screen.Shop);
             });
             Art(new Rect(32, 16, 368, 252), "rod1", parent: rods.transform);
             Label(new Rect(12, 275, 408, 54), "Fishing Rods", 36, Gold, parent: rods.transform, title: true);
@@ -45,24 +44,15 @@ namespace HappyFishing
             detailTitle = Label(new Rect(659, 180, 523, 60), "", 34, Gold, title: true);
             detailArtwork = Art(new Rect(687, 249, 167, 198), rods ? "rod0" : "bait0");
             detailBody = Label(new Rect(865, 244, 313, 200), "", 22, White, TextAnchor.MiddleLeft);
-            Choice action = Button(new Rect(680, 451, 481, 53), "", () => EquipmentAction(rods));
-            confirmLabel = Label(new Rect(6, 2, 469, 49), "", 23, White, parent: action.transform, title: true);
+            Rect actionBounds = new Rect(680, 451, 481, 53);
+            Transform actionFace = rods ? Button(actionBounds, "", () => EquipmentAction(true)).transform :
+                Panel(actionBounds, Gold).transform;
+            confirmLabel = Label(new Rect(6, 2, 469, 49), "", 23, rods ? White : Ink, parent: actionFace, title: true);
             shopStatus = Label(new Rect(91, 526, 1098, 36), notice ?? "", 21, Gold);
             if (!rods && baitReturn == Screen.Shop)
-                Button(new Rect(85, 570, 307, 60), "Change World", () =>
-                {
-                    int next = (inspectedBait / 6 + 1) % 4;
-                    inspectedBait = next * 6;
-                    Show(Screen.Bait);
-                });
-            Action leave = () =>
-            {
-                if (rods) Show(Screen.Shop);
-                else if (baitReturn == Screen.OutOfBait && profile.bait / 6 == world && profile.baitStock[profile.bait] > 0)
-                    Show(Screen.Cast);
-                else Show(baitReturn);
-            };
-            Button(new Rect(883, 570, 312, 60), "Confirm", leave);
+                Label(new Rect(85, 570, 307, 60), "X  Change World", 23, White);
+            Action leave = rods ? () => Show(rodReturn) : CloseBait;
+            if (rods) Button(new Rect(883, 570, 312, 60), "Confirm", leave);
             Focus(rods ? inspectedRod : inspectedBait % 6);
             PreviewEquipment(rods, rods ? inspectedRod : inspectedBait);
             Footer("A  Select    B  Back", leave: leave);
@@ -71,7 +61,7 @@ namespace HappyFishing
         private bool IsShopInGame => shopReturn == Screen.Pause || shopReturn == Screen.Cast ||
             (screen == Screen.Bait && baitReturn != Screen.Shop);
 
-        private void PreviewEquipment(bool rods, int index)
+        private void PreviewEquipment(bool rods, int index, int requestedPage = 0)
         {
             if (rods)
             {
@@ -90,13 +80,56 @@ namespace HappyFishing
                 int kind = index % 6;
                 detailTitle.text = FishingContent.Baits[baitWorld][kind];
                 SetArt(detailArtwork, new Rect(674, 260, 187, 174), "bait" + baitWorld, GridUv(kind, 3, 2));
-                string example = kind == 0 ? "Most local species" : kind == 5 ? "Master Fish and select species"
-                    : FishingContent.Species[baitWorld][kind % 3] + " and similar species";
-                detailBody.text = "Works for\n" + example + "\n\nRemaining   " + profile.baitStock[index] + "/10";
-                bool available = FishingContent.BaitAvailable(profile, index);
-                bool refill = CanEmergencyRefill(index);
-                confirmLabel.text = !available ? "Locked" : refill ? "Claim Emergency Bait" : profile.baitStock[index] == 0
-                    ? "Refill  •  " + FishingContent.BaitPrice(index) + " coins" : "Apply";
+                if (baitPreview)
+                {
+                    baitPreview.gameObject.SetActive(false);
+                    Destroy(baitPreview.gameObject);
+                }
+                baitPreview = Box(page, "Compatible fish", new Rect(855, 246, 328, 194));
+                DrawCompatibleBaitFish(index, requestedPage, new Rect(0, 53, 77, 66), 82, baitPreview);
+                Label(new Rect(0, 0, 328, 48), "Works for", 23, White, parent: baitPreview);
+                Label(new Rect(0, 122, 328, 34), BaitPageHint(), 19, White, parent: baitPreview);
+                detailBody.text = "";
+                Label(new Rect(0, 158, 328, 32), "Remaining   " + profile.baitStock[index] + "/10",
+                    20, White, parent: baitPreview);
+
+                confirmLabel.text = "A  " + BaitActionLabel(index);
+            }
+        }
+
+        private RectTransform baitPreview;
+
+        private string BaitPageHint() => $"L   {baitFishPage + 1} / {baitFishPages}   R";
+
+        private string BaitActionLabel(int bait)
+        {
+            if (!FishingContent.BaitAvailable(profile, bait)) return "Locked";
+            if (profile.baitStock[bait] == 0) return "Buy";
+            return profile.bait == bait ? "Confirm" : "Apply";
+        }
+
+        private void DrawCompatibleBaitFish(int bait, int requestedPage, Rect slot, float spacing, Transform parent)
+        {
+            const int perPage = 4;
+            int region = bait / 6;
+            int kind = bait % 6;
+            int speciesCount = FishingContent.Species[region].Length;
+            // Lead with the master on its bait and vary the first preview for Fish Bait and Bread.
+            int first = kind == 5 ? speciesCount - 1 : kind == 4 ? 4 : 0;
+            var compatible = new System.Collections.Generic.List<int>(speciesCount);
+            for (int offset = 0; offset < speciesCount; offset++)
+            {
+                int species = (first + offset) % speciesCount;
+                if (FishingContent.Compatible(bait, region, species)) compatible.Add(species);
+            }
+
+            baitFishPages = Mathf.Max(1, (compatible.Count + perPage - 1) / perPage);
+            baitFishPage = (requestedPage % baitFishPages + baitFishPages) % baitFishPages;
+            int start = baitFishPage * perPage;
+            for (int i = start; i < Mathf.Min(start + perPage, compatible.Count); i++)
+            {
+                Reveal(CatchIllustration(slot, region, compatible[i], parent), Vector2.right * 15);
+                slot.x += spacing;
             }
         }
 
@@ -114,6 +147,7 @@ namespace HappyFishing
             if (rods)
             {
                 int rod = inspectedRod;
+                if (profile.ownedRods[rod] && profile.rod == rod) { Show(rodReturn); return; }
                 if (!profile.ownedRods[rod])
                 {
                     if (!FishingContent.RodAvailable(profile, rod)) { shopStatus.text = "Progress further to unlock this rod."; return; }
@@ -136,12 +170,14 @@ namespace HappyFishing
                 profile.coins -= cost;
                 profile.baitStock[bait] = cost == 0 ? 3 : 10;
                 MarkDirty();
-                Show(Screen.Bait, "Bait refilled. Choose Apply to equip it.");
+                Show(Screen.Bait);
                 return;
             }
+            if (profile.bait == bait) { CloseBait(); return; }
             profile.bait = bait;
             MarkDirty();
             Show(Screen.Bait, FishingContent.Baits[bait / 6][bait % 6] + " equipped.");
+            if (figmaLive) Accent("check", new Rect(863, 534, 36, 36), Vector2.up * 4, .48f);
         }
 
         private void DrawCollection()
@@ -161,7 +197,7 @@ namespace HappyFishing
                     }
                 }, found ? Blue : Ink);
                 if (found)
-                    FishArt(new Rect(7, 5, 119, 99), inspectedWorld, i, card.transform);
+                    CatchIllustration(new Rect(7, 5, 119, 99), inspectedWorld, i, card.transform);
                 else
                     Label(new Rect(7, 3, 119, 99), "?", 63, Muted, parent: card.transform, title: true);
                 Label(new Rect(5, 105, 123, 46), found ? FishingContent.Species[inspectedWorld][i] : "???", 16,
@@ -189,7 +225,7 @@ namespace HappyFishing
             FishRecord record = profile.fish[inspectedWorld * 16 + inspectedFish];
             Panel(new Rect(78, 158, 504, 423), Ink);
             Label(new Rect(94, 178, 472, 64), FishingContent.Species[inspectedWorld][inspectedFish], 35, Gold, title: true);
-            FishArt(new Rect(118, 245, 424, 253), inspectedWorld, inspectedFish);
+            CatchIllustration(new Rect(118, 245, 424, 253), inspectedWorld, inspectedFish);
             Label(new Rect(94, 511, 472, 41), inspectedFish == 15 ? "Master Fish" : inspectedFish >= 9 ? "Rare" : "Common",
                 25, White, title: true);
 

@@ -114,12 +114,14 @@ namespace HappyFishing
 
         private void DrawFishing()
         {
-            Background(fishing: true, underwater: screen != Screen.Cast, dim: false);
+            if (screen == Screen.Waiting) DrawUnderwaterScene();
+            else Background(fishing: true, underwater: screen != Screen.Cast, dim: false);
             Hud();
             if (screen == Screen.Cast)
             {
                 Button(new Rect(926, 423, 282, 61), "Cast Line", Cast, fontSize: 30);
                 Button(new Rect(926, 502, 282, 53), "Choose Bait", () => OpenBait(Screen.Cast));
+                Button(new Rect(926, 352, 282, 53), "Fishing Rod", () => OpenRods(Screen.Cast));
                 Footer("A  Select    B  Level Select    +  Pause", Progress.caught + " / " + FishingContent.CatchGoal(level) + " fish",
                     ReturnToLevels);
                 return;
@@ -128,7 +130,7 @@ namespace HappyFishing
             {
                 Panel(new Rect(352, 380, 576, 181), Ink);
                 Label(new Rect(365, 389, 550, 68), "Waiting for a bite…", 37, Gold, title: true);
-                Art(new Rect(589, 457, 102, 95), "hud-icons", GridUv(0, 5, 1));
+                UpdateFigmaWaiting();
                 Footer("+  Pause");
                 return;
             }
@@ -164,6 +166,11 @@ namespace HappyFishing
                 markerBounds.x += 204f + meterWidth * indicator - 532.5f;
                 Place(zone, zoneBounds);
                 Place(marker, markerBounds);
+                if (strikePrompt)
+                {
+                    strikePrompt.enabled = InsideZone;
+                    Place(strikePrompt.rectTransform, new Rect(204f + meterWidth * target - 28, 485, 56, 56));
+                }
                 if (timeFill)
                     Place(timeFill, new Rect(390, 523, 500 * Mathf.Clamp01(fraction), 12));
                 return;
@@ -181,8 +188,7 @@ namespace HappyFishing
             Panel(new Rect(193, 116, 894, 474), Ink);
             Label(new Rect(210, 137, 860, 79), IsMaster ? "Master Fish Caught!" : "Nice Catch!", 57, Gold, title: true);
             Rect fishBounds = new Rect(240, 223, 393, 267);
-            if (world == 1) RiverCatchArt(fishBounds);
-            else FishArt(fishBounds, world, species);
+            CatchIllustration(fishBounds, world, species);
             Label(new Rect(637, 231, 400, 82), FishingContent.Species[world][species], 38, White, title: true);
             Label(new Rect(637, 321, 400, 108),
                 "Weight   " + weight.ToString("0.0") + " kg\nValue   " + value + " coins\n" + (IsMaster ? "Master Fish" : species >= 9 ? "Rare" : "Common"),
@@ -249,12 +255,12 @@ namespace HappyFishing
             Footer("A  Continue");
         }
 
-        private void DrawResultUnlockIcon(Rect bounds, Transform parent)
+        private RawImage DrawResultUnlockIcon(Rect bounds, Transform parent)
         {
             if (level + 1 < FishingContent.Baits[world].Length)
-                Art(bounds, "bait" + world, BaitIconUv(level + 1), parent);
+                return Art(bounds, "bait" + world, BaitIconUv(level + 1), parent);
             else
-                FishArt(bounds, world, 15, parent);
+                return CatchIllustration(bounds, world, 15, parent);
         }
 
         private void DrawUnlock()

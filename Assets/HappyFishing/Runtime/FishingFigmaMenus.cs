@@ -19,8 +19,7 @@ namespace HappyFishing
                     FigmaWhite, outline: true);
                 DrawFigmaShopCard(175, "Fishing Rods", "rod2", null, () =>
                 {
-                    inspectedRod = profile.rod;
-                    Show(Screen.Rods);
+                    OpenRods(Screen.Shop);
                 });
                 DrawFigmaShopCard(665, "Bait", "bait" + (profile.bait / 6), BaitIconUv(profile.bait % 6),
                     () => OpenBait(Screen.Shop));
@@ -56,9 +55,7 @@ namespace HappyFishing
         {
             FigmaArt("light-panel", new Rect(x, 220, 440, 360), figmaLive);
             Art(new Rect(x + 44, 234, 352, 247), key, uv, figmaLive);
-            FigmaArt("button-blue", new Rect(x + 62, 489, 315, 56), figmaLive);
-            FigmaText(x + 63, 490, 313, 54, title, 32, "Nunito-ExtraBold", FigmaWhite, outline: true);
-            FigmaChoice(x + 62, 489, 315, 56, select);
+            FigmaAction(new Rect(x + 62, 489, 315, 56), title, select);
         }
 
         private void FigmaSettings()
@@ -69,8 +66,8 @@ namespace HappyFishing
             AddFigmaSetting(new Rect(699, 355, 298, 42), _ => draftEasy = !draftEasy);
             AddFigmaSetting(new Rect(699, 500, 298, 42), _ => draftHints = !draftHints);
             back = () => Show(settingsReturn);
-            FigmaChoice(312, 576, 315, 69, back);
-            FigmaChoice(755, 575, 315, 70, ApplySettings);
+            FigmaAction(new Rect(312, 576, 315, 69), "Back", back, "Figma/controller-b");
+            FigmaAction(new Rect(755, 575, 315, 70), "Apply", ApplySettings, "Figma/action-a");
             DrawFigmaSettingValues();
         }
 
@@ -150,7 +147,7 @@ namespace HappyFishing
                 }
                 FigmaChoice(x, 185, 174, 259, () => EquipmentAction(true), () => DrawFigmaRodDetails(index));
             }
-            back = () => Show(Screen.Shop);
+            back = () => Show(rodReturn);
             FigmaChoice(21, 662, 145, 40, back, showFocus: false);
             FigmaChoice(1117, 662, 146, 42, back, showFocus: false);
             Focus(inspectedRod);
@@ -161,7 +158,7 @@ namespace HappyFishing
         {
             inspectedRod = rod;
             RefreshFigmaLive();
-            Art(new Rect(269, 487, 82, 109), "rod" + rod, parent: figmaLive);
+            Reveal(Art(new Rect(269, 487, 82, 109), "rod" + rod, parent: figmaLive), Vector2.zero, .25f, 4);
             foreach (string key in new[] { "rod-power", "rod-control", "rod-durability" })
             {
                 Rect bar = figmaLayers[key].Bounds;
@@ -192,29 +189,11 @@ namespace HappyFishing
                 if (!FishingContent.BaitAvailable(profile, candidate))
                     icon.color = new Color32(142, 162, 179, 255);
 
-                Choice card = FigmaChoice(x, y, 174, 152, () =>
-                {
-                    DrawFigmaBaitDetails(candidate);
-                    Focus(baitCards.Length);
-                    PaintFocus(false);
-                }, () => DrawFigmaBaitDetails(candidate), showFocus: false);
+                Choice card = FigmaChoice(x, y, 174, 152, () => EquipmentAction(false),
+                    () => DrawFigmaBaitDetails(candidate), showFocus: false);
                 card.pointerOnly = false;
             }
-            FigmaChoice(861, 530, 234, 49, () => EquipmentAction(false));
-            if (baitReturn == Screen.Shop)
-                FigmaChoice(374, 546, 150, 47, () =>
-                {
-                    inspectedBait = ((inspectedBait / 6 + 1) % 4) * 6;
-                    Show(Screen.Bait);
-                });
-            back = () =>
-            {
-                if (baitReturn == Screen.OutOfBait && profile.bait / 6 == world && profile.baitStock[profile.bait] > 0)
-                    Show(Screen.Cast);
-                else Show(baitReturn);
-            };
-            FigmaChoice(1117, 662, 146, 42, back);
-            FigmaChoice(21, 662, 145, 40, back, showFocus: false);
+            back = CloseBait;
             Focus(inspectedBait % 6);
             DrawFigmaBaitDetails(inspectedBait);
         }
@@ -234,66 +213,45 @@ namespace HappyFishing
             }
         }
 
-        private void DrawFigmaBaitDetails(int bait)
+        private int baitFishPage;
+        private int baitFishPages;
+
+        private void DrawFigmaBaitDetails(int bait, int requestedPage = 0)
         {
             inspectedBait = bait;
             RefreshFigmaLive();
             int baitWorld = bait / 6;
             int kind = bait % 6;
             SetBaitCardSelection(kind);
-            DrawCleanBaitIcon(new Rect(906, 156, 86, 86), baitWorld, kind, figmaLive);
-            Text baitName = FigmaText(753, 178, 149, 54, FishingContent.Baits[baitWorld][kind], 38,
-                "Nunito-Bold", align: TextAnchor.MiddleLeft);
-            baitName.resizeTextForBestFit = true;
-            baitName.resizeTextMinSize = 19;
-            baitName.resizeTextMaxSize = 38;
+            DrawCleanBaitIcon(new Rect(752, 158, 81, 78), baitWorld, kind, figmaLive);
+            Text baitName = FigmaText(842, 162, 344, 66, FishingContent.Baits[baitWorld][kind], 34,
+                "Nunito-ExtraBold", align: TextAnchor.MiddleLeft);
+            while (baitName.preferredWidth > 344 && baitName.fontSize > 18) baitName.fontSize--;
+            if (baitReturn == Screen.Shop)
+                FigmaText(170, 545, 515, 44, "X   " + FishingContent.Worlds[baitWorld] + " World   ›", 24,
+                    "Nunito-ExtraBold", FigmaWhite);
             FigmaText(854, 249, 320, 47, kind == 0 ? (baitWorld == 0 ? "Great for small lake fish." : "Great for local fish.") :
                 kind == 5 ? "Attracts the Master Fish." : "Attracts select species.", 23, "Nunito-Medium");
-            int slot = 0;
-            // Fish Bait and Bread share a catch pool. Preview different examples from that pool.
-            int startSpecies = kind == 4 ? 4 : kind == 5 ? 15 : 0;
-            for (int offset = 0; offset < 16 && slot < 4; offset++)
+            DrawCompatibleBaitFish(bait, requestedPage, new Rect(760, 363, 98, 71), 108, figmaLive);
+            if (baitFishPages > 1)
             {
-                int species = (startSpecies + offset) % 16;
-                if (!FishingContent.Compatible(bait, baitWorld, species)) continue;
-                Rect bounds = new Rect(760 + slot++ * 108, 363, 98, 71);
-                DrawBaitPreviewFish(bounds, baitWorld, species);
+                ShoulderHint(1001, "L");
+                FigmaText(1040, 313, 88, 35, $"{baitFishPage + 1} / {baitFishPages}", 22, "Nunito-ExtraBold");
+                ShoulderHint(1130, "R");
             }
-            DrawCleanBaitIcon(new Rect(773, 468, 47, 46), baitWorld, kind, figmaLive);
+            Reveal(DrawCleanBaitIcon(new Rect(773, 468, 47, 46), baitWorld, kind, figmaLive), Vector2.up * 6);
             FigmaText(818, 472, 82, 43, profile.baitStock[bait] + "/10", 30, "Baloo2-ExtraBold", FigmaWhite);
             int cost = CanEmergencyRefill(bait) ? 0 : FishingContent.BaitPrice(bait);
             FigmaText(1058, 475, 75, 34, cost.ToString(), 32, "Baloo2-ExtraBold", FigmaWhite);
-            string action = !FishingContent.BaitAvailable(profile, bait) ? "Locked" : profile.baitStock[bait] > 0 ? "Apply" :
-                cost == 0 ? "Claim Bait" : "Refill";
-            FigmaText(920, 530, 164, 49, action, 36, "Nunito-ExtraBold");
+            FigmaText(920, 530, 164, 49, BaitActionLabel(bait), 32, "Nunito-ExtraBold");
             shopStatus = FigmaText(206, 625, 865, 32, notice ?? "", 24, "Nunito-ExtraBold", FigmaWhite, outline: true);
         }
 
-        private void DrawBaitPreviewFish(Rect bounds, int fishWorld, int species)
+        private void ShoulderHint(float x, string letter)
         {
-            string key = "collection-fish-" + species;
-            if (fishWorld == 0 && species != 6 && species != 9 && figmaLayers.ContainsKey(key))
-            {
-                Art(bounds, "Figma/" + key, parent: figmaLive);
-                return;
-            }
-            int atlasIndex = CollectionFishAtlasIndex(fishWorld, species);
-            Rect crop = GridUv(atlasIndex, 5, 2);
-            Vector2Int row = BaitFishRows[fishWorld * 2 + atlasIndex / 5];
-            const float sheetHeight = 1086f;
-            crop.y = 1 - row.y / sheetHeight;
-            crop.height = (row.y - row.x) / sheetHeight;
-            Art(bounds, FishSheets[fishWorld], crop, figmaLive);
+            FigmaArt("light-panel", new Rect(x, 317, 39, 26), figmaLive);
+            FigmaText(x, 314, 39, 32, letter, 20, "Nunito-ExtraBold");
         }
-
-        // Vertical artwork bounds inside the original 1086 px fish sheets, top then bottom row.
-        private static readonly Vector2Int[] BaitFishRows =
-        {
-            new Vector2Int(207, 451), new Vector2Int(592, 821),
-            new Vector2Int(270, 476), new Vector2Int(603, 822),
-            new Vector2Int(245, 465), new Vector2Int(588, 828),
-            new Vector2Int(221, 479), new Vector2Int(579, 896)
-        };
 
         private static Rect BaitIconUv(int index)
         {
@@ -320,9 +278,19 @@ namespace HappyFishing
                 string tileKey = found ? "fish-tile" : "fish-locked";
                 Rect tileBounds = CollectionTileBounds(tileKey, x, y);
                 RawImage plate = FigmaArt(tileKey, tileBounds);
-                DrawCollectionFish(index, x, y, found);
-                FigmaText(x + 10, y + 139, 194, 35, found ? FishingContent.Species[inspectedWorld][index] : "???",
+                var illustration = DrawCollectionFish(index, x, y, found);
+                var record = profile.fish[inspectedWorld * 16 + index];
+                if (found && record.showDiscovery)
+                {
+                    record.showDiscovery = false;
+                    MarkDirty();
+                    Reveal(illustration, Vector2.down * 18, .36f);
+                    WaterDrops(x + 107, y + 108, page);
+                }
+                Text name = FigmaText(x + 10, y + 139, 194, 35, found ? FishingContent.Species[inspectedWorld][index] : "???",
                     25, "Nunito-ExtraBold", parent: page);
+                while (name.fontSize > 1 && name.preferredWidth > name.rectTransform.rect.width)
+                    name.fontSize--;
                 Choice choice = FigmaChoice(x, y, 214, 179, () => SelectFigmaFish(index), () => inspectedFish = index, showFocus: !found);
                 choice.pointerOnly = false;
                 if (found)
@@ -379,25 +347,13 @@ namespace HappyFishing
             return bounds;
         }
 
-        private void DrawCollectionFish(int species, int x, int y, bool found)
+        private RawImage DrawCollectionFish(int species, int x, int y, bool found)
         {
-            string key = "collection-fish-" + species;
-            if (inspectedWorld == 0 && figmaLayers.TryGetValue(key, out FigmaLayer layer) &&
-                (found != (species == 6 || species == 9)))
-            {
-                Rect position = layer.Bounds;
-                position.position += new Vector2(x, y);
-                FigmaArt(key, position);
-                return;
-            }
-            int atlasIndex = CollectionFishAtlasIndex(inspectedWorld, species);
-            RawImage art = Art(new Rect(x + 13, y + 8, 188, 130), FishSheets[inspectedWorld], GridUv(atlasIndex, 5, 2));
+            Rect bounds = new Rect(x + 13, y + 8, 188, 130);
+            RawImage art = CatchIllustration(bounds, inspectedWorld, species);
             if (!found) art.color = new Color32(21, 26, 31, 255);
+            return art;
         }
-
-        private static int CollectionFishAtlasIndex(int fishWorld, int species) =>
-            fishWorld == 0 && species < 10 ? (species switch { 6 => 8, 7 => 6, 8 => 7, _ => species }) :
-            FishArtIndex(fishWorld, species);
 
         private void SelectFigmaFish(int index)
         {
@@ -409,8 +365,7 @@ namespace HappyFishing
         private void FigmaFish()
         {
             FishRecord record = profile.fish[inspectedWorld * 16 + inspectedFish];
-            if (inspectedWorld == 0 && inspectedFish == 0) FigmaArt("native-detail-roach", parent: figmaLive);
-            else FeaturedFigmaFish(new Rect(121, 184, 377, 234), inspectedWorld, inspectedFish, .18286f, .62f);
+            CatchIllustration(new Rect(121, 184, 377, 234), inspectedWorld, inspectedFish, figmaLive);
             FigmaWorldIcon(new Rect(924, 84, 59, 58), inspectedWorld);
             FigmaText(982, 79, 158, 68, FishingContent.Worlds[inspectedWorld], 34, "Nunito-ExtraBold", FigmaWhite);
             FigmaText(122, 426, 374, 60, FishingContent.Species[inspectedWorld][inspectedFish], 38, "Baloo2-Bold");
@@ -423,16 +378,21 @@ namespace HappyFishing
             for (int i = 0; i < values.Length; i++)
                 FigmaText(955, 175 + i * 65, 196, 42, values[i], 29, "Nunito-ExtraBold");
             if (record.stored > 0)
-                FigmaChoice(676, 543, 401, 70, () =>
+                FigmaAction(new Rect(676, 543, 401, 70), "Sell Stored Fish", () =>
                 {
                     record.stored--;
                     profile.coins += FishingContent.FishValue(inspectedWorld, inspectedFish, min);
                     MarkDirty();
                     Show(Screen.Fish);
                 });
+            else
+            {
+                FigmaArt("button-blue", new Rect(676, 543, 401, 70), figmaLive);
+                FigmaText(676, 543, 401, 70, "Sell Stored Fish", 30, color: FigmaWhite);
+            }
             back = () => { collectionPage = inspectedFish / 10; Show(Screen.Collection); };
-            FigmaChoice(76, 560, 223, 55, () => MoveFigmaFish(-1));
-            FigmaChoice(336, 560, 223, 55, () => MoveFigmaFish(1));
+            FigmaAction(new Rect(76, 560, 223, 55), "‹  Previous", () => MoveFigmaFish(-1), fontSize: 25);
+            FigmaAction(new Rect(336, 560, 223, 55), "Next Fish  ›", () => MoveFigmaFish(1), fontSize: 25);
             FigmaChoice(21, 662, 145, 40, back, showFocus: false);
         }
 

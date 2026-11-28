@@ -18,10 +18,7 @@ namespace HappyFishing
         private static readonly Color Red = new Color32(251, 84, 76, 255);
         private static readonly Color Wash = new Color32(6, 31, 57, 105);
         private static readonly Rect ArtFull = new Rect(0, 0, 1, 1);
-        private static readonly string[] WorldArt = { "", "ocean", "river", "sea" };
-        private static readonly int[] OtherLakeArt = { 0, 2, 3, 4, 7 };
-        private static readonly int[] OceanFishArt = { 0, 3, 1, 2, 4, 4, 5, 6, 4, 9, 8, 5, 6, 7, 9 };
-        private static readonly string[] FishSheets = { "fishsheet3", "fishsheet2", "fishsheet1", "fishsheet0" };
+        private static readonly string[] LocationRegions = { "", "river", "sea", "ocean" };
 
         private sealed class Choice
         {
@@ -139,7 +136,7 @@ namespace HappyFishing
             Keyboard keyboard = Keyboard.current;
             // On a Nintendo layout, A is the east button and B is south.
             bool accept = (pad?.buttonEast.wasPressedThisFrame ?? false) ||
-                (keyboard?.enterKey.wasPressedThisFrame ?? false) || (keyboard?.spaceKey.wasPressedThisFrame ?? false);
+                (keyboard?.enterKey.wasPressedThisFrame ?? false) || (screen != Screen.Bait && (keyboard?.spaceKey.wasPressedThisFrame ?? false));
             bool cancel = (pad?.buttonSouth.wasPressedThisFrame ?? false) || (keyboard?.escapeKey.wasPressedThisFrame ?? false);
             bool pause = (pad?.startButton.wasPressedThisFrame ?? false) || (keyboard?.pKey.wasPressedThisFrame ?? false);
             if (pause)
@@ -149,7 +146,25 @@ namespace HappyFishing
                 return;
             }
             if (cancel && back != null) { back(); return; }
-            Vector2 direction = pad?.dpad.ReadValue() ?? Vector2.zero;
+            if (screen == Screen.Bait && baitReturn == Screen.Shop &&
+                ((pad?.buttonNorth.wasPressedThisFrame ?? false) || (keyboard?.xKey.wasPressedThisFrame ?? false)))
+            {
+                NextBaitWorld();
+                return;
+            }
+            if (screen == Screen.Bait && baitFishPages > 1)
+            {
+                bool previous = (pad?.leftShoulder.wasPressedThisFrame ?? false) || (keyboard?.qKey.wasPressedThisFrame ?? false);
+                bool next = (pad?.rightShoulder.wasPressedThisFrame ?? false) || (keyboard?.eKey.wasPressedThisFrame ?? false);
+                if (previous != next)
+                {
+                    int requestedPage = baitFishPage + (next ? 1 : -1);
+                    if (figmaLive) DrawFigmaBaitDetails(inspectedBait, requestedPage);
+                    else PreviewEquipment(false, inspectedBait, requestedPage);
+                    return;
+                }
+            }
+            Vector2 direction = screen == Screen.Bait ? Vector2.zero : pad?.dpad.ReadValue() ?? Vector2.zero;
             if (direction.sqrMagnitude < .1f) direction = pad?.leftStick.ReadValue() ?? Vector2.zero;
             if (keyboard != null)
                 direction += new Vector2(
@@ -168,7 +183,7 @@ namespace HappyFishing
             lastDirection = digital;
 
             Mouse mouse = Mouse.current;
-            if (mouse != null && (mouse.delta.ReadValue().sqrMagnitude > .1f || mouse.leftButton.wasPressedThisFrame))
+            if (screen != Screen.Bait && mouse != null && (mouse.delta.ReadValue().sqrMagnitude > .1f || mouse.leftButton.wasPressedThisFrame))
             {
                 Vector2 pointer = mouse.position.ReadValue();
                 for (int i = 0; i < choices.Count; i++)
@@ -179,7 +194,7 @@ namespace HappyFishing
                     break;
                 }
             }
-            if (!accept) return;
+            if (!accept || screen == Screen.Waiting) return;
             PlayCue(0);
             if (screen == Screen.Hook) Strike();
             else if (choices.Count > 0) choices[focus].pick?.Invoke();
@@ -235,7 +250,9 @@ namespace HappyFishing
                 }
                 choice.outline.effectColor = selected ? Gold : new Color32(39, 125, 164, 220);
                 choice.outline.effectDistance = selected ? new Vector2(3, -3) : new Vector2(1, -1);
-                choice.face.color = selected ? Color.Lerp(choice.color, Sky, .22f) : choice.color;
+                choice.face.color = selected ? Gold : Blue;
+                Text caption = choice.face.GetComponentInChildren<Text>();
+                if (caption) caption.color = selected ? Ink : White;
             }
             if (preview && choices.Count > 0) choices[focus].preview?.Invoke();
         }
@@ -351,59 +368,50 @@ namespace HappyFishing
             Rect fill = new Rect(0, 0, 1280, 720);
             if (underwater) Art(fill, "underwater", preserveAspect: false);
             else if (!fishing) Art(fill, "title", preserveAspect: false);
-            else LocationArt(fill, world, level);
+            else DrawFishingLocation(world, level);
             if (dim) Panel(fill, Wash);
+        }
+
+        private void DrawFishingLocation(int locationWorld, int locationLevel)
+        {
+            LocationArt(new Rect(0, 0, 1280, 720), locationWorld, locationLevel);
+            // The six transparent illustrations share a bottom edge and a common float position.
+            const float scale = 1280f / 960f;
+            Art(new Rect(0, 50 * scale, 650 * scale, 490 * scale),
+                "Equipped/held-rod-" + profile.rod, preserveAspect: false);
         }
 
         private RawImage LocationArt(Rect rect, int locationWorld, int locationLevel, Transform parent = null, bool preview = false)
         {
-            if (locationWorld == 1)
-            {
-                const float aspect = 16f / 9f;
-                float width = Mathf.Min(1f, rect.width / rect.height / aspect);
-                float height = Mathf.Min(1f, rect.height / rect.width * aspect);
-                Rect crop = new Rect((1f - width) * .5f, (1f - height) * .5f, width, height);
-                int number = locationLevel + 1;
-                string key = preview ? "river-preview-" + number :
-                    locationLevel == 0 ? "river-location" : "river-location-" + number;
-                return Art(rect, key, crop, parent, false);
-            }
+            if (locationWorld == 0)
+                return Art(rect, "spot" + (locationLevel + 1), parent: parent, preserveAspect: false);
 
-            return locationWorld switch
-            {
-                0 => Art(rect, "spot" + (locationLevel + 1), parent: parent, preserveAspect: false),
-                _ => Art(rect, WorldArt[locationWorld], GridUv(locationLevel, 3, 2, .022f), parent, false)
-            };
+            const float aspect = 16f / 9f;
+            float width = Mathf.Min(1f, rect.width / rect.height / aspect);
+            float height = Mathf.Min(1f, rect.height / rect.width * aspect);
+            Rect crop = new Rect((1f - width) * .5f, (1f - height) * .5f, width, height);
+            int number = locationLevel + 1;
+            string region = LocationRegions[locationWorld];
+            string key = region + (preview ? "-preview-" : "-location-") + number;
+            if (!preview && locationWorld == 1 && locationLevel == 0)
+                key = "river-location";
+            return Art(rect, key, crop, parent, false);
         }
 
         private void WorldIcon(Rect rect, int index, Transform parent = null) =>
             Art(rect, "worlds", GridUv(index, 4, 1), parent);
 
-        private void RiverCatchArt(Rect bounds, Transform parent = null) =>
-            Art(bounds, "RiverCatch/river-catch-" + species, parent: parent);
-
-        private void SetFishArt(RawImage art, Rect rect, int fishWorld, int fishSpecies)
+        private RawImage CatchIllustration(Rect bounds, int fishWorld, int fishSpecies, Transform parent = null)
         {
-            if (fishWorld == 0 && fishSpecies < 10)
-                SetArt(art, rect, FishingContent.LakeSpeciesArt(fishSpecies), ArtFull);
-            else
-                SetArt(art, rect, FishSheets[fishWorld], GridUv(FishArtIndex(fishWorld, fishSpecies), 5, 2));
-        }
-
-        private static int FishArtIndex(int fishWorld, int fishSpecies)
-        {
-            if (fishSpecies == 15) return 9;
-            if (fishWorld == 0) return OtherLakeArt[fishSpecies - 10];
-            if (fishWorld == 3) return OceanFishArt[fishSpecies];
-            return fishSpecies % 10;
-        }
-
-        private RawImage FishArt(Rect rect, int fishWorld, int fishSpecies, Transform parent = null)
-        {
-            RawImage art = Box(parent ?? page, "Fish illustration", rect).gameObject.AddComponent<RawImage>();
-            art.raycastTarget = false;
-            SetFishArt(art, rect, fishWorld, fishSpecies);
-            return art;
+            if (fishWorld == 0) return Art(bounds, FishingContent.LakeSpeciesArt(fishSpecies), parent: parent);
+            string prefix = fishWorld switch
+            {
+                1 => "RiverCatch/river-catch-",
+                2 => "SeaCatch/sea-catch-",
+                3 => "OceanCatch/ocean-catch-",
+                _ => throw new ArgumentOutOfRangeException(nameof(fishWorld))
+            };
+            return Art(bounds, prefix + fishSpecies, parent: parent);
         }
 
         private void Header(string title, string subtitle = null)

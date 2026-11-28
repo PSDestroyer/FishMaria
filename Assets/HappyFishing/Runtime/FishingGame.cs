@@ -21,6 +21,7 @@ namespace HappyFishing
         private Screen pausedScreen;
         private Screen shopReturn;
         private Screen baitReturn;
+        private Screen rodReturn;
         private Screen settingsReturn;
         private Screen collectionReturn;
         private int world;
@@ -175,15 +176,38 @@ namespace HappyFishing
             profile.selectedWorld = world;
             if (profile.bait / 6 != world) profile.bait = world * 6;
             MarkDirty();
-            if (CompleteLevelIfReady()) return;
-            if (profile.rod < FishingContent.RequiredRod(world))
-                OpenShop(Screen.Cast, FishingContent.Rods[FishingContent.RequiredRod(world)] + " recommended for this world.");
-            else
-                Show(Screen.Cast);
+            if (!CheckFishingGear()) return;
+            if (!CompleteLevelIfReady()) Show(Screen.Cast);
+        }
+
+        private bool CheckFishingGear()
+        {
+            int rod = FishingContent.RequiredRod(world, level);
+            if (profile.rod < rod || !profile.ownedRods[profile.rod])
+            {
+                rodReturn = Screen.Cast;
+                inspectedRod = rod;
+                string action = profile.ownedRods[rod] ? "Equip" : "Buy";
+                Show(Screen.Rods, $"{action} the {FishingContent.Rods[rod]} to fish at {CurrentLocation}.");
+                return false;
+            }
+
+            const int marlinBait = 23;
+            if (world == 3 && level == 5 && profile.Discovered(world) >= 15 &&
+                (profile.bait != marlinBait || profile.baitStock[marlinBait] == 0))
+            {
+                baitReturn = Screen.Cast;
+                inspectedBait = marlinBait;
+                string action = profile.baitStock[marlinBait] == 0 ? "Refill" : "Equip";
+                Show(Screen.Bait, $"{action} Marlin Bait to fish for the Abyssal Marlin.");
+                return false;
+            }
+            return true;
         }
 
         private void Cast()
         {
+            if (!CheckFishingGear()) return;
             if (profile.bait / 6 != world || profile.baitStock[profile.bait] <= 0)
             {
                 Show(Screen.OutOfBait);
@@ -331,6 +355,7 @@ namespace HappyFishing
                 if (!fish.discovered)
                 {
                     fish.discovered = true;
+                    fish.showDiscovery = true;
                     Progress.newSpecies++;
                 }
                 fish.stored++;
@@ -350,6 +375,7 @@ namespace HappyFishing
             if (Progress.complete || FishingContent.CompletedObjectives(Progress, world, level) != LevelObjectives.All)
                 return false;
             Progress.complete = true;
+            if (level < 5) profile.levels[world * 6 + level + 1].showUnlock = true;
             int reward = FishingContent.Reward(world, level);
             profile.coins += reward;
             Progress.coins += reward;
@@ -395,10 +421,29 @@ namespace HappyFishing
             Show(Screen.Shop, message);
         }
 
+        private void OpenRods(Screen origin)
+        {
+            rodReturn = origin;
+            inspectedRod = profile.rod;
+            Show(Screen.Rods);
+        }
+
+        private void CloseBait()
+        {
+            bool ready = profile.bait / 6 == world && profile.baitStock[profile.bait] > 0;
+            Show(baitReturn == Screen.OutOfBait && ready ? Screen.Cast : baitReturn);
+        }
+
+        private void NextBaitWorld()
+        {
+            inspectedBait = (inspectedBait / 6 + 1) % 4 * 6;
+            Show(Screen.Bait);
+        }
+
         private void OpenBait(Screen origin)
         {
             baitReturn = origin;
-            inspectedBait = origin == Screen.OutOfBait || origin == Screen.Cast ? world * 6 : profile.bait;
+            inspectedBait = origin != Screen.Shop && profile.bait / 6 != world ? world * 6 : profile.bait;
             Show(Screen.Bait);
         }
 

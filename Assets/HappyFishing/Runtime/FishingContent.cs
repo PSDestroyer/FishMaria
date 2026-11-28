@@ -47,6 +47,7 @@ namespace HappyFishing
     public sealed class FishRecord
     {
         public bool discovered;
+        public bool showDiscovery;
         public int caught;
         public int stored;
         public float best;
@@ -56,6 +57,7 @@ namespace HappyFishing
     public sealed class LevelRecord
     {
         public bool complete;
+        public bool showUnlock;
         public int caught;
         public int newSpecies;
         public float best;
@@ -107,10 +109,9 @@ namespace HappyFishing
         public static readonly string[] Rods =
             { "Starter Rod", "Lake Pro Rod", "River Master Rod", "Sea Explorer Rod", "Ocean Pro Rod", "Legendary Rod" };
         public static readonly int[] Capacity = { 10, 35, 80, 120, 250, 450 };
-        public static readonly int[] RodPrices = { 0, 600, 2000, 5000, 10000, 18000 };
-        private static readonly int[] LakeFishArt = { 9, 8, 7, 6, 5, 4, 1, 3, 2, 0 };
-        private static readonly int[] RodLevels = { 0, 4, 10, 16, 21, 23 };
-        private static readonly int[] MinimumGear = { 0, 1, 2, 3 };
+        public static readonly int[] RodPrices = { 0, 600, 1800, 4200, 5400, 7000 };
+        private static readonly int[] LakeFishArt = { 9, 8, 7, 6, 5, 4, 1, 3, 2, 0, 10, 11, 12, 13, 14, 15 };
+        private static readonly int[] RodLevels = { 0, 6, 12, 18, 21, 23 };
         private static readonly float[] WeightScale = { 1f, 3.6f, 8.3f, 12.5f };
 
         public static bool RodAvailable(FishingProfile profile, int rod) =>
@@ -121,7 +122,8 @@ namespace HappyFishing
         public static int CatchGoal(int level) => 8 + level;
         public static int DiscoveryGoal(int level) => level == 5 ? 1 : 2;
         public static int Reward(int world, int level) => (120 + 100 * level) * (1 << world);
-        public static float WeightGoal(int world, int level) => (3.5f + .6f * level) * WeightScale[world];
+        public static float WeightGoal(int world, int level) => world == 3 && level == 5
+            ? 250f : (3.5f + .6f * level) * WeightScale[world];
         public static LevelObjectives CompletedObjectives(LevelRecord record, int world, int level)
         {
             if (record.complete) return LevelObjectives.All;
@@ -134,11 +136,22 @@ namespace HappyFishing
             return completed;
         }
 
-        public static float MaxWeight(int world, int species) => (4.6f + .32f * species) * WeightScale[world];
-        public static float MinWeight(int world, int species) => MaxWeight(world, species) * .55f;
+        public static float MaxWeight(int world, int species)
+        {
+            if (world == 3 && species == 15) return 450f;
+            if (world == 3 && species >= 9) return 190f + (species - 9) * 12f;
+            return (4.6f + .32f * species) * WeightScale[world];
+        }
+        public static float MinWeight(int world, int species) => world == 3 && species == 15 ? 280f : MaxWeight(world, species) * .55f;
         public static int FishValue(int world, int species, float weight) =>
             Mathf.RoundToInt(20 + 6 * weight + species * 2 + world * 4);
-        public static int RequiredRod(int world) => MinimumGear[world];
+        public static int RequiredRod(int world, int level)
+        {
+            int stage = world * 6 + level;
+            for (int rod = RodLevels.Length - 1; rod > 0; rod--)
+                if (stage >= RodLevels[rod]) return rod;
+            return 0;
+        }
 
         public static bool Compatible(int bait, int world, int species)
         {
