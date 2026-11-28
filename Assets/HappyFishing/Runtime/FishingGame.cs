@@ -1,0 +1,421 @@
+using HalvaStudio.Save;
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+namespace HappyFishing
+{
+    internal sealed partial class FishingGame : MonoBehaviour
+    {
+        private enum Screen
+        {
+            Title, Worlds, Levels, Cast, Waiting, Hook, Catch, Escaped, OutOfBait,
+            Pause, Results, Settings, WorldUnlocked, Shop, Rods, Bait, Collection, Fish, Credits, Finished
+        }
+
+        private const float MasterPhaseTime = 14f;
+        private const float MasterReelTime = 1.25f;
+
+        private SaveManager saveManager;
+        private FishingProfile profile;
+        private Screen screen;
+        private Screen pausedScreen;
+        private Screen shopReturn;
+        private Screen baitReturn;
+        private Screen settingsReturn;
+        private Screen collectionReturn;
+        private int world;
+        private int level;
+        private int inspectedWorld;
+        private int inspectedLevel;
+        private int inspectedFish;
+        private int inspectedRod;
+        private int inspectedBait;
+        private int species;
+        private int castCapacity;
+        private float weight;
+        private int value;
+        private int phase;
+        private float elapsed;
+        private float indicator;
+        private float target;
+        private float zoneWidth;
+        private float hold;
+        private float biteDelay;
+        private float totalPlayTime;
+        private float nextSave;
+        private bool dirty;
+        private string notice;
+        private Gamepad pad;
+        private float vibrationEnd;
+
+        private LevelRecord Progress => profile.levels[world * 6 + level];
+        private bool IsMaster => species == 15;
+        private bool IsFishing => screen == Screen.Cast || screen == Screen.Waiting || screen == Screen.Hook;
+        private string CurrentWorld => FishingContent.Worlds[world];
+        private string CurrentLocation => FishingContent.Locations[world][level];
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+        private static void StartGame()
+        {
+            var root = new GameObject("Happy Fishing");
+            DontDestroyOnLoad(root);
+            root.AddComponent<FishingGame>();
+        }
+
+        private void Awake()
+        {
+            saveManager = SaveManager.Instance;
+            profile = saveManager.saveData.fishing;
+            if (profile == null)
+            {
+                profile = new FishingProfile();
+                profile.baitStock[0] = 10;
+                saveManager.saveData.fishing = profile;
+                MarkDirty();
+            }
+            profile.Initialize();
+            world = inspectedWorld = Mathf.Clamp(profile.selectedWorld, 0, 3);
+            CreateView();
+            CreateAudio();
+            Show(Screen.Title);
+        }
+
+        private void Update()
+        {
+            float delta = Time.unscaledDeltaTime;
+            Gamepad currentPad = Gamepad.current;
+            if (pad != currentPad)
+            {
+                if (pad != null && currentPad == null && IsFishing)
+                    OpenPause();
+                pad?.ResetHaptics();
+                pad = currentPad;
+            }
+            if (vibrationEnd > 0 && Time.unscaledTime >= vibrationEnd)
+            {
+                pad?.ResetHaptics();
+                vibrationEnd = 0;
+            }
+            if (screen != Screen.Title && screen != Screen.Pause)
+                totalPlayTime += delta;
+            if (totalPlayTime >= 15)
+            {
+                RecordPlayTime();
+                MarkDirty();
+            }
+            if (dirty && Time.unscaledTime >= nextSave) Save(false);
+            ReadControls();
+            if (screen == Screen.Waiting)
+            {
+                elapsed += delta;
+                UpdateFigmaWaiting();
+                if (elapsed >= biteDelay) BeginHook();
+            }
+            else if (screen == Screen.Hook)
+            {
+                AdvanceHook(delta);
+            }
+        }
+
+        private void OnApplicationPause(bool paused)
+        {
+            if (!paused || profile == null) return;
+            pad?.ResetHaptics();
+            if (IsFishing) OpenPause();
+            Save(true);
+        }
+
+        private void OnApplicationQuit() => Save(true);
+
+        private void RecordPlayTime()
+        {
+            int seconds = Mathf.FloorToInt(totalPlayTime);
+            profile.playSeconds += seconds;
+            totalPlayTime -= seconds;
+            dirty |= seconds > 0;
+        }
+
+        private void MarkDirty()
+        {
+            if (!dirty) nextSave = Mathf.Max(nextSave, Time.unscaledTime + 1);
+            dirty = true;
+        }
+
+        private void Save(bool force)
+        {
+            if (profile == null) return;
+            if (force) RecordPlayTime();
+            if (!dirty) return;
+            dirty = !saveManager.Save(force);
+#if UNITY_SWITCH && !UNITY_EDITOR
+            nextSave = Time.unscaledTime + 5.1f;
+#else
+            nextSave = Time.unscaledTime + 2f;
+#endif
+        }
+
+        private void OpenPause()
+        {
+            pausedScreen = screen;
+            Show(Screen.Pause);
+        }
+
+        private void Show(Screen destination, string message = null)
+        {
+            screen = destination;
+            notice = message;
+            BuildView();
+        }
+
+        private void EnterLevel(int requestedLevel)
+        {
+            fromMap = false;
+            world = inspectedWorld;
+            level = requestedLevel;
+            profile.selectedWorld = world;
+            if (profile.bait / 6 != world) profile.bait = world * 6;
+            MarkDirty();
+            if (CompleteLevelIfReady()) return;
+            if (profile.rod < FishingContent.RequiredRod(world))
+                OpenShop(Screen.Cast, FishingContent.Rods[FishingContent.RequiredRod(world)] + " recommended for this world.");
+            else
+                Show(Screen.Cast);
+        }
+
+        private void Cast()
+        {
+            if (profile.bait / 6 != world || profile.baitStock[profile.bait] <= 0)
+            {
+                Show(Screen.OutOfBait);
+                return;
+            }
+            if (!ChooseFish())
+            {
+                Show(Screen.Cast, "Choose bait and a rod suited to this location.");
+                return;
+            }
+            profile.baitStock[profile.bait]--;
+            MarkDirty();
+            elapsed = 0;
+            biteDelay = Random.Range(1.45f, 4.1f);
+            Show(Screen.Waiting);
+        }
+
+        private bool ChooseFish()
+        {
+            int capacity = castCapacity = FishingContent.Capacity[profile.rod];
+            int remaining = profile.Discovered(world);
+            if (level == 5 && remaining >= 15 && (!Progress.masterKept || Random.value < .2f) &&
+                FishingContent.Compatible(profile.bait, world, 15) && capacity >= FishingContent.MinWeight(world, 15))
+            {
+                species = 15;
+            }
+            else
+            {
+                int choices = 0;
+                int freshChoices = 0;
+                int limit = Mathf.Min(15, (level + 1) * 3);
+                species = -1;
+                for (int i = 0; i < limit; i++)
+                {
+                    if (!FishingContent.Compatible(profile.bait, world, i) ||
+                        capacity < FishingContent.MinWeight(world, i)) continue;
+                    if (!profile.fish[world * 16 + i].discovered)
+                    {
+                        freshChoices++;
+                        if (Random.Range(0, freshChoices) == 0) species = i;
+                    }
+                    else if (freshChoices == 0)
+                    {
+                        choices++;
+                        if (Random.Range(0, choices) == 0) species = i;
+                    }
+                }
+                if (species < 0) return false;
+            }
+            float max = Mathf.Min(capacity, FishingContent.MaxWeight(world, species));
+            float min = FishingContent.MinWeight(world, species);
+            if (Progress.best <= FishingContent.WeightGoal(world, level) && max > FishingContent.WeightGoal(world, level) + .1f)
+                min = Mathf.Max(min, FishingContent.WeightGoal(world, level) + .1f);
+            weight = Mathf.Min(capacity, Mathf.Round(Random.Range(min, max) * 10f) / 10f);
+            value = FishingContent.FishValue(world, species, weight);
+            return true;
+        }
+
+        private void BeginHook()
+        {
+            phase = 0;
+            StartHookPhase();
+            PlayCue(2);
+            Pulse(.14f, .24f);
+        }
+
+        private void StartHookPhase()
+        {
+            elapsed = 0;
+            hold = 0;
+            indicator = phase == 1 ? 1f : 0f;
+            target = phase == 0 ? Random.Range(.37f, .65f) : .5f;
+            if (IsMaster)
+            {
+                zoneWidth = (phase == 1 ? .36f : .40f) + (profile.easy ? .08f : 0f);
+            }
+            else
+            {
+                float relativeWeight = weight / castCapacity;
+                zoneWidth = Mathf.Clamp(.35f - .12f * relativeWeight - .014f * level
+                    + (profile.easy ? .09f : 0), .13f, .42f);
+            }
+            Show(Screen.Hook);
+        }
+
+        private void AdvanceHook(float delta)
+        {
+            elapsed += delta;
+            float timeLimit = IsMaster ? MasterPhaseTime : 7f;
+            if (phase == 2)
+            {
+                bool pulling = (pad?.rightTrigger.isPressed ?? false) || (Keyboard.current?.rightShiftKey.isPressed ?? false);
+                target = .5f + Mathf.Sin(elapsed * .9f) * .05f;
+                indicator = Mathf.Clamp01(indicator + delta * (pulling ? .26f : -.18f));
+                if (InsideZone) hold += delta;
+                RepaintMeter(hold / MasterReelTime);
+                if (hold >= MasterReelTime) HookSucceeded();
+            }
+            else
+            {
+                float speed = IsMaster
+                    ? (profile.easy ? .29f : .36f) + .04f * phase
+                    : (profile.easy ? .61f : .80f) + .075f * level;
+                indicator = phase == 1 ? 1f - Mathf.PingPong(elapsed * speed, 1f) : Mathf.PingPong(elapsed * speed, 1f);
+                if (phase == 1) target = .5f + .07f * Mathf.Sin(elapsed * 1.2f);
+                RepaintMeter(1f - elapsed / timeLimit);
+            }
+            if (screen == Screen.Hook && elapsed >= timeLimit) Escape();
+        }
+
+        private bool InsideZone => Mathf.Abs(indicator - target) <= zoneWidth * .5f;
+
+        private void Strike()
+        {
+            if (phase == 2) return;
+            if (InsideZone) HookSucceeded();
+            else if (IsMaster) Pulse(.10f, .10f);
+            else Escape();
+        }
+
+        private void HookSucceeded()
+        {
+            Pulse(.19f, .4f);
+            if (IsMaster && phase < 2) { phase++; StartHookPhase(); }
+            else { PlayCue(3); Show(Screen.Catch); }
+        }
+
+        private void Escape()
+        {
+            PlayCue(4);
+            Pulse(.21f, .16f);
+            Show(Screen.Escaped);
+        }
+
+        private void ResolveCatch(bool keep)
+        {
+            FishRecord fish = profile.fish[world * 16 + species];
+            fish.caught++;
+            fish.best = Mathf.Max(fish.best, weight);
+            profile.totalFish++;
+            Progress.caught++;
+            Progress.best = Mathf.Max(Progress.best, weight);
+            if (keep)
+            {
+                if (!fish.discovered)
+                {
+                    fish.discovered = true;
+                    Progress.newSpecies++;
+                }
+                fish.stored++;
+                if (IsMaster) Progress.masterKept = true;
+            }
+            else
+            {
+                profile.coins += value;
+                Progress.coins += value;
+            }
+            MarkDirty();
+            if (!CompleteLevelIfReady()) Show(Screen.Cast);
+        }
+
+        private bool CompleteLevelIfReady()
+        {
+            if (Progress.complete || FishingContent.CompletedObjectives(Progress, world, level) != LevelObjectives.All)
+                return false;
+            Progress.complete = true;
+            int reward = FishingContent.Reward(world, level);
+            profile.coins += reward;
+            Progress.coins += reward;
+            MarkDirty();
+            Save(true);
+            Show(Screen.Results);
+            return true;
+        }
+
+        private void ContinueAfterResults()
+        {
+            if (profile.Discovered(world) == 16 && !profile.announced[world])
+            {
+                Show(world < 3 ? Screen.WorldUnlocked : Screen.Finished);
+                return;
+            }
+            ReturnToLevels();
+        }
+
+        private void OpenWorlds()
+        {
+            for (int previousWorld = 0; previousWorld < 4; previousWorld++)
+            {
+                if (profile.Discovered(previousWorld) < 16 || profile.announced[previousWorld] ||
+                    !profile.levels[previousWorld * 6 + 5].complete) continue;
+                world = previousWorld;
+                Show(world < 3 ? Screen.WorldUnlocked : Screen.Finished);
+                return;
+            }
+            Show(Screen.Worlds);
+        }
+
+        private void ReturnToLevels()
+        {
+            inspectedWorld = world;
+            inspectedLevel = level < 5 && Progress.complete ? level + 1 : level;
+            Show(Screen.Levels);
+        }
+
+        private void OpenShop(Screen origin, string message = null)
+        {
+            shopReturn = origin;
+            Show(Screen.Shop, message);
+        }
+
+        private void OpenBait(Screen origin)
+        {
+            baitReturn = origin;
+            inspectedBait = origin == Screen.OutOfBait || origin == Screen.Cast ? world * 6 : profile.bait;
+            Show(Screen.Bait);
+        }
+
+        private void OpenCollection(Screen origin)
+        {
+            collectionReturn = origin;
+            collectionPage = 0;
+            inspectedFish = 0;
+            inspectedWorld = origin == Screen.Title ? profile.selectedWorld : world;
+            Show(Screen.Collection);
+        }
+
+        private void Pulse(float seconds, float strength)
+        {
+            if (!profile.vibration || pad == null) return;
+            pad.SetMotorSpeeds(strength, strength * .7f);
+            vibrationEnd = Time.unscaledTime + seconds;
+        }
+    }
+}

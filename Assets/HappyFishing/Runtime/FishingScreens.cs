@@ -1,0 +1,295 @@
+using System;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace HappyFishing
+{
+    internal sealed partial class FishingGame
+    {
+        private void DrawTitle()
+        {
+            Background(dim: false);
+            Panel(new Rect(55, 42, 411, 611), new Color32(6, 40, 65, 225));
+            Art(new Rect(79, 58, 362, 110), "logo");
+            Label(new Rect(63, 147, 395, 87), "Happy Fishing", 55, Gold, title: true);
+            (string name, Action action)[] items =
+            {
+                ("Play", () => { fromMap = false; OpenWorlds(); }),
+                ("Collection", () => OpenCollection(Screen.Title)),
+                ("Shop", () => OpenShop(Screen.Title)),
+                ("Settings", () => OpenSettings(Screen.Title)),
+                ("Credits", () => Show(Screen.Credits))
+            };
+            for (int i = 0; i < items.Length; i++)
+                Button(new Rect(93, 261 + i * 69, 335, 55), items[i].name, items[i].action);
+            Footer("A  Select");
+        }
+
+        private void DrawWorlds()
+        {
+            Background();
+            Header("Select a World");
+            for (int i = 0; i < 4; i++)
+            {
+                int index = i;
+                bool available = profile.WorldOpen(i);
+                Choice card = Button(new Rect(76 + 284 * i, 158, 266, 263), "",
+                    () =>
+                    {
+                        if (!profile.WorldOpen(index))
+                        {
+                            Show(Screen.Worlds, "Discover every species in " + FishingContent.Worlds[index - 1] + " to unlock.");
+                            return;
+                        }
+                        inspectedWorld = index;
+                        inspectedLevel = Mathf.Max(0, LatestLevel(index));
+                        Show(Screen.Levels);
+                    }, available ? Blue : Ink, preview: () => PreviewWorld(index));
+                WorldIcon(new Rect(11, 5, 244, 201), i, card.transform);
+                Label(new Rect(4, 204, 258, 38), available ? profile.Discovered(i) + " / 16 species" : "Locked", 24,
+                    available ? White : Muted, parent: card.transform, title: true);
+            }
+            Panel(new Rect(117, 455, 1046, 129), Ink);
+            detailTitle = Label(new Rect(143, 466, 994, 57), "", 37, Gold, title: true);
+            detailBody = Label(new Rect(150, 522, 980, 42), "", 23, White);
+            Focus(inspectedWorld);
+            PreviewWorld(inspectedWorld);
+            Footer("A  Select    B  Back", leave: () => Show(fromMap ? Screen.Pause : Screen.Title));
+        }
+
+        private int LatestLevel(int requestedWorld)
+        {
+            int last = 0;
+            while (last < 5 && profile.LevelOpen(requestedWorld, last + 1)) last++;
+            return last;
+        }
+
+        private void PreviewWorld(int index)
+        {
+            inspectedWorld = index;
+            detailTitle.text = FishingContent.Worlds[index];
+            detailBody.text = FishingContent.WorldDescriptions[index];
+        }
+
+        private void DrawLevels()
+        {
+            Background();
+            Header("Select a Level", FishingContent.Worlds[inspectedWorld] + " World");
+            for (int i = 0; i < 6; i++)
+            {
+                int index = i;
+                bool available = profile.LevelOpen(inspectedWorld, i);
+                Choice card = Button(new Rect(64 + i * 193, 171, 181, 178), "",
+                    () =>
+                    {
+                        if (profile.LevelOpen(inspectedWorld, index)) EnterLevel(index);
+                        else Show(Screen.Levels, "Complete the previous level to unlock this location.");
+                    }, available ? Blue : Ink, preview: () => PreviewLevel(index));
+                Rect thumbnail = new Rect(5, 5, 171, 100);
+                LocationArt(thumbnail, inspectedWorld, i, card.transform, preview: true);
+                Label(new Rect(4, 105, 173, 34), available ? "Level " + (i + 1) : "Locked", 22, available ? Gold : Muted,
+                    parent: card.transform, title: true);
+                Label(new Rect(4, 138, 173, 33), FishingContent.Locations[inspectedWorld][i], 17, White, parent: card.transform);
+            }
+            Panel(new Rect(82, 381, 1116, 211), Ink);
+            detailTitle = Label(new Rect(104, 390, 1060, 55), "", 34, Gold, title: true);
+            detailBody = Label(new Rect(112, 446, 1056, 133), "", 22, White);
+            Focus(inspectedLevel);
+            PreviewLevel(inspectedLevel);
+            Footer("A  Select    B  Worlds", leave: () => Show(Screen.Worlds));
+        }
+
+        private void PreviewLevel(int index)
+        {
+            inspectedLevel = index;
+            LevelRecord record = profile.levels[inspectedWorld * 6 + index];
+            string discovery = index == 5 ? (record.masterKept ? "Master Fish discovered" : "Discover the Master Fish") :
+                "Discover " + FishingContent.DiscoveryGoal(index) + " new species (" + record.newSpecies + ")";
+            detailTitle.text = FishingContent.Locations[inspectedWorld][index] + (record.complete ? "  •  Complete" : "");
+            detailBody.text = "Catch " + FishingContent.CatchGoal(index) + " fish (" + record.caught + ")     •     " + discovery
+                + "\nCatch a fish over " + FishingContent.WeightGoal(inspectedWorld, index).ToString("0.0") + " kg"
+                + " (best " + record.best.ToString("0.0") + " kg)"
+                + "\nReward  +" + FishingContent.Reward(inspectedWorld, index) + " coins";
+        }
+
+        private void DrawFishing()
+        {
+            Background(fishing: true, underwater: screen != Screen.Cast, dim: false);
+            Hud();
+            if (screen == Screen.Cast)
+            {
+                Button(new Rect(926, 423, 282, 61), "Cast Line", Cast, fontSize: 30);
+                Button(new Rect(926, 502, 282, 53), "Choose Bait", () => OpenBait(Screen.Cast));
+                Footer("A  Select    B  Level Select    +  Pause", Progress.caught + " / " + FishingContent.CatchGoal(level) + " fish",
+                    ReturnToLevels);
+                return;
+            }
+            if (screen == Screen.Waiting)
+            {
+                Panel(new Rect(352, 380, 576, 181), Ink);
+                Label(new Rect(365, 389, 550, 68), "Waiting for a bite…", 37, Gold, title: true);
+                Art(new Rect(589, 457, 102, 95), "hud-icons", GridUv(0, 5, 1));
+                Footer("+  Pause");
+                return;
+            }
+
+            Panel(new Rect(224, 227, 832, 342), Ink);
+            string title = IsMaster ? "Master Fish  •  " + (phase + 1) + " / 3" : "Fish On!";
+            Label(new Rect(248, 244, 784, 85), title, 57, Gold, title: true);
+            track = Panel(new Rect(324, 364, 632, 48), Blue).rectTransform;
+            zone = Panel(new Rect(0, 3, 0, 42), Green, track).rectTransform;
+            marker = Panel(new Rect(0, 0, 8, 48), Red, track).rectTransform;
+            Panel(new Rect(324, 424, 632, 8), Blue);
+            timeFill = Panel(new Rect(324, 424, 632, 8), Sky).rectTransform;
+            string hint = phase == 2 ? "Hold and release ZR to keep the red line in the green zone." :
+                "Press A when the red line is in the green zone.";
+            if (profile.hints || IsMaster)
+                Label(new Rect(261, 463, 758, 62), hint, 24, White);
+            RepaintMeter(phase == 2 ? 0 : 1);
+            Footer(phase == 2 ? "ZR  Reel    +  Pause" : "A  Hook    +  Pause");
+        }
+
+        private void RepaintMeter(float fraction)
+        {
+            if (!track) return;
+            if (figmaFrame == 6)
+            {
+                const float meterWidth = 904f;
+                float widthOfZone = meterWidth * zoneWidth;
+                float zoneScale = widthOfZone / 260f;
+                Rect zoneBounds = figmaLayers["hook-zone"].Bounds;
+                Rect markerBounds = figmaLayers["hook-line"].Bounds;
+                zoneBounds.x = 204f + meterWidth * target - widthOfZone * .5f + (zoneBounds.x - 526f) * zoneScale;
+                zoneBounds.width *= zoneScale;
+                markerBounds.x += 204f + meterWidth * indicator - 532.5f;
+                Place(zone, zoneBounds);
+                Place(marker, markerBounds);
+                if (timeFill)
+                    Place(timeFill, new Rect(390, 523, 500 * Mathf.Clamp01(fraction), 12));
+                return;
+            }
+            const float width = 632;
+            Place(zone, new Rect((target - zoneWidth * .5f) * width, 3, zoneWidth * width, 42));
+            Place(marker, new Rect(Mathf.Clamp(indicator * width - 4, 0, width - 8), 0, 8, 48));
+            Place(timeFill, new Rect(324, 424, width * Mathf.Clamp01(fraction), 8));
+        }
+
+        private void DrawCatch()
+        {
+            Background(fishing: true);
+            Hud();
+            Panel(new Rect(193, 116, 894, 474), Ink);
+            Label(new Rect(210, 137, 860, 79), IsMaster ? "Master Fish Caught!" : "Nice Catch!", 57, Gold, title: true);
+            Rect fishBounds = new Rect(240, 223, 393, 267);
+            if (world == 1) RiverCatchArt(fishBounds);
+            else FishArt(fishBounds, world, species);
+            Label(new Rect(637, 231, 400, 82), FishingContent.Species[world][species], 38, White, title: true);
+            Label(new Rect(637, 321, 400, 108),
+                "Weight   " + weight.ToString("0.0") + " kg\nValue   " + value + " coins\n" + (IsMaster ? "Master Fish" : species >= 9 ? "Rare" : "Common"),
+                24, White);
+            Button(new Rect(278, 498, 346, 67), "Keep  •  Add to Collection", () => ResolveCatch(true));
+            Button(new Rect(656, 498, 346, 67), "Sell  •  +" + value + " coins", () => ResolveCatch(false));
+            Footer("A  Confirm");
+        }
+
+        private void DrawEscape(bool empty)
+        {
+            Background(fishing: true, underwater: true);
+            Hud();
+            Panel(new Rect(258, 175, 764, 412), Ink);
+            Label(new Rect(278, 198, 724, 88), empty ? "Out of Bait" : "Oh No!", 62, Gold, title: true);
+            Label(new Rect(288, 294, 704, 78), empty ? "Your equipped bait has run out." : "The Fish Escaped",
+                36, White, title: true);
+            if (empty || profile.hints)
+                Label(new Rect(303, 379, 674, 64), empty ? "Choose another bait or refill your stock in the shop."
+                    : "Press A when the red line is inside the green zone.", 23, Muted);
+            Button(new Rect(312, 486, 310, 60), empty ? "Choose Bait" : "Try Again",
+                empty ? () => OpenBait(Screen.OutOfBait) : Cast);
+            Button(new Rect(658, 486, 310, 60), "Level Select", ReturnToLevels);
+            Footer("A  Select    B  Level Select", leave: ReturnToLevels);
+        }
+
+        private void DrawPause()
+        {
+            Background(fishing: true);
+            Header("Pause Menu", CurrentWorld + "  •  " + CurrentLocation);
+            (string name, Action action)[] items =
+            {
+                ("Continue", () => Show(pausedScreen)),
+                ("Collection", () => OpenCollection(Screen.Pause)),
+                ("Map", () => { fromMap = true; inspectedWorld = world; Show(Screen.Worlds); }),
+                ("Shop", () => OpenShop(Screen.Pause)),
+                ("Settings", () => OpenSettings(Screen.Pause))
+            };
+            for (int i = 0; i < items.Length; i++)
+                Button(new Rect(107, 168 + i * 85, 355, 61), items[i].name, items[i].action);
+            Panel(new Rect(523, 165, 642, 419), Ink);
+            Label(new Rect(540, 175, 607, 75), "Player", 46, Gold, title: true);
+            int discovered = 0;
+            for (int i = 0; i < 4; i++) discovered += profile.Discovered(i);
+            int seconds = profile.playSeconds + Mathf.FloorToInt(totalPlayTime);
+            Label(new Rect(592, 258, 510, 292), "Coins:  " + profile.coins.ToString("N0") + "\n\nTotal Fish:  " + profile.totalFish
+                + "\n\nSpecies:  " + discovered + " / 64\n\nWorld:  " + CurrentWorld
+                + "\n\nPlay Time:  " + TimeSpan.FromSeconds(seconds).ToString(@"hh\:mm\:ss"), 24, White, TextAnchor.MiddleLeft);
+            Footer("A  Select    B / +  Resume", leave: () => Show(pausedScreen));
+        }
+
+        private void DrawResults()
+        {
+            Background(fishing: true);
+            Header("Level Complete!", CurrentLocation);
+            Panel(new Rect(348, 164, 584, 384), Ink);
+            Label(new Rect(383, 182, 514, 276),
+                "Fish Caught        " + Progress.caught + "\n\nNew Species        " + Progress.newSpecies
+                + "\n\nBest Catch        " + Progress.best.ToString("0.0") + " kg\n\nCoins Earned        " + Progress.coins,
+                25, White);
+            DrawResultUnlockIcon(new Rect(399, 464, 68, 62), page);
+            Label(new Rect(456, 468, 378, 52), level < 5 ? "New bait unlocked" : "Master Fish collected", 28, Gold, title: true);
+            Button(new Rect(463, 572, 354, 62), "Continue", ContinueAfterResults);
+            Footer("A  Continue");
+        }
+
+        private void DrawResultUnlockIcon(Rect bounds, Transform parent)
+        {
+            if (level + 1 < FishingContent.Baits[world].Length)
+                Art(bounds, "bait" + world, BaitIconUv(level + 1), parent);
+            else
+                FishArt(bounds, world, 15, parent);
+        }
+
+        private void DrawUnlock()
+        {
+            Background();
+            bool finished = screen == Screen.Finished;
+            Header(finished ? "Collection Complete!" : "New World Unlocked!");
+            int next = finished ? 3 : world + 1;
+            Panel(new Rect(276, 162, 728, 385), Ink);
+            WorldIcon(new Rect(476, 172, 328, 213), next);
+            Label(new Rect(296, 377, 688, 56), finished ? "All 64 species discovered" : FishingContent.Worlds[next],
+                38, Gold, title: true);
+            Label(new Rect(306, 444, 668, 72), finished ? "Every world's Master Fish has found its place in your collection."
+                : FishingContent.WorldDescriptions[next], 23, White);
+            Action leave = () =>
+            {
+                profile.announced[world] = true;
+                inspectedWorld = next;
+                MarkDirty();
+                Save(true);
+                Show(Screen.Worlds);
+            };
+            Button(new Rect(458, 572, 364, 64), "Continue", leave);
+            Footer("A  Continue    B  Worlds", leave: leave);
+        }
+
+        private void DrawCredits()
+        {
+            Background();
+            Header("Credits");
+            Panel(new Rect(311, 172, 658, 382), Ink);
+            Label(new Rect(335, 202, 610, 88), "Happy Fishing", 55, Gold, title: true);
+            Label(new Rect(335, 319, 610, 153), "Concept, visual design and artwork\nMaria Racila\n\nMade with Unity", 26, White);
+            Button(new Rect(499, 572, 282, 58), "Back", () => Show(Screen.Title));
+            Footer("B  Back", leave: () => Show(Screen.Title));
+        }
+    }
+}

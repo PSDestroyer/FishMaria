@@ -1,0 +1,895 @@
+{
+  "layers": [
+    {
+      "name": "screen1-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "name": "screen1-logo",
+      "x": 155,
+      "y": 0,
+      "w": 533,
+      "h": 342
+    },
+    {
+      "name": "screen1-controls",
+      "x": 1120,
+      "y": 657,
+      "w": 143,
+      "h": 42
+    },
+    {
+      "name": "button-blue",
+      "x": 76,
+      "y": 415,
+      "w": 319,
+      "h": 60
+    },
+    {
+      "name": "button-yellow",
+      "x": 75,
+      "y": 287,
+      "w": 319,
+      "h": 60
+    },
+    {
+      "name": "controller-a",
+      "x": 1138,
+      "y": 666,
+      "w": 24,
+      "h": 24
+    },
+    {
+      "name": "screen2-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "name": "screen2-chrome",
+      "x": 0,
+      "y": 2,
+      "w": 1135,
+      "h": 702
+    },
+    {
+      "name": "progress",
+      "x": 852,
+      "y": 575,
+      "w": 110,
+      "h": 19
+    },
+    {
+      "name": "wood-title",
+      "x": 312,
+      "y": 3,
+      "w": 656,
+      "h": 170
+    },
+    {
+      "name": "light-panel",
+      "x": 249,
+      "y": 505,
+      "w": 886,
+      "h": 131
+    },
+    {
+      "name": "button-back",
+      "x": 39,
+      "y": 662,
+      "w": 143,
+      "h": 42
+    },
+    {
+      "name": "screen3-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "resource": "screen2-art"
+    },
+    {
+      "name": "screen3-chrome",
+      "x": 0,
+      "y": 2,
+      "w": 1257,
+      "h": 702
+    },
+    {
+      "name": "level-lock",
+      "x": 714,
+      "y": 271,
+      "w": 166,
+      "h": 116
+    },
+    {
+      "name": "level-lock-icon",
+      "x": 787,
+      "y": 417,
+      "w": 20,
+      "h": 24
+    },
+    {
+      "name": "screen4-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "name": "screen4-chrome",
+      "x": 10,
+      "y": 0,
+      "w": 1253,
+      "h": 509
+    },
+    {
+      "name": "screen5-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "name": "screen5-chrome",
+      "x": 10,
+      "y": 0,
+      "w": 1253,
+      "h": 581
+    },
+    {
+      "name": "wait-fill",
+      "x": 324,
+      "y": 531,
+      "w": 419,
+      "h": 29
+    },
+    {
+      "name": "wait-fish",
+      "x": 508,
+      "y": 473,
+      "w": 128,
+      "h": 110
+    },
+    {
+      "name": "screen6-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "resource": "screen5-art"
+    },
+    {
+      "name": "screen6-chrome",
+      "x": 10,
+      "y": 0,
+      "w": 1253,
+      "h": 592
+    },
+    {
+      "name": "screen6-reel",
+      "x": 10,
+      "y": 0,
+      "w": 1253,
+      "h": 484
+    },
+    {
+      "name": "hook-zone",
+      "x": 493,
+      "y": 347,
+      "w": 326,
+      "h": 147
+    },
+    {
+      "name": "hook-line",
+      "x": 511,
+      "y": 333,
+      "w": 44,
+      "h": 170
+    },
+    {
+      "name": "screen7-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "name": "screen7-chrome",
+      "x": 10,
+      "y": 0,
+      "w": 1245,
+      "h": 703
+    },
+    {
+      "name": "screen8-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "resource": "screen5-art"
+    },
+    {
+      "name": "screen8-chrome",
+      "x": 10,
+      "y": 0,
+      "w": 1245,
+      "h": 597
+    },
+    {
+      "name": "screen8-empty",
+      "x": 83,
+      "y": 25,
+      "w": 1172,
+      "h": 556
+    },
+    {
+      "name": "screen9-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "resource": "screen7-art"
+    },
+    {
+      "name": "screen9-chrome",
+      "x": 107,
+      "y": 75,
+      "w": 1099,
+      "h": 609
+    },
+    {
+      "name": "screen10-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "name": "screen10-chrome",
+      "x": 0,
+      "y": 0,
+      "w": 992,
+      "h": 720
+    },
+    {
+      "name": "screen11-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "resource": "screen10-art"
+    },
+    {
+      "name": "screen11-chrome",
+      "x": 4,
+      "y": 0,
+      "w": 1116,
+      "h": 666
+    },
+    {
+      "name": "volume-fill",
+      "x": 695,
+      "y": 151,
+      "w": 156,
+      "h": 19
+    },
+    {
+      "name": "volume-knob",
+      "x": 824,
+      "y": 140,
+      "w": 41,
+      "h": 41
+    },
+    {
+      "name": "toggle-active",
+      "x": 697,
+      "y": 282,
+      "w": 150,
+      "h": 42
+    },
+    {
+      "name": "screen12-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "resource": "screen2-art"
+    },
+    {
+      "name": "screen12-chrome",
+      "x": 0,
+      "y": 2,
+      "w": 1084,
+      "h": 702
+    },
+    {
+      "name": "screen13-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720
+    },
+    {
+      "name": "screen13-chrome",
+      "x": 20,
+      "y": 78,
+      "w": 1243,
+      "h": 627
+    },
+    {
+      "name": "rod-lock",
+      "x": 499,
+      "y": 185,
+      "w": 174,
+      "h": 259
+    },
+    {
+      "name": "screen14-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "resource": "screen13-art"
+    },
+    {
+      "name": "screen14-chrome",
+      "x": 20,
+      "y": 91,
+      "w": 1243,
+      "h": 614
+    },
+    {
+      "name": "screen15-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "resource": "screen13-art"
+    },
+    {
+      "name": "screen15-chrome",
+      "x": 20,
+      "y": 79,
+      "w": 1243,
+      "h": 626
+    },
+    {
+      "name": "fish-tile",
+      "x": 301,
+      "y": 189,
+      "w": 222,
+      "h": 186
+    },
+    {
+      "name": "fish-locked",
+      "x": 757,
+      "y": 389,
+      "w": 222,
+      "h": 186
+    },
+    {
+      "name": "screen16-art",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "resource": "screen13-art"
+    },
+    {
+      "name": "screen16-chrome",
+      "x": 20,
+      "y": 67,
+      "w": 1207,
+      "h": 636
+    },
+    {
+      "name": "screen3-lake",
+      "x": 0,
+      "y": 2,
+      "w": 1257,
+      "h": 702
+    },
+    {
+      "name": "screen1-menu-0",
+      "x": 63,
+      "y": 273,
+      "w": 345,
+      "h": 330
+    },
+    {
+      "name": "screen1-menu-1",
+      "x": 75,
+      "y": 287,
+      "w": 332,
+      "h": 316
+    },
+    {
+      "name": "screen1-menu-2",
+      "x": 75,
+      "y": 287,
+      "w": 332,
+      "h": 316
+    },
+    {
+      "name": "screen1-menu-3",
+      "x": 75,
+      "y": 287,
+      "w": 332,
+      "h": 316
+    },
+    {
+      "name": "screen1-menu-4",
+      "x": 75,
+      "y": 287,
+      "w": 332,
+      "h": 316
+    },
+    {
+      "name": "screen9-menu-0",
+      "x": 140,
+      "y": 234,
+      "w": 345,
+      "h": 388
+    },
+    {
+      "name": "screen9-menu-1",
+      "x": 152,
+      "y": 249,
+      "w": 333,
+      "h": 373
+    },
+    {
+      "name": "screen9-menu-2",
+      "x": 152,
+      "y": 249,
+      "w": 333,
+      "h": 373
+    },
+    {
+      "name": "screen9-menu-3",
+      "x": 152,
+      "y": 249,
+      "w": 333,
+      "h": 373
+    },
+    {
+      "name": "screen9-menu-4",
+      "x": 152,
+      "y": 249,
+      "w": 333,
+      "h": 373
+    },
+    {
+      "name": "rod-power",
+      "x": 834,
+      "y": 491,
+      "w": 82,
+      "h": 19
+    },
+    {
+      "name": "rod-control",
+      "x": 834,
+      "y": 525,
+      "w": 98,
+      "h": 19
+    },
+    {
+      "name": "rod-durability",
+      "x": 834,
+      "y": 562,
+      "w": 56,
+      "h": 19
+    },
+    {
+      "name": "native-hud",
+      "x": 10,
+      "y": 0,
+      "w": 1245,
+      "h": 130
+    },
+    {
+      "name": "native-lake-icon",
+      "x": 39,
+      "y": 16,
+      "w": 82,
+      "h": 80
+    },
+    {
+      "name": "fish-tile-selected",
+      "x": 55,
+      "y": 174,
+      "w": 258,
+      "h": 223
+    },
+    {
+      "name": "collection-fish-0",
+      "x": 23,
+      "y": 13,
+      "w": 165,
+      "h": 119
+    },
+    {
+      "name": "collection-fish-1",
+      "x": 22,
+      "y": 8,
+      "w": 163,
+      "h": 131
+    },
+    {
+      "name": "collection-fish-2",
+      "x": 29,
+      "y": 13,
+      "w": 158,
+      "h": 125
+    },
+    {
+      "name": "collection-fish-3",
+      "x": 32,
+      "y": 8,
+      "w": 149,
+      "h": 127
+    },
+    {
+      "name": "collection-fish-4",
+      "x": 22,
+      "y": 13,
+      "w": 159,
+      "h": 127
+    },
+    {
+      "name": "collection-fish-5",
+      "x": 22,
+      "y": 14,
+      "w": 166,
+      "h": 121
+    },
+    {
+      "name": "collection-fish-7",
+      "x": 24,
+      "y": 18,
+      "w": 167,
+      "h": 119
+    },
+    {
+      "name": "collection-fish-8",
+      "x": 17,
+      "y": 23,
+      "w": 179,
+      "h": 107
+    },
+    {
+      "name": "collection-fish-6",
+      "x": 24,
+      "y": 8,
+      "w": 167,
+      "h": 132
+    },
+    {
+      "name": "collection-fish-9",
+      "x": 22,
+      "y": 13,
+      "w": 165,
+      "h": 126
+    },
+    {
+      "name": "native-level-lake",
+      "x": 554,
+      "y": 129,
+      "w": 133,
+      "h": 129
+    },
+    {
+      "name": "native-catch-pike",
+      "x": 433,
+      "y": 123,
+      "w": 499,
+      "h": 272
+    },
+    {
+      "name": "native-unlock-river",
+      "x": 523,
+      "y": 172,
+      "w": 241,
+      "h": 232
+    },
+    {
+      "name": "native-detail-roach",
+      "x": 116,
+      "y": 183,
+      "w": 387,
+      "h": 233
+    },
+    {
+      "name": "native-world-card-0",
+      "x": 95,
+      "y": 106,
+      "w": 398,
+      "h": 468
+    },
+    {
+      "name": "native-world-card-1",
+      "x": 366,
+      "y": 107,
+      "w": 397,
+      "h": 467
+    },
+    {
+      "name": "native-world-card-1-locked",
+      "x": 366,
+      "y": 107,
+      "w": 397,
+      "h": 467
+    },
+    {
+      "name": "native-world-card-2",
+      "x": 635,
+      "y": 107,
+      "w": 397,
+      "h": 467
+    },
+    {
+      "name": "native-world-card-2-locked",
+      "x": 635,
+      "y": 107,
+      "w": 397,
+      "h": 467
+    },
+    {
+      "name": "native-world-card-3",
+      "x": 904,
+      "y": 108,
+      "w": 376,
+      "h": 466
+    },
+    {
+      "name": "native-world-card-3-locked",
+      "x": 904,
+      "y": 108,
+      "w": 376,
+      "h": 466
+    },
+    {
+      "name": "native-rod-card-0",
+      "x": 110,
+      "y": 163,
+      "w": 219,
+      "h": 303
+    },
+    {
+      "name": "native-rod-card-1",
+      "x": 314,
+      "y": 186,
+      "w": 176,
+      "h": 261
+    },
+    {
+      "name": "native-rod-card-2",
+      "x": 498,
+      "y": 184,
+      "w": 176,
+      "h": 262
+    },
+    {
+      "name": "native-rod-card-2-locked",
+      "x": 498,
+      "y": 184,
+      "w": 176,
+      "h": 262
+    },
+    {
+      "name": "native-rod-card-3",
+      "x": 682,
+      "y": 184,
+      "w": 176,
+      "h": 261
+    },
+    {
+      "name": "native-rod-card-3-locked",
+      "x": 682,
+      "y": 184,
+      "w": 176,
+      "h": 261
+    },
+    {
+      "name": "native-rod-card-4",
+      "x": 866,
+      "y": 186,
+      "w": 176,
+      "h": 261
+    },
+    {
+      "name": "native-rod-card-4-locked",
+      "x": 866,
+      "y": 186,
+      "w": 176,
+      "h": 261
+    },
+    {
+      "name": "native-rod-card-5",
+      "x": 1050,
+      "y": 186,
+      "w": 176,
+      "h": 261
+    },
+    {
+      "name": "native-rod-card-5-locked",
+      "x": 1050,
+      "y": 186,
+      "w": 176,
+      "h": 261
+    },
+    {
+      "name": "native-world-card-0-neutral",
+      "x": 120,
+      "y": 113,
+      "w": 350,
+      "h": 419
+    },
+    {
+      "name": "world-card-1-focus",
+      "x": 366,
+      "y": 107,
+      "w": 397,
+      "h": 467
+    },
+    {
+      "name": "world-card-1-focus-locked",
+      "x": 366,
+      "y": 107,
+      "w": 397,
+      "h": 467
+    },
+    {
+      "name": "world-card-2-focus",
+      "x": 635,
+      "y": 107,
+      "w": 397,
+      "h": 467
+    },
+    {
+      "name": "world-card-2-focus-locked",
+      "x": 635,
+      "y": 107,
+      "w": 397,
+      "h": 467
+    },
+    {
+      "name": "world-card-3-focus",
+      "x": 904,
+      "y": 108,
+      "w": 376,
+      "h": 466
+    },
+    {
+      "name": "world-card-3-focus-locked",
+      "x": 904,
+      "y": 108,
+      "w": 376,
+      "h": 466
+    },
+    {
+      "name": "level-card-0-focus",
+      "x": 124,
+      "y": 235,
+      "w": 236,
+      "h": 243
+    },
+    {
+      "name": "level-card-0",
+      "x": 154,
+      "y": 266,
+      "w": 176,
+      "h": 184
+    },
+    {
+      "name": "level-card-1",
+      "x": 339,
+      "y": 266,
+      "w": 176,
+      "h": 184
+    },
+    {
+      "name": "level-card-1-focus",
+      "x": 339,
+      "y": 266,
+      "w": 176,
+      "h": 184
+    },
+    {
+      "name": "level-card-2",
+      "x": 524,
+      "y": 266,
+      "w": 176,
+      "h": 184
+    },
+    {
+      "name": "level-card-2-focus",
+      "x": 524,
+      "y": 266,
+      "w": 176,
+      "h": 184
+    },
+    {
+      "name": "level-card-3",
+      "x": 709,
+      "y": 266,
+      "w": 176,
+      "h": 184
+    },
+    {
+      "name": "level-card-3-focus",
+      "x": 709,
+      "y": 266,
+      "w": 176,
+      "h": 184
+    },
+    {
+      "name": "level-card-4",
+      "x": 894,
+      "y": 266,
+      "w": 176,
+      "h": 184
+    },
+    {
+      "name": "level-card-4-focus",
+      "x": 894,
+      "y": 266,
+      "w": 176,
+      "h": 184
+    },
+    {
+      "name": "level-card-5",
+      "x": 1079,
+      "y": 266,
+      "w": 176,
+      "h": 184
+    },
+    {
+      "name": "level-card-5-focus",
+      "x": 1079,
+      "y": 266,
+      "w": 176,
+      "h": 184
+    },
+    {
+      "name": "level-star-earned",
+      "x": 197,
+      "y": 416,
+      "w": 33,
+      "h": 33
+    },
+    {
+      "name": "level-star-empty",
+      "x": 627,
+      "y": 416,
+      "w": 33,
+      "h": 33
+    },
+    {
+      "name": "native-level-preview",
+      "x": 256,
+      "y": 537,
+      "w": 179,
+      "h": 116
+    },
+    {
+      "name": "bait-card-neutral",
+      "x": 343,
+      "y": 216,
+      "w": 180,
+      "h": 153
+    },
+    {
+      "name": "bait-card-focused",
+      "x": 136,
+      "y": 197,
+      "w": 218,
+      "h": 191
+    }
+  ]
+}

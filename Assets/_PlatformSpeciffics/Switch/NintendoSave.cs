@@ -146,21 +146,16 @@ namespace _Assets._PlatformSpeciffics.Switch
                 return false;
             }
 
-#if UNITY_SWITCH && !UNITY_EDITOR
-                // This method prevents the user from quitting the game while saving.
-                // This is required for Nintendo Switch Guideline 0080
-                // This method must be called on the main thread.
-                UnityEngine.Switch.Notification.EnterExitRequestHandlingSection();
-#endif
-
-            bool result = _Save(jsonSaveData, ignoreFrequencyLimit);
-
-#if UNITY_SWITCH && !UNITY_EDITOR
-                // Stop preventing the system from terminating the game while saving.
+            // The OS can close the title once the save transaction has ended.
+            UnityEngine.Switch.Notification.EnterExitRequestHandlingSection();
+            try
+            {
+                return _Save(jsonSaveData, ignoreFrequencyLimit);
+            }
+            finally
+            {
                 UnityEngine.Switch.Notification.LeaveExitRequestHandlingSection();
-#endif
-
-            return result;
+            }
         }
 
         /// Saves the specified string to the specified file located in the user account save data.

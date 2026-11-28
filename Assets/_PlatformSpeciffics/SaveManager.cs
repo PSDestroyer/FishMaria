@@ -1,8 +1,6 @@
 using System;
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using Newtonsoft.Json;
 using _Assets._PlatformSpeciffics.Switch;
 using System.IO;
 
@@ -21,52 +19,51 @@ namespace HalvaStudio.Save
 
         private void Load()
         {
-            if (saveData == null)
-            {
-                saveData = new SaveData();
-            }
-
-#if UNITY_EDITOR
-            saveData = (SaveData)LoadEditor(typeof(SaveData));
-#else
+#if UNITY_SWITCH && !UNITY_EDITOR
+            NintendoSave.Initialize();
             saveData = (SaveData)LoadSwitch(typeof(SaveData));
-#endif
-        }
-
-        public void Save(bool forceSave = false)
-        {
-            Debug.Log("Saving data...");
-#if UNITY_EDITOR
-            SaveEditor(saveData);
 #else
-            SaveSwitch(saveData, forceSave);
+            saveData = (SaveData)LoadEditor(typeof(SaveData));
 #endif
         }
 
-        #region Editor
+        public bool Save(bool forceSave = false)
+        {
+#if UNITY_SWITCH && !UNITY_EDITOR
+            return SaveSwitch(saveData, forceSave);
+#else
+            return SaveEditor(saveData);
+#endif
+        }
 
-        public void SaveEditor(object saveObject)
+        #region Local file
+
+        public bool SaveEditor(object saveObject)
         {
             try
             {
-                string jsonFile = JsonConvert.SerializeObject(saveObject);
+                string jsonFile = JsonUtility.ToJson(saveObject);
                 string savePath = GetSavePath();
 
-                File.WriteAllText(savePath, jsonFile);
+                string temporaryPath = savePath + ".tmp";
+                File.WriteAllText(temporaryPath, jsonFile);
+                if (File.Exists(savePath))
+                    File.Replace(temporaryPath, savePath, null);
+                else
+                    File.Move(temporaryPath, savePath);
 
-                Debug.Log("Save completed.");
+                return true;
             }
             catch (Exception e)
             {
                 Debug.LogError("Error saving data: " + e.Message);
+                return false;
             }
         }
 
         private string GetSavePath()
         {
-            string savePath = Path.Combine(Application.persistentDataPath, "save.json");
-            Debug.Log("Save Path: " + savePath);
-            return savePath;
+            return Path.Combine(Application.persistentDataPath, "save.json");
         }
 
         public object LoadEditor(System.Type objectType)
@@ -79,7 +76,7 @@ namespace HalvaStudio.Save
                 try
                 {
                     string jsonFile = File.ReadAllText(savePath);
-                    returnObject = JsonConvert.DeserializeObject(jsonFile, objectType);
+                    returnObject = JsonUtility.FromJson(jsonFile, objectType);
                 }
                 catch (Exception e)
                 {
@@ -89,28 +86,28 @@ namespace HalvaStudio.Save
             }
             else
             {
-                Debug.LogError("Save file not found. Using default data.");
+                Debug.Log("Save file not found. Using default data.");
                 returnObject = defaultSaveData ?? new SaveData();
             }
 
-            return returnObject;
+            return returnObject ?? defaultSaveData ?? new SaveData();
         }
 
         #endregion
 #if UNITY_SWITCH && !UNITY_EDITOR
         #region Switch
 
-        public void SaveSwitch(object saveObject, bool forceSave = false)
+        public bool SaveSwitch(object saveObject, bool forceSave = false)
         {
             try
             {
-                string jsonFile = JsonConvert.SerializeObject(saveObject);
-                NintendoSave.Save(jsonFile, forceSave);
-                Debug.Log("Save completed.");
+                string jsonFile = JsonUtility.ToJson(saveObject);
+                return NintendoSave.Save(jsonFile, forceSave);
             }
             catch (Exception e)
             {
                 Debug.LogError("Error saving data: " + e.Message);
+                return false;
             }
         }
 
@@ -121,13 +118,13 @@ namespace HalvaStudio.Save
 
             if (jsonFile == null)
             {
-                Debug.LogError("Save file not found. Using default data.");
+                Debug.Log("Save file not found. Using default data.");
                 return defaultSaveData ?? new SaveData();
             }
 
             try
             {
-                return JsonConvert.DeserializeObject(jsonFile, objectType);
+                return JsonUtility.FromJson(jsonFile, objectType) ?? defaultSaveData ?? new SaveData();
             }
             catch (Exception e)
             {
@@ -139,8 +136,9 @@ namespace HalvaStudio.Save
         #endregion
 #endif
         [System.Serializable]
-        public class SaveData
+        public class SaveData : ISerializationCallbackReceiver
         {
+            public HappyFishing.FishingProfile fishing;
             [Header("Player Data")]
             public int money;
             public int currentWeaponID;
@@ -169,7 +167,31 @@ namespace HalvaStudio.Save
             
             
             
-            public Dictionary<string, bool> boughtCars = new Dictionary<string, bool>(); // Initialize dictionary
+            [NonSerialized] public Dictionary<string, bool> boughtCars = new Dictionary<string, bool>();
+            [SerializeField] private List<string> boughtCarNames = new List<string>();
+            [SerializeField] private List<bool> boughtCarValues = new List<bool>();
+
+            public void OnBeforeSerialize()
+            {
+                boughtCarNames ??= new List<string>();
+                boughtCarValues ??= new List<bool>();
+                boughtCarNames.Clear();
+                boughtCarValues.Clear();
+                if (boughtCars == null) return;
+                foreach (var car in boughtCars)
+                {
+                    boughtCarNames.Add(car.Key);
+                    boughtCarValues.Add(car.Value);
+                }
+            }
+
+            public void OnAfterDeserialize()
+            {
+                boughtCars = new Dictionary<string, bool>();
+                if (boughtCarNames == null || boughtCarValues == null) return;
+                for (int i = 0; i < Math.Min(boughtCarNames.Count, boughtCarValues.Count); i++)
+                    boughtCars[boughtCarNames[i]] = boughtCarValues[i];
+            }
         }
 
         #region Custom Methods
