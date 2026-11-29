@@ -152,12 +152,17 @@ namespace HappyFishing
                 NextBaitWorld();
                 return;
             }
-            if (screen == Screen.Bait && baitFishPages > 1)
+            if (screen == Screen.Collection || (screen == Screen.Bait && baitFishPages > 1))
             {
                 bool previous = (pad?.leftShoulder.wasPressedThisFrame ?? false) || (keyboard?.qKey.wasPressedThisFrame ?? false);
                 bool next = (pad?.rightShoulder.wasPressedThisFrame ?? false) || (keyboard?.eKey.wasPressedThisFrame ?? false);
                 if (previous != next)
                 {
+                    if (screen == Screen.Collection)
+                    {
+                        TurnCollectionPage(previous ? -1 : 1);
+                        return;
+                    }
                     int requestedPage = baitFishPage + (next ? 1 : -1);
                     if (figmaLive) DrawFigmaBaitDetails(inspectedBait, requestedPage);
                     else PreviewEquipment(false, inspectedBait, requestedPage);

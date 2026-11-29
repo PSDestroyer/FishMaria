@@ -8,12 +8,14 @@ namespace HappyFishing
         private void DrawShop()
         {
             Background(fishing: shopReturn == Screen.Cast || shopReturn == Screen.Pause);
-            Header("Shop", profile.coins.ToString("N0") + " coins");
+            Header("Shop");
+            Art(new Rect(96, 148, 1088, 438), "Figma/shop-panel", preserveAspect: false);
+            DrawShopCoins();
             Choice rods = Button(new Rect(176, 187, 432, 346), "", () =>
             {
                 OpenRods(Screen.Shop);
             });
-            Art(new Rect(32, 16, 368, 252), "rod1", parent: rods.transform);
+            Art(new Rect(32, 16, 368, 252), "rod" + profile.rod, parent: rods.transform);
             Label(new Rect(12, 275, 408, 54), "Fishing Rods", 36, Gold, parent: rods.transform, title: true);
             Choice bait = Button(new Rect(672, 187, 432, 346), "", () => OpenBait(Screen.Shop));
             Art(new Rect(32, 16, 368, 252), "bait" + (profile.bait / 6), GridUv(profile.bait % 6, 3, 2), bait.transform);
@@ -183,38 +185,26 @@ namespace HappyFishing
         private void DrawCollection()
         {
             Background(fishing: collectionReturn == Screen.Pause);
-            Header("Fish Collection", FishingContent.Worlds[inspectedWorld] + "   •   " + profile.Discovered(inspectedWorld) + " / 16 species");
-            for (int i = 0; i < 16; i++)
+            Header("Fish Collection", CollectionFilterName + "   •   " + CollectionCount);
+            int start = collectionPage * CollectionPageSize;
+            int end = Mathf.Min(start + CollectionPageSize, CollectionSize);
+            for (int i = start; i < end; i++)
             {
-                int index = i;
-                bool found = profile.fish[inspectedWorld * 16 + i].discovered;
-                Choice card = Button(new Rect(68 + i % 8 * 144, 166 + i / 8 * 180, 133, 159), "", () =>
-                {
-                    if (profile.fish[inspectedWorld * 16 + index].discovered)
-                    {
-                        inspectedFish = index;
-                        Show(Screen.Fish);
-                    }
-                }, found ? Blue : Ink);
-                if (found)
-                    CatchIllustration(new Rect(7, 5, 119, 99), inspectedWorld, i, card.transform);
-                else
-                    Label(new Rect(7, 3, 119, 99), "?", 63, Muted, parent: card.transform, title: true);
-                Label(new Rect(5, 105, 123, 46), found ? FishingContent.Species[inspectedWorld][i] : "???", 16,
-                    found ? White : Muted, parent: card.transform, title: true);
+                int slot = i - start;
+                int id = CollectionId(i);
+                bool found = profile.fish[id].discovered;
+                Choice card = Button(new Rect(80 + slot % 5 * 226, 166 + slot / 5 * 180, 207, 159), "",
+                    () => SelectCollectionFish(id), found ? Blue : Ink, preview: () => InspectCollectionFish(id));
+                CatchIllustration(new Rect(12, 5, 183, 99), id / 16, id % 16, card.transform).color = found ? White : Ink;
+                FigmaWorldIcon(new Rect(6, 112, 36, 35), id / 16, card.transform);
+                Label(new Rect(44, 105, 158, 46), found ? FishingContent.Species[id / 16][id % 16] : "???",
+                    20, found ? White : Muted, parent: card.transform, title: true);
             }
-
-            for (int i = 0; i < 4; i++)
-            {
-                int next = i;
-                Button(new Rect(254 + i * 197, 557, 185, 55), FishingContent.Worlds[i], () =>
-                {
-                    inspectedWorld = next;
-                    inspectedFish = 0;
-                    Show(Screen.Collection);
-                }, i == inspectedWorld ? Blue : Ink, 21);
-            }
-            Focus(inspectedFish);
+            Button(new Rect(420, 557, 140, 55), "L  ‹", () => TurnCollectionPage(-1));
+            Label(new Rect(560, 557, 160, 55), CollectionPageCaption, 25, White);
+            Button(new Rect(720, 557, 140, 55), "›  R", () => TurnCollectionPage(1));
+            DrawCollectionFilters(614);
+            Focus(CollectionSlot - start);
             Footer("A  View Fish    B  Back", leave: () => Show(collectionReturn));
         }
 
@@ -253,11 +243,8 @@ namespace HappyFishing
 
         private void MoveFish(int direction)
         {
-            for (int offset = 1; offset < 16; offset++)
+            if (FindNextCollectionFish(direction))
             {
-                int candidate = (inspectedFish + offset * direction + 16) % 16;
-                if (!profile.fish[inspectedWorld * 16 + candidate].discovered) continue;
-                inspectedFish = candidate;
                 Show(Screen.Fish);
                 Focus(choices.Count - (direction > 0 ? 1 : 2));
                 PaintFocus(false);

@@ -15,13 +15,13 @@ namespace HappyFishing
             FigmaText(365, 56, 550, 55, title, 48, "LilitaOne-Regular", FigmaWhite, outline: true);
             if (screen == Screen.Shop)
             {
-                FigmaText(940, 151, 254, 47, profile.coins.ToString("N0") + " coins", 32, "Nunito-ExtraBold",
-                    FigmaWhite, outline: true);
-                DrawFigmaShopCard(175, "Fishing Rods", "rod2", null, () =>
+                Art(new Rect(96, 161, 1088, 456), "Figma/shop-panel", parent: figmaLive, preserveAspect: false);
+                DrawShopCoins();
+                DrawFigmaShopCard(175, "Fishing Rods", "rod" + profile.rod, null, () =>
                 {
                     OpenRods(Screen.Shop);
                 });
-                DrawFigmaShopCard(665, "Bait", "bait" + (profile.bait / 6), BaitIconUv(profile.bait % 6),
+                DrawFigmaShopCard(665, "Bait", "bait-icons" + (profile.bait / 6), GridUv(profile.bait % 6, 3, 2),
                     () => OpenBait(Screen.Shop));
                 back = () => Show(shopReturn);
             }
@@ -51,9 +51,18 @@ namespace HappyFishing
             FigmaChoice(40, 663, 141, 40, back, showFocus: false);
         }
 
+        private void DrawShopCoins()
+        {
+            // The existing HUD texture includes both corners. Sample only its coin counter.
+            Art(new Rect(1076, 26, 179, 60), "Figma/native-hud",
+                new Rect(1066f / 1245, 44f / 130, 179f / 1245, 60f / 130), page, false);
+            FigmaText(1081, 28, 121, 51, profile.coins.ToString("N0"), 32, "Baloo2-ExtraBold",
+                FigmaWhite, parent: page);
+        }
+
         private void DrawFigmaShopCard(float x, string title, string key, Rect? uv, Action select)
         {
-            FigmaArt("light-panel", new Rect(x, 220, 440, 360), figmaLive);
+            Art(new Rect(x, 206, 440, 365), "Figma/bait-card-neutral", parent: figmaLive, preserveAspect: false);
             Art(new Rect(x + 44, 234, 352, 247), key, uv, figmaLive);
             FigmaAction(new Rect(x + 62, 489, 315, 56), title, select);
         }
@@ -263,23 +272,24 @@ namespace HappyFishing
 
         private void FigmaCollection()
         {
-            FigmaWorldIcon(new Rect(926, 103, 59, 58), inspectedWorld);
-            FigmaText(993, 98, 165, 68, FishingContent.Worlds[inspectedWorld] + " " +
-                profile.Discovered(inspectedWorld) + "/16", 28, color: FigmaWhite, align: TextAnchor.MiddleLeft);
-            int start = collectionPage * 10;
-            int end = Mathf.Min(start + 10, 16);
+            Art(new Rect(926, 103, 59, 58), "Figma/title-icon-collection");
+            FigmaText(990, 98, 202, 68, CollectionFilterName + "  " + CollectionCount, 28, color: FigmaWhite, align: TextAnchor.MiddleLeft);
+            int start = collectionPage * CollectionPageSize;
+            int end = Mathf.Min(start + CollectionPageSize, CollectionSize);
             for (int i = start; i < end; i++)
             {
                 int slot = i - start;
-                int index = CollectionSpecies(i);
+                int id = CollectionId(i);
+                int fishWorld = id / 16;
+                int index = id % 16;
                 int x = 77 + slot % 5 * 228;
                 int y = 192 + slot / 5 * 200;
-                bool found = profile.fish[inspectedWorld * 16 + index].discovered;
+                bool found = profile.fish[id].discovered;
                 string tileKey = found ? "fish-tile" : "fish-locked";
                 Rect tileBounds = CollectionTileBounds(tileKey, x, y);
                 RawImage plate = FigmaArt(tileKey, tileBounds);
-                var illustration = DrawCollectionFish(index, x, y, found);
-                var record = profile.fish[inspectedWorld * 16 + index];
+                var illustration = DrawCollectionFish(fishWorld, index, x, y, found);
+                var record = profile.fish[id];
                 if (found && record.showDiscovery)
                 {
                     record.showDiscovery = false;
@@ -287,12 +297,13 @@ namespace HappyFishing
                     Reveal(illustration, Vector2.down * 18, .36f);
                     WaterDrops(x + 107, y + 108, page);
                 }
-                Text name = FigmaText(x + 10, y + 139, 194, 35, found ? FishingContent.Species[inspectedWorld][index] : "???",
+                Text name = FigmaText(x + 40, y + 139, 168, 35, found ? FishingContent.Species[fishWorld][index] : "???",
                     25, "Nunito-ExtraBold", parent: page);
                 while (name.fontSize > 1 && name.preferredWidth > name.rectTransform.rect.width)
                     name.fontSize--;
-                Choice choice = FigmaChoice(x, y, 214, 179, () => SelectFigmaFish(index), () => inspectedFish = index, showFocus: !found);
+                Choice choice = FigmaChoice(x, y, 214, 179, () => SelectCollectionFish(id), () => InspectCollectionFish(id), showFocus: !found);
                 choice.pointerOnly = false;
+                FigmaWorldIcon(new Rect(5, 140, 34, 33), fishWorld, choice.transform);
                 if (found)
                 {
                     choice.visualFocus = selected =>
@@ -305,34 +316,66 @@ namespace HappyFishing
                 }
             }
 
-            Choice selector = FigmaChoice(555, 577, 170, 54, () =>
-            {
-                collectionPage = 1 - collectionPage;
-                inspectedFish = collectionPage * 10;
-                Show(Screen.Collection);
-            });
-            selector.adjust = delta =>
-            {
-                inspectedWorld = (inspectedWorld + delta + 4) % 4;
-                collectionPage = 0;
-                inspectedFish = 0;
-                Show(Screen.Collection);
-                Focus(choices.Count - 3);
-                PaintFocus(false);
-            };
-            FigmaText(565, 609, 150, 25, (collectionPage + 1) + " / 2", 16, color: FigmaWhite, outline: true);
+            FigmaAction(new Rect(476, 582, 99, 48), "L  ‹", () => TurnCollectionPage(-1), fontSize: 23);
+            FigmaArt("button-blue", new Rect(575, 582, 130, 48));
+            FigmaText(575, 582, 130, 48, CollectionPageCaption, 23, color: FigmaWhite, parent: page);
+            FigmaAction(new Rect(705, 582, 99, 48), "›  R", () => TurnCollectionPage(1), fontSize: 23);
+            DrawCollectionFilters(654);
             back = () => Show(collectionReturn);
-            FigmaChoice(1117, 662, 146, 42, () => SelectFigmaFish(inspectedFish), showFocus: false);
+            FigmaChoice(1117, 662, 146, 42, () => SelectCollectionFish(inspectedWorld * 16 + inspectedFish), showFocus: false);
             FigmaChoice(21, 662, 145, 40, back, showFocus: false);
-            int focusedSlot = inspectedFish;
-            for (int i = start; i < end; i++) if (CollectionSpecies(i) == inspectedFish) focusedSlot = i;
-            Focus(Mathf.Clamp(focusedSlot - start, 0, end - start - 1));
+            Focus(CollectionSlot - start);
         }
 
-        private int CollectionSpecies(int slot) => inspectedWorld != 0 ? slot : slot switch
+        private const int CollectionPageSize = 10;
+        private int collectionFilter = -1;
+        private int CollectionOffset => Mathf.Max(0, collectionFilter) * 16;
+        private int CollectionSize => collectionFilter < 0 ? profile.fish.Length : FishingContent.Species[collectionFilter].Length;
+        private string CollectionFilterName => collectionFilter < 0 ? "All" : FishingContent.Worlds[collectionFilter];
+
+        private void DrawCollectionFilters(int y)
         {
-            6 => 7, 7 => 8, 8 => 6, _ => slot
-        };
+            for (int filter = -1; filter < FishingContent.Worlds.Length; filter++)
+            {
+                int worldFilter = filter;
+                string name = filter < 0 ? "All" : FishingContent.Worlds[filter];
+                Rect bounds = new Rect(237 + (filter + 1) * 163, y, 154, 48);
+                System.Action apply = () =>
+                {
+                    collectionFilter = worldFilter;
+                    collectionPage = 0;
+                    InspectCollectionFish(CollectionId(0));
+                    Show(Screen.Collection);
+                };
+                if (figmaLive)
+                    FigmaAction(bounds, name, apply, icon: filter == collectionFilter ? "Motion/check" : null, fontSize: 24);
+                else
+                    Button(bounds, filter == collectionFilter ? "✓ " + name : name, apply);
+            }
+        }
+
+        private int CollectionPages => (CollectionSize + CollectionPageSize - 1) / CollectionPageSize;
+        private string CollectionPageCaption => (collectionPage + 1) + " / " + CollectionPages;
+        private string CollectionCount => (collectionFilter < 0
+            ? System.Array.FindAll(profile.fish, fish => fish.discovered).Length
+            : profile.Discovered(collectionFilter)) + "/" + CollectionSize;
+
+        // Keep the original Figma display order for Lake.
+        private int CollectionId(int slot) => (slot + CollectionOffset) switch { 6 => 7, 7 => 8, 8 => 6, var id => id };
+        private int CollectionSlot => ((inspectedWorld * 16 + inspectedFish) switch { 6 => 8, 7 => 6, 8 => 7, var id => id }) - CollectionOffset;
+
+        private void InspectCollectionFish(int id)
+        {
+            inspectedWorld = id / 16;
+            inspectedFish = id % 16;
+        }
+
+        private void TurnCollectionPage(int direction)
+        {
+            collectionPage = (collectionPage + direction + CollectionPages) % CollectionPages;
+            InspectCollectionFish(CollectionId(collectionPage * CollectionPageSize));
+            Show(Screen.Collection);
+        }
 
         private Rect CollectionTileBounds(string key, int x, int y)
         {
@@ -347,18 +390,18 @@ namespace HappyFishing
             return bounds;
         }
 
-        private RawImage DrawCollectionFish(int species, int x, int y, bool found)
+        private RawImage DrawCollectionFish(int fishWorld, int species, int x, int y, bool found)
         {
             Rect bounds = new Rect(x + 13, y + 8, 188, 130);
-            RawImage art = CatchIllustration(bounds, inspectedWorld, species);
+            RawImage art = CatchIllustration(bounds, fishWorld, species);
             if (!found) art.color = new Color32(21, 26, 31, 255);
             return art;
         }
 
-        private void SelectFigmaFish(int index)
+        private void SelectCollectionFish(int id)
         {
-            if (!profile.fish[inspectedWorld * 16 + index].discovered) return;
-            inspectedFish = index;
+            InspectCollectionFish(id);
+            if (!profile.fish[id].discovered) return;
             Show(Screen.Fish);
         }
 
@@ -366,6 +409,9 @@ namespace HappyFishing
         {
             FishRecord record = profile.fish[inspectedWorld * 16 + inspectedFish];
             CatchIllustration(new Rect(121, 184, 377, 234), inspectedWorld, inspectedFish, figmaLive);
+            // Extend the header's own blue gradient over the baked dropdown glyph.
+            Art(new Rect(1124, 99, 33, 29), "Figma/screen16-chrome",
+                new Rect(1104f / 1207, 1f - 30f / 636, 33f / 1207, 1f / 636), figmaLive, false);
             FigmaWorldIcon(new Rect(924, 84, 59, 58), inspectedWorld);
             FigmaText(982, 79, 158, 68, FishingContent.Worlds[inspectedWorld], 34, "Nunito-ExtraBold", FigmaWhite);
             FigmaText(122, 426, 374, 60, FishingContent.Species[inspectedWorld][inspectedFish], 38, "Baloo2-Bold");
@@ -375,8 +421,18 @@ namespace HappyFishing
             string[] values = { FishingContent.Worlds[inspectedWorld], min.ToString("0.0") + "–" +
                 FishingContent.MaxWeight(inspectedWorld, inspectedFish).ToString("0.0") + " kg", record.best.ToString("0.0") + " kg",
                 record.caught.ToString(), record.stored.ToString() };
+            var labels = new Text[values.Length];
+            int commonSize = 29;
             for (int i = 0; i < values.Length; i++)
-                FigmaText(955, 175 + i * 65, 196, 42, values[i], 29, "Nunito-ExtraBold");
+            {
+                Text label = FigmaText(963, 175 + i * 65, 180, 42, values[i], commonSize, "Nunito-ExtraBold");
+                labels[i] = label;
+                label.horizontalOverflow = HorizontalWrapMode.Overflow;
+                while (label.fontSize > 1 && label.preferredWidth > label.rectTransform.rect.width)
+                    label.fontSize--;
+                commonSize = label.fontSize;
+            }
+            foreach (Text label in labels) label.fontSize = commonSize;
             if (record.stored > 0)
                 FigmaAction(new Rect(676, 543, 401, 70), "Sell Stored Fish", () =>
                 {
@@ -390,19 +446,31 @@ namespace HappyFishing
                 FigmaArt("button-blue", new Rect(676, 543, 401, 70), figmaLive);
                 FigmaText(676, 543, 401, 70, "Sell Stored Fish", 30, color: FigmaWhite);
             }
-            back = () => { collectionPage = inspectedFish / 10; Show(Screen.Collection); };
+            back = () => { collectionPage = CollectionSlot / CollectionPageSize; Show(Screen.Collection); };
             FigmaAction(new Rect(76, 560, 223, 55), "‹  Previous", () => MoveFigmaFish(-1), fontSize: 25);
             FigmaAction(new Rect(336, 560, 223, 55), "Next Fish  ›", () => MoveFigmaFish(1), fontSize: 25);
             FigmaChoice(21, 662, 145, 40, back, showFocus: false);
         }
 
+        private bool FindNextCollectionFish(int direction)
+        {
+            int slot = CollectionSlot;
+            for (int offset = 1; offset < CollectionSize; offset++)
+            {
+                int next = (slot + offset * direction + CollectionSize) % CollectionSize;
+                int id = CollectionId(next);
+                if (!profile.fish[id].discovered) continue;
+                InspectCollectionFish(id);
+                collectionPage = next / CollectionPageSize;
+                return true;
+            }
+            return false;
+        }
+
         private void MoveFigmaFish(int direction)
         {
-            for (int offset = 1; offset < 16; offset++)
+            if (FindNextCollectionFish(direction))
             {
-                int candidate = (inspectedFish + offset * direction + 16) % 16;
-                if (!profile.fish[inspectedWorld * 16 + candidate].discovered) continue;
-                inspectedFish = candidate;
                 Show(Screen.Fish);
                 Focus(choices.Count - (direction > 0 ? 2 : 3));
                 PaintFocus(false);

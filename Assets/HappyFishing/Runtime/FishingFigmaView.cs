@@ -46,7 +46,7 @@ namespace HappyFishing
         private readonly RawImage[] risingBubbles = new RawImage[21];
         private RawImage landingRing;
         private RawImage approachingFish;
-        private RawImage strikePrompt;
+        private RectTransform strikePrompt;
         private RawImage figmaMenu;
         private RawImage titleMenuCenter;
         private RawImage titleMenuRight;
@@ -175,6 +175,8 @@ namespace HappyFishing
                 DrawFishingLocation(world, level);
             else if (screen == Screen.Waiting)
                 DrawUnderwaterScene();
+            else if (screen == Screen.Hook)
+                Art(new Rect(0, 0, 1280, 720), "Swimming/water", preserveAspect: false);
             else if (screen == Screen.Settings)
                 DrawFishingLocation(0, 4);
             else if (screen == Screen.Rods || screen == Screen.Bait || screen == Screen.Collection || screen == Screen.Fish)
@@ -449,10 +451,10 @@ namespace HappyFishing
             Reveal(LocationArt(bounds, inspectedWorld, index, preview.transform, preview: true), Vector2.left * 5);
         }
 
-        private RawImage FigmaWorldIcon(Rect bounds, int index)
+        private RawImage FigmaWorldIcon(Rect bounds, int index, Transform parent = null)
         {
             Rect crop = new Rect(.00725f + .249f * index, .14874f, .23849f, .69675f);
-            return Art(bounds, "worlds", crop, figmaLive, false);
+            return Art(bounds, "worlds", crop, parent ?? figmaLive, false);
         }
 
         private void FigmaHud(bool gear = false)
@@ -497,7 +499,7 @@ namespace HappyFishing
                 track = zone;
                 timeFill = null;
                 if (phase < 2)
-                    strikePrompt = FigmaArt("controller-a", new Rect(0, 0, 56, 56), figmaLive);
+                    DrawStrikePrompt(figmaLive);
                 RepaintMeter(0);
             }
             if (IsMaster)
@@ -511,6 +513,14 @@ namespace HappyFishing
                 FigmaText(140, 556, 1000, 55, "Hold and release ZR to stay in the green zone.", 42,
                     "Baloo2-SemiBold", FigmaWhite, outline: true);
             }
+        }
+
+        private void DrawStrikePrompt(Transform parent)
+        {
+            strikePrompt = Box(parent, "Strike now", new Rect(0, 0, 156, 54));
+            Art(new Rect(0, 0, 156, 54), "Figma/button-yellow", parent: strikePrompt, preserveAspect: false);
+            Art(new Rect(12, 8, 38, 38), "Figma/controller-a", parent: strikePrompt);
+            FigmaText(52, 0, 92, 54, "Now!", 31, "Nunito-ExtraBold", parent: strikePrompt);
         }
 
         private void DrawUnderwaterScene()
@@ -534,7 +544,9 @@ namespace HappyFishing
             landingRing = Art(new Rect(0, 0, 1, 1), "Motion/ring", parent: water);
             baitLine = Panel(new Rect(0, 0, 1.6f, 1), new Color(.85f, .96f, 1f, .6f), water);
             approachingFish = Art(new Rect(0, 0, 174, 98), atlas, GridUv(species, 4, 4), water, false);
+            approachingFish.rectTransform.pivot = new Vector2(0, .5f);
             castBait = DrawCleanBaitIcon(new Rect(0, 0, 104, 104), profile.bait / 6, profile.bait % 6, water);
+            approachingFish.transform.SetAsLastSibling();
         }
 
         private void AnimateUnderwaterBackground()
@@ -564,32 +576,38 @@ namespace HappyFishing
         {
             AnimateUnderwaterBackground();
             const float flightTime = .40f;
-            const float biteTime = .30f;
+            float biteElapsed = elapsed - biteDelay;
             float flight = Mathf.Clamp01(elapsed / flightTime);
-            float swim = Mathf.Clamp01((elapsed - flightTime) / Mathf.Max(.01f, biteDelay - flightTime - biteTime));
-            float bite = Mathf.Clamp01((elapsed - biteDelay + biteTime) / biteTime);
+            float swim = Mathf.Clamp01((elapsed - flightTime) / Mathf.Max(.01f, biteDelay - flightTime));
+            float snap = Mathf.SmoothStep(0, 1, Mathf.Clamp01(biteElapsed / .16f));
+            float pull = Mathf.SmoothStep(0, 1, Mathf.Clamp01((biteElapsed - .26f) / .31f));
+            float settle = Mathf.SmoothStep(0, 1, Mathf.Clamp01((biteElapsed - .58f) / .20f));
 
             // One clock drives the cast, the approaching fish and the tug, including after pause.
             float waterY = 193f;
             float floatX = Mathf.Lerp(365f, 635f, flight);
             float floatY = Mathf.Lerp(282f, waterY, flight) - 118f * Mathf.Sin(flight * Mathf.PI);
-            floatY += Mathf.Sin((elapsed - flightTime) * 5f) * 4f * swim * (1f - bite);
-            floatY += 42f * Mathf.SmoothStep(0, 1, bite);
+            floatY += Mathf.Sin((elapsed - flightTime) * 5f) * 4f * swim * (1f - snap);
+            floatY += 48f * pull - 7f * settle;
+            floatX += 78f * pull - 9f * settle;
             castBait.rectTransform.anchoredPosition = new Vector2(floatX - 52, -floatY + 52);
             Vector2 eyelet = BaitEyelets[profile.bait];
-            Place(baitLine.rectTransform, new Rect(floatX + eyelet.x - .8f, 0, 1.6f, floatY + eyelet.y));
+            float sideways = floatX - Mathf.Lerp(365f, 635f, flight);
+            float depth = floatY + eyelet.y;
+            Place(baitLine.rectTransform, new Rect(floatX - sideways + eyelet.x, 0, 1.6f + pull,
+                new Vector2(sideways, depth).magnitude));
+            baitLine.rectTransform.localRotation = Quaternion.Euler(0, 0, Mathf.Atan2(sideways, depth) * Mathf.Rad2Deg);
 
             float ripple = Mathf.Clamp01((elapsed - flightTime) / .45f);
-            if (bite > 0) ripple = bite;
             float diameter = Mathf.Lerp(42f, 165f, ripple);
             Place(landingRing.rectTransform, new Rect(635f - diameter / 2, waterY + 12 - diameter / 6, diameter, diameter / 3));
             landingRing.color = new Color(1, 1, 1, elapsed < flightTime ? 0 : 1 - ripple);
 
             float approach = Mathf.SmoothStep(0, 1, swim);
-            Vector2 fishSize = approachingFish.rectTransform.sizeDelta;
-            float noseX = Mathf.Lerp(1040, 638, approach);
+            float noseX = Mathf.Lerp(1040, 677, approach) - 55f * snap + sideways;
             float noseY = Mathf.Lerp(282, floatY + 7, approach) + (1 - approach) * 5 * Mathf.Sin(elapsed * 5);
-            approachingFish.rectTransform.anchoredPosition = new Vector2(noseX, -noseY + fishSize.y * .5f);
+            approachingFish.rectTransform.anchoredPosition = new Vector2(noseX, -noseY);
+            approachingFish.rectTransform.localRotation = Quaternion.Euler(0, 0, -12f * pull + 6f * settle);
             approachingFish.rectTransform.localScale = new Vector3(1 + .025f * Mathf.Sin(elapsed * 8), 1, 1);
             approachingFish.color = new Color(.78f, .93f, 1f, Mathf.Clamp01(swim * 5));
 
@@ -599,7 +617,7 @@ namespace HappyFishing
             Rect fillBounds = figmaLayers["wait-fill"].Bounds;
             Rect fishBounds = figmaLayers["wait-fish"].Bounds;
             fillBounds.width = Mathf.Max(2, fillBounds.width * progress / .81f);
-            fishBounds.y += Mathf.Sin(elapsed * 5f) * 4f + Mathf.Sin(bite * Mathf.PI) * 10f;
+            fishBounds.y += Mathf.Sin(elapsed * 5f) * 4f + Mathf.Sin(snap * Mathf.PI) * 10f;
             fishBounds.x += (progress - .81f) * 420f;
             Place(waitingFill.rectTransform, fillBounds);
             Place(waitingFish.rectTransform, fishBounds);

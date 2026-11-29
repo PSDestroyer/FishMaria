@@ -110,7 +110,7 @@ namespace HappyFishing
             {
                 elapsed += delta;
                 UpdateFigmaWaiting();
-                if (elapsed >= biteDelay) BeginHook();
+                if (elapsed >= biteDelay + BiteDuration) BeginHook();
             }
             else if (screen == Screen.Hook)
             {
@@ -265,6 +265,9 @@ namespace HappyFishing
             value = FishingContent.FishValue(world, species, weight);
             return true;
         }
+
+        // The bite begins at the end of the approach. The hook timer starts after the tug.
+        private const float BiteDuration = .84f;
 
         private void BeginHook()
         {
@@ -450,9 +453,10 @@ namespace HappyFishing
         private void OpenCollection(Screen origin)
         {
             collectionReturn = origin;
+            collectionFilter = -1;
             collectionPage = 0;
             inspectedFish = 0;
-            inspectedWorld = origin == Screen.Title ? profile.selectedWorld : world;
+            inspectedWorld = 0;
             Show(Screen.Collection);
         }
 

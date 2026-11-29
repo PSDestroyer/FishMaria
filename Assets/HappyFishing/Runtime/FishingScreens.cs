@@ -147,6 +147,7 @@ namespace HappyFishing
                 "Press A when the red line is in the green zone.";
             if (profile.hints || IsMaster)
                 Label(new Rect(261, 463, 758, 62), hint, 24, White);
+            if (phase < 2) DrawStrikePrompt(page);
             RepaintMeter(phase == 2 ? 0 : 1);
             Footer(phase == 2 ? "ZR  Reel    +  Pause" : "A  Hook    +  Pause");
         }
@@ -154,7 +155,14 @@ namespace HappyFishing
         private void RepaintMeter(float fraction)
         {
             if (!track) return;
-            if (figmaFrame == 6)
+            if (strikePrompt)
+            {
+                bool designedMeter = figmaFrame == 6 && figmaLive;
+                float center = designedMeter ? 204 + 904 * target : 324 + 632 * target;
+                Place(strikePrompt, new Rect(center - 78, designedMeter ? 487 : 405, 156, 54));
+                strikePrompt.gameObject.SetActive(InsideZone);
+            }
+            if (figmaFrame == 6 && figmaLive)
             {
                 const float meterWidth = 904f;
                 float widthOfZone = meterWidth * zoneWidth;
@@ -166,11 +174,6 @@ namespace HappyFishing
                 markerBounds.x += 204f + meterWidth * indicator - 532.5f;
                 Place(zone, zoneBounds);
                 Place(marker, markerBounds);
-                if (strikePrompt)
-                {
-                    strikePrompt.enabled = InsideZone;
-                    Place(strikePrompt.rectTransform, new Rect(204f + meterWidth * target - 28, 485, 56, 56));
-                }
                 if (timeFill)
                     Place(timeFill, new Rect(390, 523, 500 * Mathf.Clamp01(fraction), 12));
                 return;
