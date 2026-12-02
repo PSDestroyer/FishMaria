@@ -318,6 +318,7 @@ namespace HappyFishing
             Panel(new Rect(193, 116, 894, 474), Ink);
             Label(new Rect(210, 137, 860, 79), IsMaster ? "Master Fish Caught!" : "Nice Catch!", 57, Gold, title: true);
             Rect fishBounds = new Rect(240, 223, 393, 267);
+            DrawCatchCelebration(fishBounds, page);
             CatchIllustration(fishBounds, world, species);
             Label(new Rect(637, 231, 400, 82), FishingContent.Species[world][species], 38, White, title: true);
             Label(new Rect(637, 321, 400, 108),
@@ -396,15 +397,22 @@ namespace HappyFishing
         private void DrawUnlock()
         {
             Background();
-            bool finished = screen == Screen.Finished;
-            Header(finished ? "Collection Complete!" : "New World Unlocked!");
-            int next = finished ? 3 : world + 1;
+            if (screen == Screen.Finished)
+            {
+                Header("Collection Complete!");
+                Panel(new Rect(292, 220, 696, 269), new Color32(183, 226, 246, 255));
+                DrawFinaleAward(page);
+                Button(new Rect(458, 528, 364, 64), "Continue", CloseFinale);
+                Footer("A  Continue    B  Worlds", leave: CloseFinale);
+                return;
+            }
+
+            Header("New World Unlocked!");
+            int next = world + 1;
             Panel(new Rect(276, 162, 728, 385), Ink);
             WorldIcon(new Rect(476, 172, 328, 213), next);
-            Label(new Rect(296, 377, 688, 56), finished ? "All 64 species discovered" : FishingContent.Worlds[next],
-                38, Gold, title: true);
-            Label(new Rect(306, 444, 668, 72), finished ? "Every world's Master Fish has found its place in your collection."
-                : FishingContent.WorldDescriptions[next], 23, White);
+            Label(new Rect(296, 377, 688, 56), FishingContent.Worlds[next], 38, Gold, title: true);
+            Label(new Rect(306, 444, 668, 72), FishingContent.WorldDescriptions[next], 23, White);
             Action leave = () =>
             {
                 profile.announced[world] = true;

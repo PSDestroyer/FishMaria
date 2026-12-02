@@ -736,11 +736,13 @@ namespace HappyFishing
         private void FigmaCatch()
         {
             FigmaHud();
+            var fishBounds = new Rect(365, 98, 550, 287);
+            DrawCatchCelebration(fishBounds, figmaLive);
             Reveal(FigmaArt("motion-title-7", parent: figmaLive), Vector2.down * 18, .29f, 1.5f, .58f);
-            RawImage caught = CatchIllustration(new Rect(365, 98, 550, 287), world, species, figmaLive);
+            RawImage caught = CatchIllustration(fishBounds, world, species, figmaLive);
             Accent("ring", new Rect(500, 310, 280, 58), Vector2.zero, .42f);
             StartCoroutine(LeapIntoCatch(caught));
-            WaterDrops(640, 327, delay: .16f);
+            if (!IsMaster) WaterDrops(640, 327, delay: .16f);
             Glint(800, 152, .76f);
             if (IsMaster)
             {

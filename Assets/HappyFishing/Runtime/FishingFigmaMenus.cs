@@ -25,27 +25,21 @@ namespace HappyFishing
                     () => OpenBait(Screen.Shop));
                 back = () => Show(shopReturn);
             }
+            else if (screen == Screen.Finished)
+            {
+                FigmaArt("light-panel", new Rect(292, 220, 696, 269), figmaLive);
+                DrawFinaleAward(figmaLive);
+                back = CloseFinale;
+                FigmaArt("button-yellow", new Rect(482, 528, 315, 56), figmaLive);
+                FigmaText(498, 529, 283, 54, "Continue", 33, "Nunito-ExtraBold");
+                FigmaChoice(482, 528, 315, 56, back);
+            }
             else
             {
                 FigmaArt("light-panel", new Rect(292, 220, 696, 269), figmaLive);
-                FigmaText(331, 252, 618, 182,
-                    screen == Screen.Credits ? GameTitle + "\n\n" + Tr("Concept, visual design and artwork") + "\nMaria Racila" :
-                    "All 64 species discovered", 36, "Baloo2-Bold");
-                if (screen == Screen.Credits) back = () => Show(Screen.Title);
-                else
-                {
-                    back = () =>
-                    {
-                        profile.announced[world] = true;
-                        inspectedWorld = world;
-                        MarkDirty();
-                        Save(true);
-                        Show(Screen.Worlds);
-                    };
-                    FigmaArt("button-yellow", new Rect(482, 528, 315, 56), figmaLive);
-                    FigmaText(488, 529, 303, 54, "Continue", 33, "Nunito-ExtraBold");
-                    FigmaChoice(482, 528, 315, 56, back);
-                }
+                FigmaText(331, 252, 618, 182, GameTitle + "\n\n" + Tr("Concept, visual design and artwork") + "\nMaria Racila",
+                    36, "Baloo2-Bold");
+                back = () => Show(Screen.Title);
             }
             FigmaArt("button-back");
             FigmaChoice(40, 663, 141, 40, back, showFocus: false);

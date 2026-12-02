@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: 37f5e23c2dee4ef29636ef97ffd4b3b9
+AudioImporter:
+  externalObjects: {}
+  serializedVersion: 8
+  defaultSettings:
+    serializedVersion: 2
+    loadType: 0
+    sampleRateSetting: 0
+    sampleRateOverride: 24000
+    compressionFormat: 0
+    quality: 0.72
+    conversionMode: 0
+    preloadAudioData: 1
+  platformSettingOverrides: {}
+  forceToMono: 0
+  normalize: 0
+  loadInBackground: 0
+  ambisonic: 0
+  3D: 0
+  userData: "CC0 recording: Vesperia94 https://freesound.org/s/403057/. Trimmed and leveled for Fishy Pop."
+  assetBundleName:
+  assetBundleVariant:

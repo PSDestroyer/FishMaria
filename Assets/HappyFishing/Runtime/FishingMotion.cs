@@ -6,6 +6,8 @@ namespace HappyFishing
 {
     internal sealed partial class FishingGame
     {
+        private const float CatchCelebrationDelay = .12f;
+
         // Only artwork moves. Buttons retain their normal position and navigation state.
         private void Reveal(Graphic art, Vector2 offset, float seconds = .22f, float tilt = 0f, float delay = 0f)
         {
@@ -110,6 +112,62 @@ namespace HappyFishing
                 Accent("bubble", new Rect(x + side * (30 + i * 8), y, size, size),
                     new Vector2(side * (20 + i * 10), 28 + i * 8), .46f, delay + i * .035f, parent);
             }
+        }
+
+        private void DrawCatchCelebration(Rect fishBounds, Transform parent)
+        {
+            if (IsMaster)
+            {
+                DrawMasterSplash(fishBounds, parent);
+                return;
+            }
+            if (!IsFirstCatch) return;
+
+            float width = fishBounds.width * 1.17f;
+            float height = fishBounds.height * .91f;
+            var bounds = new Rect(fishBounds.center.x - width * .5f, fishBounds.center.y - height * .61f, width, height);
+            RawImage rays = Art(bounds, "Motion/catch-rays", parent: parent, preserveAspect: false);
+            StartCoroutine(AnimateArt(rays, Vector2.zero, .92f, 5f, true, CatchCelebrationDelay, expand: true));
+        }
+
+        private void DrawMasterSplash(Rect fishBounds, Transform parent)
+        {
+            RectTransform splash = Box(parent, "Master Fish splash", new Rect(fishBounds.center, Vector2.zero));
+            var spread = new Vector2(fishBounds.width / 550f, fishBounds.height / 287f);
+            for (int i = 0; i < 12; i++)
+            {
+                int pair = i / 2;
+                float side = i % 2 == 0 ? -1f : 1f;
+                float size = (29f + 6f * (pair % 3)) * spread.y;
+                Vector2 start = Vector2.Scale(new Vector2(side * (65f + pair * 10f), -30f), spread);
+                Vector2 velocity = Vector2.Scale(new Vector2(side * (155f + pair * 45f), 510f - pair * 31f), spread);
+                Rect uv = side < 0f ? new Rect(1f, 0f, -1f, 1f) : ArtFull;
+                RawImage drop = Art(new Rect(0f, 0f, size, size), "Motion/catch-drop", uv, splash, false);
+                drop.rectTransform.pivot = new Vector2(.5f, .5f);
+                StartCoroutine(AnimateSplashDrop(drop, start, velocity, side, spread.y,
+                    CatchCelebrationDelay + pair * .022f + (side > 0f ? .018f : 0f)));
+            }
+            Destroy(splash.gameObject, 1.2f);
+        }
+
+        private IEnumerator AnimateSplashDrop(RawImage drop, Vector2 start, Vector2 velocity,
+            float side, float verticalScale, float delay)
+        {
+            RectTransform rect = drop.rectTransform;
+            const float duration = .72f;
+            float startTime = Time.unscaledTime + delay;
+            while (drop && drop.gameObject.activeInHierarchy)
+            {
+                float age = Mathf.Clamp(Time.unscaledTime - startTime, 0f, duration);
+                rect.anchoredPosition = start + velocity * age + Vector2.down * (410f * verticalScale * age * age);
+                rect.localRotation = Quaternion.Euler(0f, 0f, side * (34f - 140f * age));
+                rect.localScale = Vector3.one * Mathf.Lerp(.72f, 1f, Mathf.Clamp01(age / .17f));
+                float alpha = Mathf.Clamp01(age * 22f) * Mathf.Clamp01((duration - age) * 6f);
+                drop.color = new Color(1f, 1f, 1f, alpha);
+                if (age >= duration) break;
+                yield return null;
+            }
+            if (drop) Destroy(drop.gameObject);
         }
 
         private void Glint(float x, float y, float delay = 0) =>

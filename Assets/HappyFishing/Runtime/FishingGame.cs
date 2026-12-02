@@ -56,6 +56,14 @@ namespace HappyFishing
 
         private LevelRecord Progress => profile.levels[world * 6 + level];
         private bool IsMaster => species == 15;
+        private bool IsFirstCatch
+        {
+            get
+            {
+                FishRecord fish = profile.fish[world * 16 + species];
+                return fish.caught == 0 && !fish.discovered;
+            }
+        }
         private bool IsFirstLevel => world == 0 && level == 0;
         private bool IsReeling => phase == ReelPhase;
         private bool ReelNeedsRelease => lineTension >= ReelRedTension;
@@ -117,6 +125,7 @@ namespace HappyFishing
             }
             if (dirty && Time.unscaledTime >= nextSave) Save(false);
             ReadControls();
+            UpdateAmbience(delta);
             if (screen == Screen.Waiting)
             {
                 elapsed += delta;
@@ -176,6 +185,8 @@ namespace HappyFishing
         {
             screen = destination;
             notice = message;
+            SelectMusic();
+            SelectAmbience();
             BuildView();
         }
 
@@ -361,7 +372,7 @@ namespace HappyFishing
             else if (reelProgress >= 1f)
             {
                 Pulse(.19f, .4f);
-                PlayCue(3);
+                PlayCatchCue();
                 Show(Screen.Catch);
             }
             else PaintReel(reeling);
@@ -425,7 +436,7 @@ namespace HappyFishing
                 Progress.coins += value;
             }
             MarkDirty();
-            if (!CompleteLevelIfReady()) Show(Screen.Cast);
+            if (!CompleteLevelIfReady() && !TryShowFinale()) Show(Screen.Cast);
         }
 
         private bool CompleteLevelIfReady()
@@ -446,9 +457,10 @@ namespace HappyFishing
 
         private void ContinueAfterResults()
         {
-            if (profile.Discovered(world) == 16 && !profile.announced[world])
+            if (TryShowFinale()) return;
+            if (world < 3 && profile.Discovered(world) == 16 && !profile.announced[world])
             {
-                Show(world < 3 ? Screen.WorldUnlocked : Screen.Finished);
+                Show(Screen.WorldUnlocked);
                 return;
             }
             ReturnToLevels();
@@ -456,14 +468,33 @@ namespace HappyFishing
 
         private void OpenWorlds()
         {
-            for (int previousWorld = 0; previousWorld < 4; previousWorld++)
+            for (int previousWorld = 0; previousWorld < 3; previousWorld++)
             {
                 if (profile.Discovered(previousWorld) < 16 || profile.announced[previousWorld] ||
                     !profile.levels[previousWorld * 6 + 5].complete) continue;
                 world = previousWorld;
-                Show(world < 3 ? Screen.WorldUnlocked : Screen.Finished);
+                Show(Screen.WorldUnlocked);
                 return;
             }
+            if (!TryShowFinale()) Show(Screen.Worlds);
+        }
+
+        private bool TryShowFinale()
+        {
+            if (profile.announced[3] || !profile.levels[23].complete) return false;
+            foreach (FishRecord fish in profile.fish)
+                if (!fish.discovered) return false;
+            world = 3;
+            Show(Screen.Finished);
+            return true;
+        }
+
+        private void CloseFinale()
+        {
+            profile.announced[world] = true;
+            inspectedWorld = world;
+            MarkDirty();
+            Save(true);
             Show(Screen.Worlds);
         }
 
