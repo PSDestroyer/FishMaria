@@ -193,7 +193,7 @@ namespace HappyFishing
             }
             else
             {
-                string variant = screen == Screen.OutOfBait ? "-empty" : screen == Screen.Hook && phase == 2 ? "-reel" :
+                string variant = screen == Screen.OutOfBait ? "-empty" : screen == Screen.Hook && IsReeling ? "-reel" :
                     screen == Screen.Levels ? "-lake" : "-chrome";
                 if (!FigmaArt(prefix + variant)) FigmaArt(prefix + "-chrome");
             }
@@ -489,6 +489,12 @@ namespace HappyFishing
                 return;
             }
 
+            if (IsReeling)
+            {
+                DrawReel(figmaLive);
+                return;
+            }
+
             if (phase == 0) WaterDrops(640, 332);
             RawImage fill = FigmaArt("hook-zone", parent: figmaLive);
             RawImage line = FigmaArt("hook-line", parent: figmaLive);
@@ -497,22 +503,12 @@ namespace HappyFishing
                 zone = fill.rectTransform;
                 marker = line.rectTransform;
                 track = zone;
-                timeFill = null;
-                if (phase < 2)
-                    DrawStrikePrompt(figmaLive);
+                DrawStrikePrompt(figmaLive);
                 RepaintMeter(0);
             }
             if (IsMaster)
                 FigmaText(393, 282, 510, 46, "Master Fish  " + (phase + 1) + " / 3", 32,
                     "LilitaOne-Regular", FigmaGold, outline: true);
-            if (phase == 2)
-            {
-                RawImage tension = FigmaArt("wait-fill", new Rect(390, 523, 500, 12), figmaLive);
-                timeFill = tension ? tension.rectTransform : null;
-                RepaintMeter(0);
-                FigmaText(140, 556, 1000, 55, "Hold and release ZR to stay in the green zone.", 42,
-                    "Baloo2-SemiBold", FigmaWhite, outline: true);
-            }
         }
 
         private void DrawStrikePrompt(Transform parent)

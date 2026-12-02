@@ -7,6 +7,7 @@ namespace HappyFishing
         private AudioSource musicSource;
         private AudioSource effectsSource;
         private AudioClip[] cues;
+        private AudioClip levelCompleteCue;
 
         private void CreateAudio()
         {
@@ -15,6 +16,7 @@ namespace HappyFishing
             musicSource.loop = true;
             effectsSource = gameObject.AddComponent<AudioSource>();
             effectsSource.playOnAwake = false;
+            levelCompleteCue = Resources.Load<AudioClip>("HappyFishing/level-complete");
             cues = new[]
             {
                 BuildClip("Confirm", new[] { 72, 76 }, .055f, .24f),
@@ -42,6 +44,9 @@ namespace HappyFishing
         private void OnDestroy()
         {
             pad?.ResetHaptics();
+            Destroy(reelSafeSprite);
+            Destroy(reelYellowSprite);
+            Destroy(reelRedSprite);
             if (musicSource && musicSource.clip) Destroy(musicSource.clip);
             if (cues == null) return;
             foreach (AudioClip cue in cues) Destroy(cue);

@@ -6,6 +6,23 @@ namespace HappyFishing
 {
     internal sealed partial class FishingGame
     {
+        // Inner edge of the track in the Figma reel frame.
+        private const float ReelFillWidth = 902f;
+        private const float ReelFillHeight = 83f;
+        private const float ReelFillLeft = 205f;
+        private const float ReelFillCenterY = 419f;
+
+        private Text reelInstruction;
+        private RectTransform reelInputGlyph;
+        private Image reelLine;
+        private RawImage reelingFish;
+        private RectTransform reelFill;
+        private Image reelYellowFill;
+        private Image reelRedFill;
+        private Sprite reelSafeSprite;
+        private Sprite reelYellowSprite;
+        private Sprite reelRedSprite;
+
         private void DrawTitle()
         {
             Background(dim: false);
@@ -135,6 +152,12 @@ namespace HappyFishing
                 return;
             }
 
+            if (IsReeling)
+            {
+                DrawReel(page);
+                return;
+            }
+
             Panel(new Rect(224, 227, 832, 342), Ink);
             string title = IsMaster ? "Master Fish  •  " + (phase + 1) + " / 3" : "Fish On!";
             Label(new Rect(248, 244, 784, 85), title, 57, Gold, title: true);
@@ -143,13 +166,98 @@ namespace HappyFishing
             marker = Panel(new Rect(0, 0, 8, 48), Red, track).rectTransform;
             Panel(new Rect(324, 424, 632, 8), Blue);
             timeFill = Panel(new Rect(324, 424, 632, 8), Sky).rectTransform;
-            string hint = phase == 2 ? "Hold and release ZR to keep the red line in the green zone." :
-                "Press A when the red line is in the green zone.";
             if (profile.hints || IsMaster)
-                Label(new Rect(261, 463, 758, 62), hint, 24, White);
-            if (phase < 2) DrawStrikePrompt(page);
-            RepaintMeter(phase == 2 ? 0 : 1);
-            Footer(phase == 2 ? "ZR  Reel    +  Pause" : "A  Hook    +  Pause");
+                Label(new Rect(261, 463, 758, 62), "Press A when the red line is in the green zone.", 24, White);
+            DrawStrikePrompt(page);
+            RepaintMeter(1);
+            Footer("A  Hook    +  Pause");
+        }
+
+        private void DrawReel(Transform parent)
+        {
+            bool designed = figmaLive != null;
+            if (!designed)
+                Panel(new Rect(180, 360, 950, 115), Ink, parent);
+            if (IsMaster)
+                FigmaText(39, 110, 310, 44, "Master Fish  3 / 3", 30, "LilitaOne-Regular",
+                    FigmaGold, TextAnchor.MiddleLeft, parent, outline: true);
+            reelLine = Panel(new Rect(640, 278, 2, 40), FigmaWhite, parent);
+            reelingFish = Art(new Rect(640, 290, 120, 68), "Swimming/fish" + world,
+                GridUv(species, 4, 4), parent, false);
+            reelFill = DrawReelFill(parent, "Figma/reel-fill-green", ref reelSafeSprite).rectTransform;
+            reelYellowFill = DrawReelFill(parent, "Figma/reel-fill-yellow", ref reelYellowSprite);
+            reelRedFill = DrawReelFill(parent, "Figma/reel-fill-red", ref reelRedSprite);
+
+            RectTransform noticeRow = Box(parent, "Reel notice", new Rect(120, 531, 1040, 64));
+            var noticeLayout = noticeRow.gameObject.AddComponent<HorizontalLayoutGroup>();
+            noticeLayout.childAlignment = TextAnchor.MiddleCenter;
+            noticeLayout.childControlWidth = noticeLayout.childControlHeight = true;
+            noticeLayout.childForceExpandWidth = noticeLayout.childForceExpandHeight = false;
+            noticeLayout.spacing = 12f;
+
+            reelInputGlyph = Box(noticeRow, "Reel input glyph", Rect.zero);
+            var glyphSize = reelInputGlyph.gameObject.AddComponent<LayoutElement>();
+            glyphSize.preferredWidth = 50f;
+            glyphSize.preferredHeight = 38f;
+            Art(new Rect(0, 0, 50, 38), "Figma/light-panel", parent: reelInputGlyph, preserveAspect: false);
+            FigmaText(0, 0, 50, 38, "ZR", 24, "Nunito-ExtraBold",
+                FigmaInk, parent: reelInputGlyph);
+            reelInstruction = FigmaText(0, 0, 0, 0, "", 43, "Baloo2-SemiBold",
+                FigmaWhite, parent: noticeRow, outline: true);
+            FigmaText(390, 613, 500, 32, "+  Pause", 22,
+                "Baloo2-SemiBold", FigmaWhite, parent: parent, outline: true);
+            PaintReel(ReelHeld);
+        }
+
+        private Image DrawReelFill(Transform parent, string artworkKey, ref Sprite sprite)
+        {
+            var fill = Box(parent, artworkKey, Rect.zero).gameObject.AddComponent<Image>();
+            fill.raycastTarget = false;
+            if (!sprite)
+            {
+                Texture2D texture = Texture(artworkKey);
+                if (!texture)
+                {
+                    fill.enabled = false;
+                    return fill;
+                }
+
+                float cap = Mathf.Ceil(texture.height * .5f);
+                sprite = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height),
+                    new Vector2(.5f, .5f), 100f, 0, SpriteMeshType.FullRect, new Vector4(cap, 0, cap, 0));
+            }
+
+            fill.sprite = sprite;
+            fill.type = Image.Type.Sliced;
+            fill.pixelsPerUnitMultiplier = sprite.rect.height / ReelFillHeight;
+            return fill;
+        }
+
+        private void PaintReel(bool reeling)
+        {
+            bool needsRelease = ReelNeedsRelease;
+            reelInputGlyph.gameObject.SetActive(!needsRelease || reeling);
+            reelInstruction.text = needsRelease ? (reeling ? "Let go!" : "Keep it released.") : "Hold to reel.";
+            reelInstruction.color = needsRelease && reeling ? FigmaGold : FigmaWhite;
+            const float yellowTension = .38f;
+            float yellowAmount = Mathf.InverseLerp(ReelSafeTension, yellowTension, lineTension);
+            float redAmount = needsRelease ? 1f : .45f * Mathf.InverseLerp(yellowTension, ReelRedTension, lineTension);
+            reelYellowFill.color = new Color(1f, 1f, 1f, yellowAmount);
+            reelRedFill.color = new Color(1f, 1f, 1f, redAmount);
+            float width = ReelFillWidth * reelProgress;
+            float height = Mathf.Min(width, ReelFillHeight);
+            Rect fillBounds = new Rect(ReelFillLeft, ReelFillCenterY - .5f * height, width, height);
+            Place(reelFill, fillBounds);
+            Place(reelYellowFill.rectTransform, fillBounds);
+            Place(reelRedFill.rectTransform, fillBounds);
+
+            float fishX = 640f + (fishSurging ? 35f + Mathf.Sin(elapsed * 45f) * 17f : Mathf.Sin(elapsed * 5f) * 12f);
+            float fishY = Mathf.Lerp(323f, 303f, reelProgress);
+            Place(reelingFish.rectTransform, new Rect(fishX, fishY - 32, 120, 68));
+            Vector2 line = new Vector2(fishX + 12f - 640f, fishY - 278f);
+            Place(reelLine.rectTransform, new Rect(639, 278, fishSurging ? 3f : 2f, line.magnitude));
+            reelLine.rectTransform.localRotation = Quaternion.Euler(0f, 0f, Mathf.Atan2(line.x, line.y) * Mathf.Rad2Deg);
+            reelLine.color = fishSurging ? Color.Lerp(FigmaGold, Red, lineTension) : FigmaWhite;
         }
 
         private void RepaintMeter(float fraction)
@@ -174,8 +282,6 @@ namespace HappyFishing
                 markerBounds.x += 204f + meterWidth * indicator - 532.5f;
                 Place(zone, zoneBounds);
                 Place(marker, markerBounds);
-                if (timeFill)
-                    Place(timeFill, new Rect(390, 523, 500 * Mathf.Clamp01(fraction), 12));
                 return;
             }
             const float width = 632;

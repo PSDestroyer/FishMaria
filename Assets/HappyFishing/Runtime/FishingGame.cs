@@ -13,7 +13,9 @@ namespace HappyFishing
         }
 
         private const float MasterPhaseTime = 14f;
-        private const float MasterReelTime = 1.25f;
+        private const int ReelPhase = 2;
+        private const float ReelSafeTension = .12f;
+        private const float ReelRedTension = .75f;
 
         private SaveManager saveManager;
         private FishingProfile profile;
@@ -40,7 +42,9 @@ namespace HappyFishing
         private float indicator;
         private float target;
         private float zoneWidth;
-        private float hold;
+        private float reelProgress;
+        private float lineTension;
+        private bool fishSurging;
         private float biteDelay;
         private float totalPlayTime;
         private float nextSave;
@@ -51,6 +55,11 @@ namespace HappyFishing
 
         private LevelRecord Progress => profile.levels[world * 6 + level];
         private bool IsMaster => species == 15;
+        private bool IsFirstLevel => world == 0 && level == 0;
+        private bool IsReeling => phase == ReelPhase;
+        private bool ReelNeedsRelease => lineTension >= ReelRedTension;
+        private bool ReelHeld => (pad?.rightTrigger.isPressed ?? false) ||
+            (Keyboard.current?.rightShiftKey.isPressed ?? false);
         private bool IsFishing => screen == Screen.Cast || screen == Screen.Waiting || screen == Screen.Hook;
         private string CurrentWorld => FishingContent.Worlds[world];
         private string CurrentLocation => FishingContent.Locations[world][level];
@@ -215,7 +224,8 @@ namespace HappyFishing
             }
             if (!ChooseFish())
             {
-                Show(Screen.Cast, "Choose bait and a rod suited to this location.");
+                Show(Screen.Cast, IsFirstLevel ? "Choose bait for Roach or Perch." :
+                    "Choose bait and a rod suited to this location.");
                 return;
             }
             profile.baitStock[profile.bait]--;
@@ -238,7 +248,7 @@ namespace HappyFishing
             {
                 int choices = 0;
                 int freshChoices = 0;
-                int limit = Mathf.Min(15, (level + 1) * 3);
+                int limit = IsFirstLevel ? 2 : Mathf.Min(15, (level + 1) * 3);
                 species = -1;
                 for (int i = 0; i < limit; i++)
                 {
@@ -280,7 +290,6 @@ namespace HappyFishing
         private void StartHookPhase()
         {
             elapsed = 0;
-            hold = 0;
             indicator = phase == 1 ? 1f : 0f;
             target = phase == 0 ? Random.Range(.37f, .65f) : .5f;
             if (IsMaster)
@@ -299,43 +308,84 @@ namespace HappyFishing
         private void AdvanceHook(float delta)
         {
             elapsed += delta;
-            float timeLimit = IsMaster ? MasterPhaseTime : 7f;
-            if (phase == 2)
+            if (IsReeling)
             {
-                bool pulling = (pad?.rightTrigger.isPressed ?? false) || (Keyboard.current?.rightShiftKey.isPressed ?? false);
-                target = .5f + Mathf.Sin(elapsed * .9f) * .05f;
-                indicator = Mathf.Clamp01(indicator + delta * (pulling ? .26f : -.18f));
-                if (InsideZone) hold += delta;
-                RepaintMeter(hold / MasterReelTime);
-                if (hold >= MasterReelTime) HookSucceeded();
+                AdvanceReel(delta);
+                return;
+            }
+            float timeLimit = IsMaster ? MasterPhaseTime : 7f;
+            float speed = IsMaster
+                ? (profile.easy ? .29f : .36f) + .04f * phase
+                : (profile.easy ? .61f : .80f) + .075f * level;
+            float travel = Mathf.PingPong(elapsed * speed, 1f);
+            indicator = phase == 1 ? 1f - travel : travel;
+            if (phase == 1) target = .5f + .07f * Mathf.Sin(elapsed * 1.2f);
+            RepaintMeter(1f - elapsed / timeLimit);
+            if (elapsed >= timeLimit) Escape();
+        }
+
+        private void AdvanceReel(float delta)
+        {
+            const float reactionTime = .40f;
+            const float slackDrift = .08f;
+            float cycle = elapsed % 5.1f;
+            bool shortBursts = species % 2 == 1;
+            float timeSinceTug = shortBursts
+                ? cycle - (cycle >= 3f ? 3f : 1.20f)
+                : cycle - 1.35f;
+            float tugDuration = shortBursts ? .95f : 1.40f;
+            bool surging = timeSinceTug >= 0f && timeSinceTug < tugDuration;
+            if (surging && !fishSurging) Pulse(.20f, .38f);
+            fishSurging = surging;
+
+            bool reeling = ReelHeld;
+            if (!reeling)
+            {
+                lineTension = Mathf.Max(0f, lineTension - delta * .8f);
+                reelProgress = Mathf.Max(0f, reelProgress - delta * slackDrift);
             }
             else
             {
-                float speed = IsMaster
-                    ? (profile.easy ? .29f : .36f) + .04f * phase
-                    : (profile.easy ? .61f : .80f) + .075f * level;
-                indicator = phase == 1 ? 1f - Mathf.PingPong(elapsed * speed, 1f) : Mathf.PingPong(elapsed * speed, 1f);
-                if (phase == 1) target = .5f + .07f * Mathf.Sin(elapsed * 1.2f);
-                RepaintMeter(1f - elapsed / timeLimit);
+                if (fishSurging && timeSinceTug >= reactionTime)
+                    lineTension = Mathf.Min(1f, lineTension + delta * (profile.easy ? .72f : 1.12f));
+                if (!ReelNeedsRelease)
+                    reelProgress = Mathf.Min(1f, reelProgress + delta * (fishSurging ? .14f : .34f));
             }
-            if (screen == Screen.Hook && elapsed >= timeLimit) Escape();
+
+            if (lineTension >= 1f) Escape();
+            else if (reelProgress >= 1f)
+            {
+                Pulse(.19f, .4f);
+                PlayCue(3);
+                Show(Screen.Catch);
+            }
+            else PaintReel(reeling);
         }
 
         private bool InsideZone => Mathf.Abs(indicator - target) <= zoneWidth * .5f;
 
         private void Strike()
         {
-            if (phase == 2) return;
-            if (InsideZone) HookSucceeded();
-            else if (IsMaster) Pulse(.10f, .10f);
-            else Escape();
-        }
+            if (IsReeling) return;
+            if (!InsideZone)
+            {
+                if (IsMaster) Pulse(.10f, .10f);
+                else Escape();
+                return;
+            }
 
-        private void HookSucceeded()
-        {
             Pulse(.19f, .4f);
-            if (IsMaster && phase < 2) { phase++; StartHookPhase(); }
-            else { PlayCue(3); Show(Screen.Catch); }
+            if (IsMaster && phase == 0)
+            {
+                phase = 1;
+                StartHookPhase();
+                return;
+            }
+
+            phase = ReelPhase;
+            elapsed = reelProgress = lineTension = 0f;
+            fishSurging = false;
+            Show(Screen.Hook);
         }
 
         private void Escape()
@@ -385,6 +435,7 @@ namespace HappyFishing
             MarkDirty();
             Save(true);
             Show(Screen.Results);
+            effectsSource.PlayOneShot(levelCompleteCue);
             return true;
         }
 
