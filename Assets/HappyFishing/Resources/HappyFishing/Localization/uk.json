@@ -9,10 +9,6 @@
       "value": "+ CurrentLocation, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ профіль. Виявлено (далі) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Пауза"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} монети"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "- котушка"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Озеро"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Річка"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Море"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Океан"
     },
     {
       "source": "A  Confirm",
@@ -221,6 +237,10 @@
       "value": "барракуда"
     },
     {
+      "source": "Best Catch:",
+      "value": "Найкращий улов:"
+    },
+    {
       "source": "Best catch: {0} kg",
       "value": "Кращий улов: {0} кг"
     },
@@ -301,8 +321,16 @@
       "value": "Спіймати рибу"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Спіймати рибу понад {0} кг"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Спіймати рибу понад {0} кг (найкраще {1} кг)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Спіймати рибу {0}"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "Тріска"
     },
     {
+      "source": "Coins",
+      "value": "Монети"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Зароблені монети:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Монети:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Монети: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Пройдіть попередній рівень, щоб розблокувати це місце."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Концепція, візуальний дизайн та художнє оформлення"
+    },
+    {
       "source": "Confirm",
       "value": "Підтвердити"
     },
     {
       "source": "Continue",
       "value": "Продовжити"
+    },
+    {
+      "source": "Control",
+      "value": "контроль"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Відкрийте для себе Рибу-майстра"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Відкрийте для себе нові види {0}"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Відкрийте для себе нові види {0} ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Виявлені види:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Виявлений вид: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "Відображення підказок"
     },
     {
       "source": "Drift Line",
       "value": "Лінія дрейфу"
+    },
+    {
+      "source": "Durability",
+      "value": "Довговічність"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Наживка для риби"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Спіймана риба:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "окунь"
     },
     {
+      "source": "Habitat:",
+      "value": "Оселище:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Середовище проживання: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "Озерна форель"
     },
     {
+      "source": "Lake World",
+      "value": "Озерний світ"
+    },
+    {
       "source": "Language",
       "value": "Мова"
     },
@@ -677,6 +749,30 @@
       "value": "Рівень"
     },
     {
+      "source": "Level 1",
+      "value": "Рівень 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Рівень 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Рівень 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Рівень 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "5 рівень"
+    },
+    {
+      "source": "Level 6",
+      "value": "Рівень 6"
+    },
+    {
       "source": "Level Select",
       "value": "Вибір рівня"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Lvl."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Lvl. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Майстер-риба спіймана!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Рибу-майстра спіймано"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Виявлено Master Fish"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Гучність музики"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Нову наживку відкрито"
+    },
+    {
+      "source": "New Species:",
+      "value": "Нові види:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Новий світ розблоковано!"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "Океанський кальмар"
+    },
+    {
+      "source": "Ocean World",
+      "value": "Світ океану"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "грати"
     },
     {
+      "source": "Play Time:",
+      "value": "Час відтворення:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Час відтворення: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Минтай"
     },
     {
+      "source": "Power",
+      "value": "потужність"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Потужність: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "Прес"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "обов'язково:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Необхідно: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Нагорода:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Нагорода: +{0} монет"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "Річка Майстер Род"
+    },
+    {
+      "source": "River World",
+      "value": "Річковий світ"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "Вудка дослідника моря"
+    },
+    {
+      "source": "Sea World",
+      "value": "Морський світ"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Налаштування"
     },
     {
+      "source": "Settings Menu",
+      "value": "Меню налаштувань"
+    },
+    {
       "source": "Shop",
       "value": "Магазин"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Стерлядь"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Збережена риба:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Приливний риф"
     },
     {
+      "source": "Total Caught:",
+      "value": "Всього спіймано:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Всього риби:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Всього спіймано: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Спробуйте знову"
     },
     {
+      "source": "Try again and press",
+      "value": "Спробуйте ще раз і натисніть"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Приманка для тунця"
     },
@@ -1133,12 +1301,20 @@
       "value": "Сутінковий банк"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Типова вага:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Типова вага: {0}–{1} кг"
     },
     {
       "source": "Underwater movement",
       "value": "Підводний рух"
+    },
+    {
+      "source": "Value:",
+      "value": "Значення:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Судак"
     },
     {
+      "source": "Weight:",
+      "value": "вага:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Вага: {0} кг"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Працює для"
+    },
+    {
+      "source": "World:",
+      "value": "Світ:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Вам потрібно більше монет, щоб поповнити цю приманку."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Ваша наживка закінчилася."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Ваша оснащена наживка закінчилася."
     },
     {
       "source": "Zander",
       "value": "Судак"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "коли індикатор знаходиться в зеленій зоні."
     },
     {
       "source": "{0} / 16 species",

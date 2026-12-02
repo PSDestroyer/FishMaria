@@ -9,10 +9,6 @@
       "value": "+ Τρέχουσα τοποθεσία, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ profile.Discovered(next) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Παύση"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} νομίσματα"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-καρούλι"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Λίμνη"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Ποτάμι"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Θάλασσα"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Ωκεανός"
     },
     {
       "source": "A  Confirm",
@@ -221,6 +237,10 @@
       "value": "Barracuda"
     },
     {
+      "source": "Best Catch:",
+      "value": "Καλύτερη αλιεία:"
+    },
+    {
       "source": "Best catch: {0} kg",
       "value": "Καλύτερο αλιεύμα: {0} κιλά"
     },
@@ -301,8 +321,16 @@
       "value": "Πιάσε ένα ψάρι"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Πιάστε ένα ψάρι πάνω από {0} κιλά"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Πιάστε ένα ψάρι πάνω από {0} kg (καλύτερο {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Πιάστε ψάρια {0}"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "μπακαλιάρος"
     },
     {
+      "source": "Coins",
+      "value": "Νομίσματα"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Κερδισμένα νομίσματα:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Νομίσματα:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Νομίσματα: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Ολοκληρώστε το προηγούμενο επίπεδο για να ξεκλειδώσετε αυτήν την τοποθεσία."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Έννοια, οπτικό σχέδιο και έργα τέχνης"
+    },
+    {
       "source": "Confirm",
       "value": "Επιβεβαίωση"
     },
     {
       "source": "Continue",
       "value": "Συνέχεια"
+    },
+    {
+      "source": "Control",
+      "value": "Έλεγχος"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Ανακαλύψτε το Master Fish"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Ανακαλύψτε τα νέα είδη {0}"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Ανακαλύψτε τα νέα είδη {0} ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Είδη που ανακαλύφθηκαν:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Είδος που ανακαλύφθηκε: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "Συμβουλές εμφάνισης"
     },
     {
       "source": "Drift Line",
       "value": "Drift Line"
+    },
+    {
+      "source": "Durability",
+      "value": "Ανθεκτικότητα"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Δόλωμα ψαριού"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Ψάρια που αλιεύονται:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "Σφυρίδα"
     },
     {
+      "source": "Habitat:",
+      "value": "Βιότοπος:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Βιότοπος: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "Πέστροφα λίμνης"
     },
     {
+      "source": "Lake World",
+      "value": "Κόσμος της λίμνης"
+    },
+    {
       "source": "Language",
       "value": "Γλώσσα"
     },
@@ -677,6 +749,30 @@
       "value": "Επίπεδο"
     },
     {
+      "source": "Level 1",
+      "value": "Επίπεδο 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Επίπεδο 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Επίπεδο 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Επίπεδο 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Επίπεδο 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Επίπεδο 6"
+    },
+    {
       "source": "Level Select",
       "value": "Επιλογή επιπέδου"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Lvl."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Lvl. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Κύριο ψάρι πιάστηκε!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Πιάστηκε το ψάρι-πρωταθλητής"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Ανακαλύφθηκε ο Master Fish"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Τόμος μουσικής"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Νέο δόλωμα ξεκλειδώθηκε"
+    },
+    {
+      "source": "New Species:",
+      "value": "Νέα είδη:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Ξεκλείδωτος Νέος Κόσμος!"
     },
     {
       "source": "Next Fish",
@@ -797,8 +913,12 @@
       "value": "Ocean Squid"
     },
     {
+      "source": "Ocean World",
+      "value": "Ωκεανός κόσμος"
+    },
+    {
       "source": "Off",
-      "value": "Απενεργοποίηση"
+      "value": "Ανενεργό"
     },
     {
       "source": "Oh No!",
@@ -849,6 +969,10 @@
       "value": "Παίξτε"
     },
     {
+      "source": "Play Time:",
+      "value": "Χρόνος παιχνιδιού:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Χρόνος παιχνιδιού: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Pollock"
     },
     {
+      "source": "Power",
+      "value": "Δύναμη"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Ισχύς: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "Πατήστε"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,12 +1057,20 @@
       "value": "Απαιτείται:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Απαιτείται: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Επιβράβευση:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Ανταμοιβή: +{0} νομίσματα"
     },
     {
       "source": "River",
-      "value": "Ποταμός"
+      "value": "Ποτάμι"
     },
     {
       "source": "River Dace",
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "River Master Rod"
+    },
+    {
+      "source": "River World",
+      "value": "Κόσμος του ποταμού"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "Sea Explorer Rod"
+    },
+    {
+      "source": "Sea World",
+      "value": "Θαλάσσιος κόσμος"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Ρυθμίσεις"
     },
     {
+      "source": "Settings Menu",
+      "value": "Μενού ρυθμίσεων"
+    },
+    {
       "source": "Shop",
       "value": "Κατάστημα"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Αποθηκευμένα ψάρια:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Παλιρροιακός Ύφαλος"
     },
     {
+      "source": "Total Caught:",
+      "value": "Σύνολο αλιευμάτων:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Σύνολο ψαριών:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Σύνολο αλιευμάτων: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Δοκιμάστε ξανά"
     },
     {
+      "source": "Try again and press",
+      "value": "Δοκιμάστε ξανά και πατήστε"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Δέλεαρ τόνου"
     },
@@ -1133,12 +1301,20 @@
       "value": "Τράπεζα Λυκόφωτος"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Τυπικό βάρος:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Τυπικό βάρος: {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Υποβρύχια κίνηση"
+    },
+    {
+      "source": "Value:",
+      "value": "Τιμή:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Walleye"
     },
     {
+      "source": "Weight:",
+      "value": "Βάρος:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Βάρος: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Λειτουργεί για"
+    },
+    {
+      "source": "World:",
+      "value": "Κόσμος:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Χρειάζεστε περισσότερα νομίσματα για να ξαναγεμίσετε αυτό το δόλωμα."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Το δόλωμα σου έχει τελειώσει."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Το εξοπλισμένο σας δόλωμα έχει τελειώσει."
     },
     {
       "source": "Zander",
       "value": "Ζάντερ"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "όταν ο δείκτης βρίσκεται στην πράσινη ζώνη."
     },
     {
       "source": "{0} / 16 species",

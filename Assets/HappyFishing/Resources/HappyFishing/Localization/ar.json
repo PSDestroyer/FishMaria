@@ -9,10 +9,6 @@
       "value": "،34 ،ﻲﻟﺎﺤﻟﺍ ﻊﻗﻮﻤﻟﺍ +"
     },
     {
-      "source": " + Tr(",
-      "value": ")ﺮﺗ +"
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ (ﻲﻟﺎﺘﻟﺍ) ﻪﻓﺎﺸﺘﻛﺍ ﻢﺗ.ﻲﺼﺨﺸﻟﺍ ﻒﻠﻤﻟﺍ +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  ﺔﻔﻗﻭ"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "{0} ﺕﻼﻤﻋ +"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "ﺓﺮﻜﺑ-"
+    },
+    {
+      "source": "1. Lake",
+      "value": "ﺓﺮﻴﺤﺒﻟﺍ .1"
+    },
+    {
+      "source": "2. River",
+      "value": "ﺮﻬﻨﻟﺍ .2"
+    },
+    {
+      "source": "3. Sea",
+      "value": "ﺮﺤﺒﻟﺍ .3"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "ﻂﻴﺤﻤﻟﺍ .4"
     },
     {
       "source": "A  Confirm",
@@ -221,6 +237,10 @@
       "value": "ﺍﺩﻮﻛﺍﺭﺎﺑ"
     },
     {
+      "source": "Best Catch:",
+      "value": ":ﺪﻴﺻ ﻞﻀﻓﺃ"
+    },
+    {
       "source": "Best catch: {0} kg",
       "value": "ﻢﺠﻛ {0} :ﺪﻴﺻ ﻞﻀﻓﺃ"
     },
@@ -301,12 +321,20 @@
       "value": "ﺔﻜﻤﺴﻟﺍ ﻰﻠﻋ ﺾﺒﻗ"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "ﻢﺠﻛ {0} ﻦﻋ ﺎﻬﻧﺯﻭ ﺪﻳﺰﻳ ﺔﻜﻤﺳ ﺩﺎﻴﻄﺻﺍ"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "(ﻢﺠﻛ {1} ﻞﻀﻓﺃ) ﻢﺠﻛ {0} ﻦﻋ ﺎﻬﻧﺯﻭ ﺪﻳﺰﻳ ﺔﻜﻤﺳ ﺩﺎﻴﻄﺻﺍ"
     },
     {
+      "source": "Catch {0} fish",
+      "value": "{0} ﻙﺎﻤﺳﻷﺍ ﻰﻠﻋ ﺾﺒﻗ"
+    },
+    {
       "source": "Catch {0} fish ({1})",
-      "value": "({0} ({1} ﻚﻤﺴﻟﺍ ﺪﻴﺻ"
+      "value": "({1}) ﺔﻜﻤﺳ {0} ﺪﻄﺻﺍ"
     },
     {
       "source": "Catfish Bait",
@@ -349,6 +377,18 @@
       "value": "ﺪﻘﻟﺍ ﻚﻤﺳ"
     },
     {
+      "source": "Coins",
+      "value": "ﺔﻴﻧﺪﻌﻣ ﺕﻼﻤﻋ"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": ":ﺔﺒﺴﺘﻜﻤﻟﺍ ﺕﻼﻤﻌﻟﺍ"
+    },
+    {
+      "source": "Coins:",
+      "value": ":ﺔﻴﻧﺪﻌﻤﻟﺍ ﺕﻼﻤﻌﻟﺍ"
+    },
+    {
       "source": "Coins: {0}",
       "value": "{0} :ﺔﻴﻧﺪﻌﻤﻟﺍ ﺕﻼﻤﻌﻟﺍ"
     },
@@ -377,12 +417,20 @@
       "value": ".ﻊﻗﻮﻤﻟﺍ ﺍﺬﻫ ﺢﺘﻔﻟ ﻖﺑﺎﺴﻟﺍ ﻯﻮﺘﺴﻤﻟﺍ ﻞﻤﻛﺃ"
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "ﺔﻴﻨﻔﻟﺍ ﻝﺎﻤﻋﻷﺍﻭ ﻱﺮﺼﺒﻟﺍ ﻢﻴﻤﺼﺘﻟﺍﻭ ﻡﻮﻬﻔﻤﻟﺍ"
+    },
+    {
       "source": "Confirm",
       "value": "ﺪﻴﻛﺄﺗ"
     },
     {
       "source": "Continue",
       "value": "ﺔﻌﺑﺎﺘﻣ"
+    },
+    {
+      "source": "Control",
+      "value": "ﺓﺮﻄﻴﺴﻟﺍ"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,12 +485,20 @@
       "value": "ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻜﻤﺴﻟﺍ ﻒﺸﺘﻛﺍ"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "{0} ﺓﺪﻳﺪﺠﻟﺍ ﻉﺍﻮﻧﻷﺍ ﻒﺸﺘﻛﺍ"
+    },
+    {
       "source": "Discover {0} new species ({1})",
-      "value": "({0} ({1} ﺓﺪﻳﺪﺠﻟﺍ ﻉﺍﻮﻧﻷﺍ ﻒﺸﺘﻛﺍ"
+      "value": "({1}) ﺓﺪﻳﺪﺟ ﻉﺍﻮﻧﺃ {0} ﻒﺸﺘﻛﺍ"
     },
     {
       "source": "Discovered species:   ",
       "value": ":ﺔﻔﺸﺘﻜﻤﻟﺍ ﻉﺍﻮﻧﻷﺍ"
+    },
+    {
+      "source": "Discovered species: {0} / 16",
+      "value": "{0}/16 :ﺔﻔﺸﺘﻜﻤﻟﺍ ﻉﺍﻮﻧﻷﺍ"
     },
     {
       "source": "Display Hints",
@@ -451,6 +507,10 @@
     {
       "source": "Drift Line",
       "value": "ﻑﺍﺮﺠﻧﻻﺍ ﻂﺧ"
+    },
+    {
+      "source": "Durability",
+      "value": "ﺔﻧﺎﺘﻤﻟﺍ"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "ﻚﻤﺴﻟﺍ ﻢﻌﻃ"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": ":ﺎﻫﺪﻴﺻ ﻢﺗ ﻲﺘﻟﺍ ﻙﺎﻤﺳﻷﺍ"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "ﺭﻮﻣﺎﻬﻟﺍ"
     },
     {
+      "source": "Habitat:",
+      "value": ":ﻞﺋﻮﻤﻟﺍ"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "{0} :ﻞﺋﻮﻤﻟﺍ"
     },
@@ -653,6 +721,10 @@
       "value": "ﺕﻭﺍﺮﺗ ﺓﺮﻴﺤﺑ"
     },
     {
+      "source": "Lake World",
+      "value": "ﺓﺮﻴﺤﺒﻟﺍ ﻢﻟﺎﻋ"
+    },
+    {
       "source": "Language",
       "value": "ﺔﻐﻠﻟﺍ"
     },
@@ -677,6 +749,30 @@
       "value": "ﻯﻮﺘﺴﻤﻟﺍ"
     },
     {
+      "source": "Level 1",
+      "value": "1 ﻯﻮﺘﺴﻤﻟﺍ"
+    },
+    {
+      "source": "Level 2",
+      "value": "2 ﻯﻮﺘﺴﻤﻟﺍ"
+    },
+    {
+      "source": "Level 3",
+      "value": "3 ﻯﻮﺘﺴﻤﻟﺍ"
+    },
+    {
+      "source": "Level 4",
+      "value": "4 ﻯﻮﺘﺴﻤﻟﺍ"
+    },
+    {
+      "source": "Level 5",
+      "value": "5 ﻯﻮﺘﺴﻤﻟﺍ"
+    },
+    {
+      "source": "Level 6",
+      "value": "6 ﻯﻮﺘﺴﻤﻟﺍ"
+    },
+    {
       "source": "Level Select",
       "value": "ﻯﻮﺘﺴﻤﻟﺍ ﺪﻳﺪﺤﺗ"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": ".ﻯﻮﺘﺴﻤﻟﺍ"
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "{0} .ﻯﻮﺘﺴﻤﻟﺍ"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "!ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻜﻤﺴﻟﺍ ﺩﺎﻴﻄﺻﺍ ﻢﺗ"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "ﺔﻳﺭﻮﻄﺳﻷﺍ ﺔﻜﻤﺴﻟﺍ ﺪﻴﺻ ﻢﺗ"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "ﺶﻴﻓ ﺪﻴﺴﻟﺍ ﻒﺸﺘﻛﺍ"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "ﻰﻘﻴﺳﻮﻤﻟﺍ ﻢﺠﺣ"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "ﺪﻳﺪﺟ ﻢﻌﻃ ﺢﺘﻓ ﻢﺗ"
+    },
+    {
+      "source": "New Species:",
+      "value": ":ﺓﺪﻳﺪﺠﻟﺍ ﻉﺍﻮﻧﻷﺍ"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "!ﺡﻮﺘﻔﻣ ﺪﻳﺪﺟ ﻢﻟﺎﻋ"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "ﻂﻴﺤﻤﻟﺍ ﺭﺎﺒﺣ"
+    },
+    {
+      "source": "Ocean World",
+      "value": "ﻂﻴﺤﻤﻟﺍ ﻢﻟﺎﻋ"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "ﺐﻌﻟﺍ"
     },
     {
+      "source": "Play Time:",
+      "value": ":ﺐﻌﻠﻟﺍ ﺖﻗﻭ"
+    },
+    {
       "source": "Play time: {0}",
       "value": "{0} :ﺐﻌﻠﻟﺍ ﺖﻗﻭ"
     },
@@ -861,8 +985,16 @@
       "value": "ﻙﻮﻟﻮﺑ"
     },
     {
+      "source": "Power",
+      "value": "ﺓﻮﻘﻟﺍ"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "{0}/6 :ﺔﻗﺎﻄﻟﺍ"
+    },
+    {
+      "source": "Press",
+      "value": "ﻂﻐﺿﺍ"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,8 +1057,16 @@
       "value": ":ﺏﻮﻠﻄﻣ"
     },
     {
+      "source": "Required: {0}",
+      "value": "{0} :ﺏﻮﻠﻄﻤﻟﺍ"
+    },
+    {
+      "source": "Reward:",
+      "value": ":ﺓﺄﻓﺎﻜﻣ"
+    },
+    {
       "source": "Reward: +{0} coins",
-      "value": "{0} ﺕﻼﻤﻋ + :ﺓﺄﻓﺎﻜﻤﻟﺍ"
+      "value": "ﺔﻠﻤﻋ {0}+ :ﺓﺄﻓﺎﻜﻤﻟﺍ"
     },
     {
       "source": "River",
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "ﺩﻭﺭ ﺮﺘﺳﺎﻣ ﺮﻬﻧ"
+    },
+    {
+      "source": "River World",
+      "value": "ﺮﻬﻨﻟﺍ ﻢﻟﺎﻋ"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "ﺮﺤﺒﻟﺍ ﻒﺸﻜﺘﺴﻣ ﺐﻴﻀﻗ"
+    },
+    {
+      "source": "Sea World",
+      "value": "ﺭﺎﺤﺒﻟﺍ ﻢﻟﺎﻋ"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "ﺕﺍﺩﺍﺪﻋﻹﺍ"
     },
     {
+      "source": "Settings Menu",
+      "value": "ﺕﺍﺩﺍﺪﻋﻹﺍ ﺔﻤﺋﺎﻗ"
+    },
+    {
       "source": "Shop",
       "value": "ﻕﻮﺴﺗ"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "ﺖﻴﻟﺮﻴﺘﺳ"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": ":ﺔﻧﺰﺨﻤﻟﺍ ﻙﺎﻤﺳﻷﺍ"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "ﺔﻴﻧﺎﺟﺮﻤﻟﺍ ﺭﺰﺠﻟﺍﻭ ﺪﻤﻟﺍ"
     },
     {
+      "source": "Total Caught:",
+      "value": ":ﺾﺒﻘﻟﺍ ﻲﻟﺎﻤﺟﺇ"
+    },
+    {
+      "source": "Total Fish:",
+      "value": ":ﻙﺎﻤﺳﻷﺍ ﻲﻟﺎﻤﺟﺇ"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "{0} :ﻪﻴﻠﻋ ﺾﺒﻘﻟﺍ ﻢﺗ ﺎﻣ ﻲﻟﺎﻤﺟﺇ"
     },
@@ -1125,6 +1289,10 @@
       "value": "ﻯﺮﺧﺃ ﺓﺮﻣ ﻝﻭﺎﺣ"
     },
     {
+      "source": "Try again and press",
+      "value": "ﻂﻐﺿﺍﻭ ﻯﺮﺧﺃ ﺓﺮﻣ ﻝﻭﺎﺣ"
+    },
+    {
       "source": "Tuna Lure",
       "value": "ﺔﻧﻮﺘﻟﺍ ﺀﺍﺮﻏﺇ"
     },
@@ -1133,12 +1301,20 @@
       "value": "ﻖﻔﺸﻟﺍ ﻚﻨﺑ"
     },
     {
+      "source": "Typical Weight:",
+      "value": ":ﻲﺟﺫﻮﻤﻨﻟﺍ ﻥﺯﻮﻟﺍ"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "ﻢﺠﻛ {0}–{1} :ﻲﺟﺫﻮﻤﻨﻟﺍ ﻥﺯﻮﻟﺍ"
     },
     {
       "source": "Underwater movement",
       "value": "ﺀﺎﻤﻟﺍ ﺖﺤﺗ ﺔﻛﺮﺤﻟﺍ"
+    },
+    {
+      "source": "Value:",
+      "value": ":ﺔﻤﻴﻘﻟﺍ"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "ﻥﻮﻠﻟﺍ ﺔﺤﺗﺎﻓ ﺔﻳﺩﺎﻣﺭ ﻦﻴﻌﻟﺍ"
     },
     {
+      "source": "Weight:",
+      "value": ":ﻥﺯﻮﻟﺍ"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "ﻢﺠﻛ {0} :ﻥﺯﻮﻟﺍ"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "ﻝ ﻞﻤﻌﻳ"
+    },
+    {
+      "source": "World:",
+      "value": ":ﻢﻟﺎﻌﻟﺍ"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": ".ﻢﻌﻄﻟﺍ ﺍﺬﻫ ﺀﻞﻣ ﺓﺩﺎﻋﻹ ﺔﻴﻧﺪﻌﻤﻟﺍ ﺕﻼﻤﻌﻟﺍ ﻦﻣ ﺪﻳﺰﻤﻟﺍ ﻰﻟﺇ ﺔﺟﺎﺤﺑ ﺖﻧﺃ"
     },
     {
+      "source": "Your bait has run out.",
+      "value": ".ﻚﺑ ﺹﺎﺨﻟﺍ ﻢﻌﻄﻟﺍ ﺪﻔﻧ ﺪﻘﻟ"
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": ".ﻚﺑ ﺹﺎﺨﻟﺍ ﺰﻬﺠﻤﻟﺍ ﻢﻌﻄﻟﺍ ﺪﻔﻧ ﺪﻘﻟ"
     },
     {
       "source": "Zander",
       "value": "ﺭﺪﻧﺍﺯ"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": ".ﺀﺍﺮﻀﺨﻟﺍ ﺔﻘﻄﻨﻤﻟﺍ ﻲﻓ ﺮﺷﺆﻤﻟﺍ ﻥﻮﻜﻳ ﺎﻣﺪﻨﻋ"
     },
     {
       "source": "{0} / 16 species",

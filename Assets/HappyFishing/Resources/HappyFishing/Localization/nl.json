@@ -9,10 +9,6 @@
       "value": "+ Huidige locatie, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ profiel.Ontdekt(volgende) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Pauze"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} munten"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-haspel"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Meer"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Rivier"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Zee"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Oceaan"
     },
     {
       "source": "A  Confirm",
@@ -221,6 +237,10 @@
       "value": "Barracuda"
     },
     {
+      "source": "Best Catch:",
+      "value": "Beste vangst:"
+    },
+    {
       "source": "Best catch: {0} kg",
       "value": "Beste vangst: {0} kg"
     },
@@ -301,8 +321,16 @@
       "value": "Vang een vis"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Vang een vis van meer dan {0} kg"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Vang een vis van meer dan {0} kg (beste {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Vang {0}-vis"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "Kabeljauw"
     },
     {
+      "source": "Coins",
+      "value": "Munten"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Verdiende munten:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Munten:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Munten: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Voltooi het vorige level om deze locatie te ontgrendelen."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Concept, visueel ontwerp en artwork"
+    },
+    {
       "source": "Confirm",
       "value": "Bevestig"
     },
     {
       "source": "Continue",
       "value": "Ga door"
+    },
+    {
+      "source": "Control",
+      "value": "Controle"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Ontdek de Meestervis"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Ontdek {0} nieuwe soorten"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Ontdek {0} nieuwe soort ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Ontdekte soorten:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Ontdekte soort: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "Toon tips"
     },
     {
       "source": "Drift Line",
       "value": "Drift lijn"
+    },
+    {
+      "source": "Durability",
+      "value": "Duurzaamheid"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Vis aas"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Gevangen vis:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "Tandbaars"
     },
     {
+      "source": "Habitat:",
+      "value": "Habitat:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Habitat: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "meerforel"
     },
     {
+      "source": "Lake World",
+      "value": "Meerwereld"
+    },
+    {
       "source": "Language",
       "value": "Taal"
     },
@@ -677,6 +749,30 @@
       "value": "Niveau"
     },
     {
+      "source": "Level 1",
+      "value": "Niveau 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Niveau 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Niveau 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Niveau 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Niveau 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Niveau 6"
+    },
+    {
       "source": "Level Select",
       "value": "Niveau selecteren"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Niveau"
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Niveau {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Meestervis gevangen!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Meestervis gevangen"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Meestervis ontdekt"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Muziekvolume"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Nieuw aas ontgrendeld"
+    },
+    {
+      "source": "New Species:",
+      "value": "Nieuwe soorten:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Nieuwe wereld ontgrendeld!"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "Oceaan inktvis"
+    },
+    {
+      "source": "Ocean World",
+      "value": "Oceaanwereld"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "Spelen"
     },
     {
+      "source": "Play Time:",
+      "value": "Speeltijd:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Speelduur: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Koolvis"
     },
     {
+      "source": "Power",
+      "value": "Macht"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Vermogen: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "Druk op"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "Vereist:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Vereist: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Beloning:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Beloning: +{0} munten"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "Riviermeester Rod"
+    },
+    {
+      "source": "River World",
+      "value": "Rivierwereld"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "Zee Ontdekkingshengel"
+    },
+    {
+      "source": "Sea World",
+      "value": "Zeewereld"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Instellingen"
     },
     {
+      "source": "Settings Menu",
+      "value": "Instellingenmenu"
+    },
+    {
       "source": "Shop",
       "value": "Winkel"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Opgeslagen vis:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Getijdenrif"
     },
     {
+      "source": "Total Caught:",
+      "value": "Totaal gevangen:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Totaal vis:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Totaal gevangen: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Probeer het opnieuw"
     },
     {
+      "source": "Try again and press",
+      "value": "Probeer het opnieuw en druk op"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Tonijn lokken"
     },
@@ -1133,12 +1301,20 @@
       "value": "Schemerbank"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Typisch gewicht:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Typisch gewicht: {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Onderwater beweging"
+    },
+    {
+      "source": "Value:",
+      "value": "Waarde:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Snoekbaarzen"
     },
     {
+      "source": "Weight:",
+      "value": "Gewicht:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Gewicht: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Werkt voor"
+    },
+    {
+      "source": "World:",
+      "value": "Wereld:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Je hebt meer munten nodig om dit aas bij te vullen."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Je aas is op."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Je uitgeruste aas is op."
     },
     {
       "source": "Zander",
       "value": "Zander"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "wanneer de indicator zich in de groene zone bevindt."
     },
     {
       "source": "{0} / 16 species",

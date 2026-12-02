@@ -9,10 +9,6 @@
       "value": "+ Aktueller Standort, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ Profil.Discovered(next) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Pause"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} Münzen"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-Rolle"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. See"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Fluss"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Meer"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Ozean"
     },
     {
       "source": "A  Confirm",
@@ -186,7 +202,7 @@
     },
     {
       "source": "Apply",
-      "value": "Bewerben"
+      "value": "Übernehmen"
     },
     {
       "source": "Asp",
@@ -219,6 +235,10 @@
     {
       "source": "Barracuda",
       "value": "Barrakuda"
+    },
+    {
+      "source": "Best Catch:",
+      "value": "Bester Fang:"
     },
     {
       "source": "Best catch: {0} kg",
@@ -301,8 +321,16 @@
       "value": "Fang einen Fisch vorbei"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Fangen Sie einen Fisch über {0} kg"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Fangen Sie einen Fisch über {0} kg (am besten {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Fange {0} Fische"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "Kabeljau"
     },
     {
+      "source": "Coins",
+      "value": "Münzen"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Verdiente Münzen:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Münzen:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Münzen: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Schließe das vorherige Level ab, um diesen Ort freizuschalten."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Konzept, visuelle Gestaltung und Artwork"
+    },
+    {
       "source": "Confirm",
       "value": "Bestätigen"
     },
     {
       "source": "Continue",
       "value": "Weiter"
+    },
+    {
+      "source": "Control",
+      "value": "Kontrolle"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Entdecken Sie den Meisterfisch"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Entdecken Sie {0} neue Arten"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Entdecken Sie {0} neue Arten ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Entdeckte Arten:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Entdeckte Art: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "Hinweise anzeigen"
     },
     {
       "source": "Drift Line",
       "value": "Driftlinie"
+    },
+    {
+      "source": "Durability",
+      "value": "Haltbarkeit"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Fischköder"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Gefangener Fisch:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "Zackenbarsch"
     },
     {
+      "source": "Habitat:",
+      "value": "Lebensraum:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Lebensraum: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "Seeforelle"
     },
     {
+      "source": "Lake World",
+      "value": "Seenwelt"
+    },
+    {
       "source": "Language",
       "value": "Sprache"
     },
@@ -677,6 +749,30 @@
       "value": "Ebene"
     },
     {
+      "source": "Level 1",
+      "value": "Stufe 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Stufe 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Stufe 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Stufe 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Stufe 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Stufe 6"
+    },
+    {
       "source": "Level Select",
       "value": "Levelauswahl"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Lvl."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Lvl. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Meisterfisch gefangen!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Meisterfisch gefangen"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Meisterfisch entdeckt"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Musiklautstärke"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Neuer Köder freigeschaltet"
+    },
+    {
+      "source": "New Species:",
+      "value": "Neue Arten:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Neue Welt freigeschaltet!"
     },
     {
       "source": "Next Fish",
@@ -797,6 +913,10 @@
       "value": "Ozean-Tintenfisch"
     },
     {
+      "source": "Ocean World",
+      "value": "Ozeanwelt"
+    },
+    {
       "source": "Off",
       "value": "Aus"
     },
@@ -810,7 +930,7 @@
     },
     {
       "source": "On",
-      "value": "Auf"
+      "value": "Ein"
     },
     {
       "source": "Open Water",
@@ -849,6 +969,10 @@
       "value": "Spielen"
     },
     {
+      "source": "Play Time:",
+      "value": "Spielzeit:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Spielzeit: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Seelachs"
     },
     {
+      "source": "Power",
+      "value": "Macht"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Leistung: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "Drücken Sie"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "Erforderlich:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Erforderlich: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Belohnung:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Belohnung: +{0} Münzen"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "Flussmeisterrute"
+    },
+    {
+      "source": "River World",
+      "value": "Flusswelt"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "Sea Explorer-Rute"
+    },
+    {
+      "source": "Sea World",
+      "value": "Meereswelt"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Einstellungen"
     },
     {
+      "source": "Settings Menu",
+      "value": "Einstellungsmenü"
+    },
+    {
       "source": "Shop",
       "value": "Einkaufen"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Gelagerter Fisch:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Gezeitenriff"
     },
     {
+      "source": "Total Caught:",
+      "value": "Insgesamt gefangen:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Gesamtfisch:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Insgesamt gefangen: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Versuchen Sie es erneut"
     },
     {
+      "source": "Try again and press",
+      "value": "Versuchen Sie es erneut und drücken Sie"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Thunfischköder"
     },
@@ -1133,12 +1301,20 @@
       "value": "Twilight Bank"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Typisches Gewicht:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Typisches Gewicht: {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Unterwasserbewegung"
+    },
+    {
+      "source": "Value:",
+      "value": "Wert:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Zander"
     },
     {
+      "source": "Weight:",
+      "value": "Gewicht:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Gewicht: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Funktioniert für"
+    },
+    {
+      "source": "World:",
+      "value": "Welt:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Sie benötigen mehr Münzen, um diesen Köder wieder aufzufüllen."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Ihr Köder ist aufgebraucht."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Ihr ausgerüsteter Köder ist aufgebraucht."
     },
     {
       "source": "Zander",
       "value": "Zander"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "wenn sich der Indikator im grünen Bereich befindet."
     },
     {
       "source": "{0} / 16 species",

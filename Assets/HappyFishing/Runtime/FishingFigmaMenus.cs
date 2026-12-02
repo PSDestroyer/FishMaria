@@ -29,7 +29,7 @@ namespace HappyFishing
             {
                 FigmaArt("light-panel", new Rect(292, 220, 696, 269), figmaLive);
                 FigmaText(331, 252, 618, 182,
-                    screen == Screen.Credits ? GameTitle + "\n\nConcept, visual design and artwork\nMaria Racila" :
+                    screen == Screen.Credits ? GameTitle + "\n\n" + Tr("Concept, visual design and artwork") + "\nMaria Racila" :
                     "All 64 species discovered", 36, "Baloo2-Bold");
                 if (screen == Screen.Credits) back = () => Show(Screen.Title);
                 else
@@ -73,26 +73,32 @@ namespace HappyFishing
             AddFigmaSetting(new Rect(693, 215, 408, 36), d => draftEffects = Mathf.Clamp01(draftEffects + d * .05f));
             AddFigmaSetting(new Rect(697, 282, 298, 42), _ => draftVibration = !draftVibration);
             AddFigmaSetting(new Rect(699, 355, 298, 42), _ => draftEasy = !draftEasy);
-            AddFigmaSetting(new Rect(699, 427, 298, 42), d => draftLanguage = FishingLocalization.Cycle(draftLanguage, d));
+            var languageBounds = new Rect(699, 431, 298, 42);
+            Choice languageChoice = AddFigmaSetting(languageBounds,
+                d => draftLanguage = FishingLocalization.Cycle(draftLanguage, d), showFocus: false);
+            RawImage languageFocus = Art(new Rect(0, 0, languageBounds.width, languageBounds.height),
+                "Figma/settings-language-focus", parent: languageChoice.transform, preserveAspect: false);
+            languageChoice.visualFocus = selected => languageFocus.gameObject.SetActive(selected);
             AddFigmaSetting(new Rect(699, 500, 298, 42), _ => draftHints = !draftHints);
             back = () => Show(settingsReturn);
-            FigmaAction(new Rect(312, 576, 315, 69), "Back", back, "Figma/controller-b");
-            FigmaAction(new Rect(755, 575, 315, 70), "Apply", ApplySettings, "Figma/action-a");
+            FigmaAction(new Rect(312, 576, 315, 69), "Back", back);
+            FigmaAction(new Rect(755, 575, 315, 70), "Apply", ApplySettings);
             DrawFigmaSettingValues();
         }
 
-        private void AddFigmaSetting(Rect bounds, Action<int> change)
+        private Choice AddFigmaSetting(Rect bounds, Action<int> change, bool showFocus = true)
         {
             Choice choice = FigmaChoice(bounds.x, bounds.y, bounds.width, bounds.height, () =>
             {
                 change(1);
                 DrawFigmaSettingValues();
-            });
+            }, showFocus: showFocus);
             choice.adjust = direction =>
             {
                 change(direction);
                 DrawFigmaSettingValues();
             };
+            return choice;
         }
 
         private void ApplySettings()
@@ -115,15 +121,14 @@ namespace HappyFishing
             RefreshFigmaLive();
             Volume(695, 151, 1012, 129, draftMusic);
             Volume(693, 224, 1010, 202, draftEffects);
-            Toggle(697, 282, draftVibration, "ON", "OFF");
+            string on = language.IsEnglish ? "ON" : "On";
+            string off = language.IsEnglish ? "OFF" : "Off";
+            Toggle(697, 282, draftVibration, on, off);
             Toggle(699, 355, draftEasy, "Easy", "Normal");
-            Panel(new Rect(734, 431, 220, 33), new Color32(178, 214, 238, 255), figmaLive);
-            Text languageValue = FigmaText(734, 425, 220, 44, FishingLocalization.Name(draftLanguage), 24, "Nunito-ExtraBold");
+            Text languageValue = FigmaText(738, 431, 220, 42, FishingLocalization.Name(draftLanguage), 24, "Nunito-ExtraBold");
             languageValue.font = FishingLocalization.LoadFont(draftLanguage) ?? languageValue.font;
-            languageValue.resizeTextForBestFit = true;
-            languageValue.resizeTextMinSize = 14;
-            languageValue.resizeTextMaxSize = 24;
-            Toggle(699, 500, draftHints, "ON", "OFF");
+            FitFigmaText(languageValue, 220, 42, true);
+            Toggle(699, 500, draftHints, on, off);
         }
 
         private void Volume(float x, float y, float tx, float ty, float value)
@@ -184,7 +189,7 @@ namespace HappyFishing
                 FigmaArt(key, bar, figmaLive);
             }
             FigmaText(388, 480, 270, 43, FishingContent.Rods[rod], 35, "Baloo2-Bold", align: TextAnchor.MiddleLeft);
-            FigmaText(388, 524, 235, 30, "maximum " + FishingContent.Capacity[rod] + " kg", 25,
+            FigmaText(388, 524, 235, 30, Tr("Maximum: {0} kg", FishingContent.Capacity[rod]), 25,
                 "Baloo2-Medium", align: TextAnchor.MiddleLeft);
             string price = rod == 0 ? "Free" : profile.rod == rod ? "Equipped" : profile.ownedRods[rod] ? "Owned" :
                 FishingContent.RodAvailable(profile, rod) ? FishingContent.RodPrices[rod].ToString("N0") : "Locked";
@@ -244,9 +249,9 @@ namespace HappyFishing
             DrawCleanBaitIcon(new Rect(752, 158, 81, 78), baitWorld, kind, figmaLive);
             Text baitName = FigmaText(842, 162, 344, 66, FishingContent.Baits[baitWorld][kind], 34,
                 "Nunito-ExtraBold", align: TextAnchor.MiddleLeft);
-            while (baitName.preferredWidth > 344 && baitName.fontSize > 18) baitName.fontSize--;
+            FitFigmaText(baitName, 344, 66, true);
             if (baitReturn == Screen.Shop)
-                FigmaText(170, 545, 515, 44, "X   " + FishingContent.Worlds[baitWorld] + " World   ›", 24,
+                FigmaText(170, 545, 515, 44, "X   " + Tr("{0} World", Tr(FishingContent.Worlds[baitWorld])) + "   ›", 24,
                     "Nunito-ExtraBold", FigmaWhite);
             FigmaText(854, 249, 320, 47, kind == 0 ? (baitWorld == 0 ? "Great for small lake fish." : "Great for local fish.") :
                 kind == 5 ? "Attracts the Master Fish." : "Attracts select species.", 23, "Nunito-Medium");
@@ -282,7 +287,7 @@ namespace HappyFishing
         private void FigmaCollection()
         {
             Art(new Rect(926, 103, 59, 58), "Figma/title-icon-collection");
-            FigmaText(990, 98, 202, 68, CollectionFilterName + "  " + CollectionCount, 28, color: FigmaWhite, align: TextAnchor.MiddleLeft);
+            FigmaText(990, 98, 202, 68, Tr(CollectionFilterName) + "  " + CollectionCount, 28, color: FigmaWhite, align: TextAnchor.MiddleLeft);
             int start = collectionPage * CollectionPageSize;
             int end = Mathf.Min(start + CollectionPageSize, CollectionSize);
             for (int i = start; i < end; i++)
@@ -308,8 +313,7 @@ namespace HappyFishing
                 }
                 Text name = FigmaText(x + 40, y + 139, 168, 35, found ? FishingContent.Species[fishWorld][index] : "???",
                     25, "Nunito-ExtraBold", parent: page);
-                while (name.fontSize > 1 && name.preferredWidth > name.rectTransform.rect.width)
-                    name.fontSize--;
+                FitFigmaText(name, 168, 35, true);
                 Choice choice = FigmaChoice(x, y, 214, 179, () => SelectCollectionFish(id), () => InspectCollectionFish(id), showFocus: !found);
                 choice.pointerOnly = false;
                 FigmaWorldIcon(new Rect(5, 140, 34, 33), fishWorld, choice.transform);
@@ -359,7 +363,7 @@ namespace HappyFishing
                 if (figmaLive)
                     FigmaAction(bounds, name, apply, icon: filter == collectionFilter ? "Motion/check" : null, fontSize: 24);
                 else
-                    Button(bounds, filter == collectionFilter ? "✓ " + Tr(name) : name, apply);
+                    Button(bounds, filter == collectionFilter ? "» " + Tr(name) : name, apply);
             }
         }
 
@@ -436,9 +440,7 @@ namespace HappyFishing
             {
                 Text label = FigmaText(963, 175 + i * 65, 180, 42, values[i], commonSize, "Nunito-ExtraBold");
                 labels[i] = label;
-                label.horizontalOverflow = HorizontalWrapMode.Overflow;
-                while (label.fontSize > 1 && label.preferredWidth > label.rectTransform.rect.width)
-                    label.fontSize--;
+                FitFigmaText(label, 180, 42, true);
                 commonSize = label.fontSize;
             }
             foreach (Text label in labels) label.fontSize = commonSize;

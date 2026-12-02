@@ -9,10 +9,6 @@
       "value": "+ Geçerli Konum, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ TR("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ profil.Keşfedildi(sonraki) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Duraklat"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} jeton"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-makara"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Göl"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Nehir"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Deniz"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Okyanus"
     },
     {
       "source": "A  Confirm",
@@ -221,6 +237,10 @@
       "value": "Barracuda"
     },
     {
+      "source": "Best Catch:",
+      "value": "En İyi Yakalama:"
+    },
+    {
       "source": "Best catch: {0} kg",
       "value": "En iyi yakalama: {0} kg"
     },
@@ -301,8 +321,16 @@
       "value": "Bir Balık Yakala"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "{0} kg'ın üzerinde balık yakalayın"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "{0} kg'ın üzerinde balık yakalayın (en iyi {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "{0} balık yakala"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "Morina"
     },
     {
+      "source": "Coins",
+      "value": "Paralar"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Kazanılan Paralar:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Madeni paralar:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Madeni paralar: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Bu konumun kilidini açmak için önceki seviyeyi tamamlayın."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Konsept, görsel tasarım ve sanat eserleri"
+    },
+    {
       "source": "Confirm",
       "value": "Onayla"
     },
     {
       "source": "Continue",
       "value": "Devam et"
+    },
+    {
+      "source": "Control",
+      "value": "Kontrol"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Usta Balığı Keşfedin"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "{0} yeni türlerini keşfedin"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "{0} yeni türlerini keşfedin ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Keşfedilen türler:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Keşfedilen türler: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "İpuçlarını Göster"
     },
     {
       "source": "Drift Line",
       "value": "Sürüklenme Hattı"
+    },
+    {
+      "source": "Durability",
+      "value": "Dayanıklılık"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Balık Yemi"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Yakalanan Balıklar:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "Orfoz"
     },
     {
+      "source": "Habitat:",
+      "value": "Habitat:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Habitat: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "Göl Alabalığı"
     },
     {
+      "source": "Lake World",
+      "value": "Göl Dünyası"
+    },
+    {
       "source": "Language",
       "value": "Dil"
     },
@@ -677,6 +749,30 @@
       "value": "Seviye"
     },
     {
+      "source": "Level 1",
+      "value": "Seviye 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Seviye 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Seviye 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Seviye 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Seviye 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Seviye 6"
+    },
+    {
       "source": "Level Select",
       "value": "Seviye Seçimi"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Seviye"
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Seviye {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Usta Balık Yakalandı!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Usta balık yakalandı"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Usta Balık keşfedildi"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Müzik Sesi"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Yeni yem açıldı"
+    },
+    {
+      "source": "New Species:",
+      "value": "Yeni Türler:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Yeni Dünyanın Kilidi Açıldı!"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "Okyanus Kalamar"
+    },
+    {
+      "source": "Ocean World",
+      "value": "Okyanus Dünyası"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "Oyna"
     },
     {
+      "source": "Play Time:",
+      "value": "Oynatma Süresi:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Çalma süresi: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Pollock"
     },
     {
+      "source": "Power",
+      "value": "Güç"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Güç: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "Basın"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "Gerekli:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Gerekli: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Ödül:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Ödül: +{0} jeton"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "Nehir Ustası Çubuğu"
+    },
+    {
+      "source": "River World",
+      "value": "Nehir Dünyası"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "Deniz Kaşifi Çubuğu"
+    },
+    {
+      "source": "Sea World",
+      "value": "Deniz Dünyası"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Ayarlar"
     },
     {
+      "source": "Settings Menu",
+      "value": "Ayarlar Menüsü"
+    },
+    {
       "source": "Shop",
       "value": "Mağaza"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Saklanan Balık:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Gelgit Resifi"
     },
     {
+      "source": "Total Caught:",
+      "value": "Yakalanan Toplam:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Toplam Balık:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Toplam yakalanan: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Tekrar Deneyin"
     },
     {
+      "source": "Try again and press",
+      "value": "Tekrar deneyin ve tuşuna basın"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Ton balığı yemi"
     },
@@ -1133,12 +1301,20 @@
       "value": "Alacakaranlık Bankası"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Tipik Ağırlık:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Tipik ağırlık: {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Sualtı hareketi"
+    },
+    {
+      "source": "Value:",
+      "value": "Değer:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Walleye"
     },
     {
+      "source": "Weight:",
+      "value": "Ağırlık:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Ağırlık: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "için çalışıyor"
+    },
+    {
+      "source": "World:",
+      "value": "Dünya:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Bu yemi yeniden doldurmak için daha fazla paraya ihtiyacınız var."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Yemin bitti."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Donanımlı yeminiz bitti."
     },
     {
       "source": "Zander",
       "value": "Zander"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "gösterge yeşil bölgede olduğunda."
     },
     {
       "source": "{0} / 16 species",

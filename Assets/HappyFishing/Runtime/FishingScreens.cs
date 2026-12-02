@@ -35,8 +35,7 @@ namespace HappyFishing
                 ("Play", () => { fromMap = false; OpenWorlds(); }),
                 ("Collection", () => OpenCollection(Screen.Title)),
                 ("Shop", () => OpenShop(Screen.Title)),
-                ("Settings", () => OpenSettings(Screen.Title)),
-                ("Credits", () => Show(Screen.Credits))
+                ("Settings", () => OpenSettings(Screen.Title))
             };
             for (int i = 0; i < items.Length; i++)
                 Button(new Rect(93, 261 + i * 69, 335, 55), items[i].name, items[i].action);
@@ -134,7 +133,9 @@ namespace HappyFishing
         private void DrawFishing()
         {
             if (screen == Screen.Waiting) DrawUnderwaterScene();
-            else Background(fishing: true, underwater: screen != Screen.Cast, dim: false);
+            else if (screen == Screen.Hook)
+                Art(new Rect(0, 0, 1280, 720), "Swimming/water", preserveAspect: false);
+            else Background(fishing: true, dim: false);
             Hud();
             if (screen == Screen.Cast)
             {
@@ -179,7 +180,18 @@ namespace HappyFishing
         {
             bool designed = figmaLive != null;
             if (!designed)
-                Panel(new Rect(180, 360, 950, 115), Ink, parent);
+            {
+                Label(new Rect(180, 115, 920, 110), "Fish On!", 62, Gold, title: true);
+                if (figmaLayers.TryGetValue("screen6-reel", out FigmaLayer chrome))
+                {
+                    const float trackTop = 350f;
+                    float height = chrome.Bounds.yMax - trackTop;
+                    Rect trackBounds = new Rect(chrome.x, trackTop, chrome.w, height);
+                    Art(trackBounds, "Figma/screen6-reel", new Rect(0, 0, 1, height / chrome.h),
+                        parent, preserveAspect: false);
+                }
+                else Panel(new Rect(180, 360, 950, 115), Ink, parent);
+            }
             if (IsMaster)
                 FigmaText(39, 110, 310, 44, Tr("Master Fish {0} / 3", 3), 30, "LilitaOne-Regular",
                     FigmaGold, TextAnchor.MiddleLeft, parent, outline: true);
@@ -240,7 +252,13 @@ namespace HappyFishing
         {
             bool needsRelease = ReelNeedsRelease;
             reelInputGlyph.gameObject.SetActive(!needsRelease || reeling);
-            reelInstruction.text = Tr(needsRelease ? (reeling ? "Let go!" : "Keep it released.") : "Hold to reel.");
+            string instruction = Tr(needsRelease ? (reeling ? "Let go!" : "Keep it released.") : "Hold to reel.");
+            if (reelInstruction.text != instruction)
+            {
+                reelInstruction.text = instruction;
+                reelInstruction.fontSize = 43;
+                FitFigmaText(reelInstruction, reelInputGlyph.gameObject.activeSelf ? 978f : 1040f, 64f, true, autoSized: true);
+            }
             reelInstruction.color = needsRelease && reeling ? FigmaGold : FigmaWhite;
             const float yellowTension = .38f;
             float yellowAmount = Mathf.InverseLerp(ReelSafeTension, yellowTension, lineTension);

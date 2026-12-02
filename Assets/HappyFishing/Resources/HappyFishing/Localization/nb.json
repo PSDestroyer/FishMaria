@@ -9,10 +9,6 @@
       "value": "+ CurrentLocation, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ profil.Oppdaget(neste) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Pause"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} mynter"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-rulle"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Innsjø"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Elv"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Kyst"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Hav"
     },
     {
       "source": "A  Confirm",
@@ -186,7 +202,7 @@
     },
     {
       "source": "Apply",
-      "value": "Søk"
+      "value": "Bruk"
     },
     {
       "source": "Asp",
@@ -219,6 +235,10 @@
     {
       "source": "Barracuda",
       "value": "Barracuda"
+    },
+    {
+      "source": "Best Catch:",
+      "value": "Beste fangst:"
     },
     {
       "source": "Best catch: {0} kg",
@@ -301,8 +321,16 @@
       "value": "Fang en fisk over"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Fang en fisk over {0} kg"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Fang en fisk over {0} kg (beste {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Fang {0} fisk"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "Torsk"
     },
     {
+      "source": "Coins",
+      "value": "Mynter"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Opptjente mynter:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Mynter:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Mynter: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Fullfør forrige nivå for å låse opp denne plasseringen."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Konsept, visuell design og kunstverk"
+    },
+    {
       "source": "Confirm",
       "value": "Bekreft"
     },
     {
       "source": "Continue",
       "value": "Fortsett"
+    },
+    {
+      "source": "Control",
+      "value": "Kontroll"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Oppdag mesterfisken"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Oppdag {0} nye arter"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Oppdag {0} nye arter ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Oppdagede arter:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Oppdaget art: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "Vis hint"
     },
     {
       "source": "Drift Line",
       "value": "Driftslinje"
+    },
+    {
+      "source": "Durability",
+      "value": "Holdbarhet"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Fiske agn"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Fanget fisk:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "havabbor"
     },
     {
+      "source": "Habitat:",
+      "value": "Habitat:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Habitat: {0}"
     },
@@ -642,7 +710,7 @@
     },
     {
       "source": "Lake",
-      "value": "Lake"
+      "value": "Innsjø"
     },
     {
       "source": "Lake Pro Rod",
@@ -651,6 +719,10 @@
     {
       "source": "Lake Trout",
       "value": "Ørret"
+    },
+    {
+      "source": "Lake World",
+      "value": "Innsjøverden"
     },
     {
       "source": "Language",
@@ -677,6 +749,30 @@
       "value": "Nivå"
     },
     {
+      "source": "Level 1",
+      "value": "Nivå 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Nivå 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Nivå 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Nivå 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Nivå 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Nivå 6"
+    },
+    {
       "source": "Level Select",
       "value": "Nivåvelg"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Lvl."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Lvl. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Mesterfisk fanget!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Mesterfisken er fanget"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Master Fish oppdaget"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Musikkvolum"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Nytt agn låst opp"
+    },
+    {
+      "source": "New Species:",
+      "value": "Nye arter:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Ny verden låst opp!"
     },
     {
       "source": "Next Fish",
@@ -786,7 +902,7 @@
     },
     {
       "source": "Ocean",
-      "value": "Ocean"
+      "value": "Hav"
     },
     {
       "source": "Ocean Pro Rod",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "Havblekksprut"
+    },
+    {
+      "source": "Ocean World",
+      "value": "Havverden"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "Spill"
     },
     {
+      "source": "Play Time:",
+      "value": "Spilletid:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Spilletid: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Sei"
     },
     {
+      "source": "Power",
+      "value": "Kraft"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Strøm: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "Trykk på"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,12 +1057,20 @@
       "value": "Påkrevd:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Påkrevd: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Belønning:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Belønning: +{0} mynter"
     },
     {
       "source": "River",
-      "value": "River"
+      "value": "Elv"
     },
     {
       "source": "River Dace",
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "River Master Rod"
+    },
+    {
+      "source": "River World",
+      "value": "Elveverden"
     },
     {
       "source": "River Worm",
@@ -970,7 +1114,7 @@
     },
     {
       "source": "Sea",
-      "value": "Sjø"
+      "value": "Kyst"
     },
     {
       "source": "Sea Bass",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "Sea Explorer Rod"
+    },
+    {
+      "source": "Sea World",
+      "value": "Kystverden"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Innstillinger"
     },
     {
+      "source": "Settings Menu",
+      "value": "Innstillingsmeny"
+    },
+    {
       "source": "Shop",
       "value": "Handle"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Lagret fisk:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Tidevannsrev"
     },
     {
+      "source": "Total Caught:",
+      "value": "Totalt fanget:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Totalt fisk:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Totalt fanget: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Prøv igjen"
     },
     {
+      "source": "Try again and press",
+      "value": "Prøv igjen og trykk"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Tunfisk lokke"
     },
@@ -1133,12 +1301,20 @@
       "value": "Twilight Bank"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Typisk vekt:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Typisk vekt: {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Undervannsbevegelse"
+    },
+    {
+      "source": "Value:",
+      "value": "Verdi:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Walleye"
     },
     {
+      "source": "Weight:",
+      "value": "Vekt:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Vekt: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Jobber for"
+    },
+    {
+      "source": "World:",
+      "value": "Verden:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Du trenger flere mynter for å fylle på dette agnet."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Agnet ditt har gått tom."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Ditt utstyrte agn har gått tom."
     },
     {
       "source": "Zander",
       "value": "Zander"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "når indikatoren er i den grønne sonen."
     },
     {
       "source": "{0} / 16 species",

@@ -9,10 +9,6 @@
       "value": "+ Nykyinen sijainti, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ profile.Discovered(next) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Tauko"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} kolikkoa"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-kela"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Järvi"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Joki"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Meri"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Valtameri"
     },
     {
       "source": "A  Confirm",
@@ -221,6 +237,10 @@
       "value": "Barracuda"
     },
     {
+      "source": "Best Catch:",
+      "value": "Paras saalis:"
+    },
+    {
       "source": "Best catch: {0} kg",
       "value": "Paras saalis: {0} kg"
     },
@@ -301,8 +321,16 @@
       "value": "Ota kala kiinni"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Pyydä yli {0} kg kalaa"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Pyydä kalaa yli {0} kg (paras {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Pyydä kalaa {0}"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "Turska"
     },
     {
+      "source": "Coins",
+      "value": "Kolikot"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Ansaitut kolikot:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Kolikot:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Kolikot: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Suorita edellinen taso avataksesi tämän sijainnin."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Konsepti, visuaalinen suunnittelu ja taideteokset"
+    },
+    {
       "source": "Confirm",
       "value": "Vahvista"
     },
     {
       "source": "Continue",
       "value": "Jatka"
+    },
+    {
+      "source": "Control",
+      "value": "Ohjaus"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Tutustu Mestarikalaan"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Tutustu {0} uusiin lajeihin"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Tutustu {0} uusiin lajeihin ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Löydetyt lajit:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Löydetyt lajit: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "Näytön vinkit"
     },
     {
       "source": "Drift Line",
       "value": "Drift Line"
+    },
+    {
+      "source": "Durability",
+      "value": "Kestävyys"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Kalasyötti"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Pyydetty kala:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "ryypylväs"
     },
     {
+      "source": "Habitat:",
+      "value": "Kasvupaikka:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Kasvupaikka: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "Lake Trout"
     },
     {
+      "source": "Lake World",
+      "value": "Järvimaailma"
+    },
+    {
       "source": "Language",
       "value": "Kieli"
     },
@@ -677,6 +749,30 @@
       "value": "Taso"
     },
     {
+      "source": "Level 1",
+      "value": "Taso 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Taso 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Taso 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Taso 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Taso 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Taso 6"
+    },
+    {
       "source": "Level Select",
       "value": "Tason valinta"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Lvl."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Lvl. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Mestari kala kiinni!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Mestarikala pyydetty"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Mestari Fish löydetty"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Musiikin äänenvoimakkuus"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Uusi syötti avattu"
+    },
+    {
+      "source": "New Species:",
+      "value": "Uudet lajit:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Uusi maailma avattu!"
     },
     {
       "source": "Next Fish",
@@ -786,7 +902,7 @@
     },
     {
       "source": "Ocean",
-      "value": "Ocean"
+      "value": "Valtameri"
     },
     {
       "source": "Ocean Pro Rod",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "Ocean Squid"
+    },
+    {
+      "source": "Ocean World",
+      "value": "Valtamerimaailma"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "Pelaa"
     },
     {
+      "source": "Play Time:",
+      "value": "Peliaika:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Peliaika: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Pollock"
     },
     {
+      "source": "Power",
+      "value": "Tehoa"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Teho: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "Paina"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,12 +1057,20 @@
       "value": "Pakollinen:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Vaaditaan: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Palkinto:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Palkinto: +{0} kolikoita"
     },
     {
       "source": "River",
-      "value": "joki"
+      "value": "Joki"
     },
     {
       "source": "River Dace",
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "River Master Rod"
+    },
+    {
+      "source": "River World",
+      "value": "Jokimaailma"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "Sea Explorer Rod"
+    },
+    {
+      "source": "Sea World",
+      "value": "Merimaailma"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Asetukset"
     },
     {
+      "source": "Settings Menu",
+      "value": "Asetukset-valikko"
+    },
+    {
       "source": "Shop",
       "value": "Kauppa"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Varastoitu kala:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Vuorovesiriutta"
     },
     {
+      "source": "Total Caught:",
+      "value": "Yhteensä pyydetty:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Kala yhteensä:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Yhteensä pyydetty: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Yritä uudelleen"
     },
     {
+      "source": "Try again and press",
+      "value": "Yritä uudelleen ja paina"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Tonnikala Viehe"
     },
@@ -1133,12 +1301,20 @@
       "value": "Twilight Pankki"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Tyypillinen paino:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Tyypillinen paino: {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Vedenalainen liike"
+    },
+    {
+      "source": "Value:",
+      "value": "Arvo:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Kullakuha"
     },
     {
+      "source": "Weight:",
+      "value": "Paino:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Paino: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Toimii"
+    },
+    {
+      "source": "World:",
+      "value": "Maailma:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Tarvitset lisää kolikoita täyttääksesi tämän syötin."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Syöttisi on loppunut."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Varustettu syöttisi on loppunut."
     },
     {
       "source": "Zander",
       "value": "Kuha"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "kun ilmaisin on vihreällä alueella."
     },
     {
       "source": "{0} / 16 species",

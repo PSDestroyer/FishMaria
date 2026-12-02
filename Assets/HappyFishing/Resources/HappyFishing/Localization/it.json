@@ -9,10 +9,6 @@
       "value": "+PosizioneAttuale, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ profilo.Scoperto(successivo) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Pausa"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} monete"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-reel"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Lago"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Fiume"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Mare"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Oceano"
     },
     {
       "source": "A  Confirm",
@@ -186,7 +202,7 @@
     },
     {
       "source": "Apply",
-      "value": "Applicare"
+      "value": "Applica"
     },
     {
       "source": "Asp",
@@ -219,6 +235,10 @@
     {
       "source": "Barracuda",
       "value": "Barracuda"
+    },
+    {
+      "source": "Best Catch:",
+      "value": "Miglior cattura:"
     },
     {
       "source": "Best catch: {0} kg",
@@ -301,8 +321,16 @@
       "value": "Cattura un pesce"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Cattura un pesce superiore a {0} kg"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Cattura un pesce superiore a {0} kg (miglior {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Cattura il pesce {0}"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "merluzzo"
     },
     {
+      "source": "Coins",
+      "value": "Monete"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Monete guadagnate:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Monete:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Monete: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Completa il livello precedente per sbloccare questa posizione."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Concept, visual design e grafica"
+    },
+    {
       "source": "Confirm",
       "value": "Conferma"
     },
     {
       "source": "Continue",
       "value": "Continua"
+    },
+    {
+      "source": "Control",
+      "value": "Controllo"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Scopri il Maestro Pesce"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Scopri {0} nuove specie"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Scopri {0} nuove specie ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Specie scoperte:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Specie scoperte: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "Visualizza suggerimenti"
     },
     {
       "source": "Drift Line",
       "value": "Linea di deriva"
+    },
+    {
+      "source": "Durability",
+      "value": "Durabilità"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Esca per pesci"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Pesce pescato:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "Cernia"
     },
     {
+      "source": "Habitat:",
+      "value": "Habitat:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Habitat: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "Trota di lago"
     },
     {
+      "source": "Lake World",
+      "value": "Mondo dei laghi"
+    },
+    {
       "source": "Language",
       "value": "Lingua"
     },
@@ -677,6 +749,30 @@
       "value": "Livello"
     },
     {
+      "source": "Level 1",
+      "value": "Livello 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Livello 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Livello 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Livello 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Livello 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Livello 6"
+    },
+    {
       "source": "Level Select",
       "value": "Seleziona livello"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Liv."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Liv. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Maestro Pesce catturato!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Pesce maestro catturato"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Scoperto il Maestro Fish"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Volume della musica"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Nuova esca sbloccata"
+    },
+    {
+      "source": "New Species:",
+      "value": "Nuove specie:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Nuovo mondo sbloccato!"
     },
     {
       "source": "Next Fish",
@@ -797,8 +913,12 @@
       "value": "Calamaro dell'oceano"
     },
     {
+      "source": "Ocean World",
+      "value": "Mondo dell'oceano"
+    },
+    {
       "source": "Off",
-      "value": "Spento"
+      "value": "Disattivo"
     },
     {
       "source": "Oh No!",
@@ -810,7 +930,7 @@
     },
     {
       "source": "On",
-      "value": "Su"
+      "value": "Attivo"
     },
     {
       "source": "Open Water",
@@ -849,6 +969,10 @@
       "value": "Gioca"
     },
     {
+      "source": "Play Time:",
+      "value": "Tempo di gioco:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Tempo di riproduzione: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Pollock"
     },
     {
+      "source": "Power",
+      "value": "Potenza"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Potenza: {0}/6"
+    },
+    {
+      "source": "Press",
+      "value": "Premere"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "Obbligatorio:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Richiesto: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Ricompensa:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Ricompensa: + monete {0}"
     },
@@ -938,7 +1078,11 @@
     },
     {
       "source": "River Master Rod",
-      "value": "Asta del Maestro del Fiume"
+      "value": "Canna fluviale Pro"
+    },
+    {
+      "source": "River World",
+      "value": "Mondo fluviale"
     },
     {
       "source": "River Worm",
@@ -978,7 +1122,11 @@
     },
     {
       "source": "Sea Explorer Rod",
-      "value": "Canna da esploratore del mare"
+      "value": "Canna costiera"
+    },
+    {
+      "source": "Sea World",
+      "value": "Mondo marino"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Impostazioni"
     },
     {
+      "source": "Settings Menu",
+      "value": "Menù Impostazioni"
+    },
+    {
       "source": "Shop",
       "value": "Negozio"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Pesce conservato:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Barriera corallina di marea"
     },
     {
+      "source": "Total Caught:",
+      "value": "Totale catturato:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Pesce totale:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Totale catturato: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Riprova"
     },
     {
+      "source": "Try again and press",
+      "value": "Riprovare e premere"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Esca di tonno"
     },
@@ -1133,12 +1301,20 @@
       "value": "Banca del Crepuscolo"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Peso tipico:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Peso tipico: {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Movimento subacqueo"
+    },
+    {
+      "source": "Value:",
+      "value": "Valore:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Walleye"
     },
     {
+      "source": "Weight:",
+      "value": "Peso:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Peso: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Funziona per"
+    },
+    {
+      "source": "World:",
+      "value": "Mondo:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Hai bisogno di più monete per riempire questa esca."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "La tua esca è finita."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "La tua esca equipaggiata è esaurita."
     },
     {
       "source": "Zander",
       "value": "lucioperca"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "quando l'indicatore è nella zona verde."
     },
     {
       "source": "{0} / 16 species",

@@ -9,10 +9,6 @@
       "value": "+ CurrentLocation, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ profil.Descoperit(următorul) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Pauză"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} monede"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-bobina"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Lacul"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Râu"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Marea"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Ocean"
     },
     {
       "source": "A  Confirm",
@@ -221,6 +237,10 @@
       "value": "Barracuda"
     },
     {
+      "source": "Best Catch:",
+      "value": "Cea mai bună captură:"
+    },
+    {
       "source": "Best catch: {0} kg",
       "value": "Cea mai bună captură: {0} kg"
     },
@@ -301,8 +321,16 @@
       "value": "Prinde un pește peste"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Prinde un pește de peste {0} kg"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Prinde un pește de peste {0} kg (cel mai bun {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Prinde {0} pești"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "Cod"
     },
     {
+      "source": "Coins",
+      "value": "Monede"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Monede câștigate:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Monede:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Monede: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Completați nivelul anterior pentru a debloca această locație."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Concept, design vizual și opera de artă"
+    },
+    {
       "source": "Confirm",
       "value": "Confirmați"
     },
     {
       "source": "Continue",
       "value": "Continuă"
+    },
+    {
+      "source": "Control",
+      "value": "Control"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Descoperă peștele maestru"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Descoperă {0} specii noi"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Descoperiți specii noi {0} ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Specii descoperite:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Specii descoperite: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "Afișează indicații"
     },
     {
       "source": "Drift Line",
       "value": "Curentul marin"
+    },
+    {
+      "source": "Durability",
+      "value": "Durabilitate"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Momeală de pește"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Pește prins:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "Meri"
     },
     {
+      "source": "Habitat:",
+      "value": "Habitat:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Habitat: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "Păstrăvul de lac"
     },
     {
+      "source": "Lake World",
+      "value": "Lumea Lacului"
+    },
+    {
       "source": "Language",
       "value": "Limba"
     },
@@ -677,6 +749,30 @@
       "value": "Nivel"
     },
     {
+      "source": "Level 1",
+      "value": "Nivelul 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Nivelul 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Nivelul 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Nivelul 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Nivelul 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Nivelul 6"
+    },
+    {
       "source": "Level Select",
       "value": "Selectare nivel"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Niv."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Niv. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Master Fish prins!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Peștele maestru a fost prins"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Master Fish a descoperit"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Volum muzică"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Momeală nouă deblocată"
+    },
+    {
+      "source": "New Species:",
+      "value": "Specii noi:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Lume nouă deblocată!"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "Calamar de Ocean"
+    },
+    {
+      "source": "Ocean World",
+      "value": "Lumea Oceanului"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "Joacă"
     },
     {
+      "source": "Play Time:",
+      "value": "Timp de joacă:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Timp de joc: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Pollock"
     },
     {
+      "source": "Power",
+      "value": "Putere"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Putere: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "Apasă"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "Necesar:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Necesar: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Recompensă:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Recompensă: +{0} monede"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "River Master Rod"
+    },
+    {
+      "source": "River World",
+      "value": "Lumea Râului"
     },
     {
       "source": "River Worm",
@@ -981,6 +1125,10 @@
       "value": "Sea Explorer Rod"
     },
     {
+      "source": "Sea World",
+      "value": "Lumea Mării"
+    },
+    {
       "source": "Seamount",
       "value": "Muntele subacvatic"
     },
@@ -998,11 +1146,11 @@
     },
     {
       "source": "Select a Level",
-      "value": "Selectați un nivel"
+      "value": "Alege un nivel"
     },
     {
       "source": "Select a World",
-      "value": "Selectați o lume"
+      "value": "Alege o lume"
     },
     {
       "source": "Sell",
@@ -1022,6 +1170,10 @@
     },
     {
       "source": "Settings",
+      "value": "Setări"
+    },
+    {
+      "source": "Settings Menu",
       "value": "Setări"
     },
     {
@@ -1069,6 +1221,10 @@
       "value": "Sterlet"
     },
     {
+      "source": "Stored Fish:",
+      "value": "Pește depozitat:"
+    },
+    {
       "source": "Stored fish: {0}",
       "value": "Pește depozitat: {0}"
     },
@@ -1113,6 +1269,14 @@
       "value": "Reciful mareelor"
     },
     {
+      "source": "Total Caught:",
+      "value": "Total prins:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Pește total:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Total prins: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Încercați din nou"
     },
     {
+      "source": "Try again and press",
+      "value": "Încearcă din nou. Apasă"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Momeala pentru ton"
     },
@@ -1133,12 +1301,20 @@
       "value": "Bancul crepusculului"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Greutate tipică:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Greutate tipică: {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Mișcarea subacvatică"
+    },
+    {
+      "source": "Value:",
+      "value": "Valoare:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Walleye"
     },
     {
+      "source": "Weight:",
+      "value": "Greutate:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Greutate: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Lucrează pentru"
+    },
+    {
+      "source": "World:",
+      "value": "Lumea:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Ai nevoie de mai multe monede pentru a reumple această momeală."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Ai rămas fără momeală."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Momeala ta echipată s-a terminat."
     },
     {
       "source": "Zander",
       "value": "șandru"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "când indicatorul e în zona verde!"
     },
     {
       "source": "{0} / 16 species",

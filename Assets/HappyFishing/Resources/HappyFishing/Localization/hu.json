@@ -9,10 +9,6 @@
       "value": "+ Jelenlegi hely, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ profil.Felfedezve(következő) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Szünet"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} érmék"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-tekercs"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Tó"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Folyó"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Tenger"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Óceán"
     },
     {
       "source": "A  Confirm",
@@ -186,7 +202,7 @@
     },
     {
       "source": "Apply",
-      "value": "Alkalmazni"
+      "value": "Alkalmaz"
     },
     {
       "source": "Asp",
@@ -219,6 +235,10 @@
     {
       "source": "Barracuda",
       "value": "Barracuda"
+    },
+    {
+      "source": "Best Catch:",
+      "value": "Legjobb fogás:"
     },
     {
       "source": "Best catch: {0} kg",
@@ -301,8 +321,16 @@
       "value": "Fogj egy halat"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Fogjon {0} kg feletti halat"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Fogj egy halat {0} kg felett (legjobb {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Fogj {0} halat"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "tőkehal"
     },
     {
+      "source": "Coins",
+      "value": "Érmék"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Megszerzett érmék:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Érmék:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Érmék: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Töltse ki az előző szintet a hely feloldásához."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Koncepció, látványterv és műalkotás"
+    },
+    {
       "source": "Confirm",
       "value": "Erősítse meg"
     },
     {
       "source": "Continue",
       "value": "Folytatás"
+    },
+    {
+      "source": "Control",
+      "value": "Irányítás"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Fedezze fel a Mesterhalat"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Fedezze fel a {0} új fajokat"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Fedezze fel a {0} új fajokat ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Felfedezett fajok:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Felfedezett fajok: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "Tippek megjelenítése"
     },
     {
       "source": "Drift Line",
       "value": "Drift Line"
+    },
+    {
+      "source": "Durability",
+      "value": "Tartósság"
     },
     {
       "source": "Durability: {0} / 6",
@@ -481,8 +541,12 @@
       "value": "Halcsali"
     },
     {
+      "source": "Fish Caught:",
+      "value": "Fogott halak:"
+    },
+    {
       "source": "Fish Collection",
-      "value": "Fish Collection"
+      "value": "Halgyűjtemény"
     },
     {
       "source": "Fish Details",
@@ -569,6 +633,10 @@
       "value": "halfajták"
     },
     {
+      "source": "Habitat:",
+      "value": "Élőhely:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Élőhely: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "tavi pisztráng"
     },
     {
+      "source": "Lake World",
+      "value": "Tóvilág"
+    },
+    {
       "source": "Language",
       "value": "Nyelv"
     },
@@ -677,6 +749,30 @@
       "value": "Szint"
     },
     {
+      "source": "Level 1",
+      "value": "1. szint"
+    },
+    {
+      "source": "Level 2",
+      "value": "2. szint"
+    },
+    {
+      "source": "Level 3",
+      "value": "3. szint"
+    },
+    {
+      "source": "Level 4",
+      "value": "4. szint"
+    },
+    {
+      "source": "Level 5",
+      "value": "5. szint"
+    },
+    {
+      "source": "Level 6",
+      "value": "6. szint"
+    },
+    {
       "source": "Level Select",
       "value": "Szint kiválasztása"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Lvl."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Lvl. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Mester hal fogott!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Mesterhal kifogva"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Fish mester felfedezte"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Zene hangereje"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Új csali feloldva"
+    },
+    {
+      "source": "New Species:",
+      "value": "Új fajok:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Új világ feloldva!"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "óceáni tintahal"
+    },
+    {
+      "source": "Ocean World",
+      "value": "Ocean World"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "Játssz"
     },
     {
+      "source": "Play Time:",
+      "value": "Játékidő:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Játékidő: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Pollock"
     },
     {
+      "source": "Power",
+      "value": "Erő"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Teljesítmény: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "Nyomja meg"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "Kötelező:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Szükséges: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Jutalom:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Jutalom: +{0} érme"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "River Master Rod"
+    },
+    {
+      "source": "River World",
+      "value": "Folyóvilág"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "Sea Explorer rúd"
+    },
+    {
+      "source": "Sea World",
+      "value": "Tengeri Világ"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Beállítások elemre"
     },
     {
+      "source": "Settings Menu",
+      "value": "Beállítások menü"
+    },
+    {
       "source": "Shop",
       "value": "Bolt"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Tárolt hal:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Tidal Reef"
     },
     {
+      "source": "Total Caught:",
+      "value": "Összes fogott:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Összes hal:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Összesen fogott: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Próbáld újra"
     },
     {
+      "source": "Try again and press",
+      "value": "Próbálja újra, és nyomja meg"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Tonhal csali"
     },
@@ -1133,12 +1301,20 @@
       "value": "Twilight Bank"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Tipikus súly:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Jellemző súly: {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Víz alatti mozgás"
+    },
+    {
+      "source": "Value:",
+      "value": "Érték:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Walleye"
     },
     {
+      "source": "Weight:",
+      "value": "Súly:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Súly: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Működik"
+    },
+    {
+      "source": "World:",
+      "value": "Világ:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Több érmére van szüksége ennek a csalinak az újratöltéséhez."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "A csali elfogyott."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "A felszerelt csali elfogyott."
     },
     {
       "source": "Zander",
       "value": "Zander"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "amikor a jelző a zöld zónában van."
     },
     {
       "source": "{0} / 16 species",

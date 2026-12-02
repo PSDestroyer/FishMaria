@@ -9,10 +9,6 @@
       "value": "+ 当前位置, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ 简介. 发现（下一个） +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  暂停"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} 硬币"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-卷轴"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. 湖"
+    },
+    {
+      "source": "2. River",
+      "value": "2. 河流"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. 海"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. 海洋"
     },
     {
       "source": "A  Confirm",
@@ -186,7 +202,7 @@
     },
     {
       "source": "Apply",
-      "value": "申请"
+      "value": "应用"
     },
     {
       "source": "Asp",
@@ -219,6 +235,10 @@
     {
       "source": "Barracuda",
       "value": "梭鱼"
+    },
+    {
+      "source": "Best Catch:",
+      "value": "最佳渔获："
     },
     {
       "source": "Best catch: {0} kg",
@@ -301,8 +321,16 @@
       "value": "钓到一条鱼"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "钓到一条{0}公斤以上的鱼"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "钓到一条超过{0}公斤的鱼（最好{1}公斤）"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "钓到{0}条鱼"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "鳕鱼"
     },
     {
+      "source": "Coins",
+      "value": "硬币"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "赚取的金币："
+    },
+    {
+      "source": "Coins:",
+      "value": "硬币："
+    },
+    {
       "source": "Coins: {0}",
       "value": "硬币：{0}"
     },
@@ -377,12 +417,20 @@
       "value": "完成上一关即可解锁该位置。"
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "概念、视觉设计和艺术品"
+    },
+    {
       "source": "Confirm",
       "value": "确认"
     },
     {
       "source": "Continue",
       "value": "继续"
+    },
+    {
+      "source": "Control",
+      "value": "控制"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "发现鱼大师"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "发现{0}新物种"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "发现{0}新物种（{1}）"
     },
@@ -445,12 +497,20 @@
       "value": "发现物种："
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "发现物种：{0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "显示提示"
     },
     {
       "source": "Drift Line",
       "value": "漂移线"
+    },
+    {
+      "source": "Durability",
+      "value": "耐用性"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "鱼饵"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "捕获的鱼："
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "石斑鱼"
     },
     {
+      "source": "Habitat:",
+      "value": "栖息地："
+    },
+    {
       "source": "Habitat: {0}",
       "value": "栖息地：{0}"
     },
@@ -653,6 +721,10 @@
       "value": "湖鳟鱼"
     },
     {
+      "source": "Lake World",
+      "value": "湖泊世界"
+    },
+    {
       "source": "Language",
       "value": "语言"
     },
@@ -677,6 +749,30 @@
       "value": "级别"
     },
     {
+      "source": "Level 1",
+      "value": "1级"
+    },
+    {
+      "source": "Level 2",
+      "value": "2级"
+    },
+    {
+      "source": "Level 3",
+      "value": "3级"
+    },
+    {
+      "source": "Level 4",
+      "value": "4级"
+    },
+    {
+      "source": "Level 5",
+      "value": "5级"
+    },
+    {
+      "source": "Level 6",
+      "value": "6级"
+    },
+    {
       "source": "Level Select",
       "value": "级别选择"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "等级。"
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "等级。 {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "鱼大师钓到了！"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "已捕获大师鱼"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "鱼大师发现了"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "音乐音量"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "已解锁新鱼饵"
+    },
+    {
+      "source": "New Species:",
+      "value": "新物种："
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "新世界解锁！"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "海洋鱿鱼"
+    },
+    {
+      "source": "Ocean World",
+      "value": "海洋世界"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "玩"
     },
     {
+      "source": "Play Time:",
+      "value": "游玩时间："
+    },
+    {
       "source": "Play time: {0}",
       "value": "游玩时间：{0}"
     },
@@ -861,8 +985,16 @@
       "value": "鳕鱼"
     },
     {
+      "source": "Power",
+      "value": "电源"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "功率：{0}/6"
+    },
+    {
+      "source": "Press",
+      "value": "按"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "要求："
     },
     {
+      "source": "Required: {0}",
+      "value": "必需：{0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "奖励："
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "奖励：+{0}金币"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "河流大师棒"
+    },
+    {
+      "source": "River World",
+      "value": "河流世界"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "海洋探险棒"
+    },
+    {
+      "source": "Sea World",
+      "value": "海洋世界"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "设置"
     },
     {
+      "source": "Settings Menu",
+      "value": "设置菜单"
+    },
+    {
       "source": "Shop",
       "value": "商店"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "小鲟鱼"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "储存的鱼："
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "潮汐礁"
     },
     {
+      "source": "Total Caught:",
+      "value": "捕获总数："
+    },
+    {
+      "source": "Total Fish:",
+      "value": "鱼总数："
+    },
+    {
       "source": "Total caught: {0}",
       "value": "捕获总数：{0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "再试一次"
     },
     {
+      "source": "Try again and press",
+      "value": "再试一次并按"
+    },
+    {
       "source": "Tuna Lure",
       "value": "金枪鱼诱饵"
     },
@@ -1133,12 +1301,20 @@
       "value": "暮光银行"
     },
     {
+      "source": "Typical Weight:",
+      "value": "典型重量："
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "典型重量：{0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "水下运动"
+    },
+    {
+      "source": "Value:",
+      "value": "价值："
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "斑眼鱼"
     },
     {
+      "source": "Weight:",
+      "value": "重量："
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "重量：{0}公斤"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "适用于"
+    },
+    {
+      "source": "World:",
+      "value": "世界："
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "您需要更多的硬币来补充这个诱饵。"
     },
     {
+      "source": "Your bait has run out.",
+      "value": "你的诱饵已经用完了。"
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "您配备的诱饵已用完。"
     },
     {
       "source": "Zander",
       "value": "梭鲈"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "当指示器处于绿色区域时。"
     },
     {
       "source": "{0} / 16 species",

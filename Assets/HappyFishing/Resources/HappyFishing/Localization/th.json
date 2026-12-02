@@ -9,10 +9,6 @@
       "value": "+ ตำแหน่งปัจจุบัน, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ ต("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ โปรไฟล์ค้นพบ(ถัดไป)"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  หยุดชั่วคราว"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} เหรียญ"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-รีล"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Lake"
+    },
+    {
+      "source": "2. River",
+      "value": "2. River"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Sea"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Ocean"
     },
     {
       "source": "A  Confirm",
@@ -186,7 +202,7 @@
     },
     {
       "source": "Apply",
-      "value": "สมัคร"
+      "value": "ใช้การตั้งค่า"
     },
     {
       "source": "Asp",
@@ -219,6 +235,10 @@
     {
       "source": "Barracuda",
       "value": "Barracuda"
+    },
+    {
+      "source": "Best Catch:",
+      "value": "Best Catch:"
     },
     {
       "source": "Best catch: {0} kg",
@@ -301,8 +321,16 @@
       "value": "จับปลามากกว่า"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "จับปลาได้มากกว่า {0} กก"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "จับปลาได้เกิน {0} กก. (ดีที่สุด {1} กก.)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "จับปลา {0}"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "ปลาค็อด"
     },
     {
+      "source": "Coins",
+      "value": "เหรียญ"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Coins Earned:"
+    },
+    {
+      "source": "Coins:",
+      "value": "เหรียญ:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "เหรียญ: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "ผ่านด่านก่อนหน้าเพื่อปลดล็อคตำแหน่งนี้"
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "แนวคิด การออกแบบภาพ และงานศิลปะ"
+    },
+    {
       "source": "Confirm",
       "value": "ยืนยัน"
     },
     {
       "source": "Continue",
       "value": "ดำเนินการต่อ"
+    },
+    {
+      "source": "Control",
+      "value": "การควบคุม"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "ค้นพบมาสเตอร์ฟิช"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "ค้นพบ {0} สายพันธุ์ใหม่"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "ค้นพบ {0} สายพันธุ์ใหม่ ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "สายพันธุ์ที่ค้นพบ:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "สายพันธุ์ที่ค้นพบ: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "แสดงคำแนะนำ"
     },
     {
       "source": "Drift Line",
       "value": "เส้นดริฟท์"
+    },
+    {
+      "source": "Durability",
+      "value": "ความทนทาน"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "เหยื่อปลา"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "ปลาที่จับได้:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "ปลาเก๋า"
     },
     {
+      "source": "Habitat:",
+      "value": "ที่อยู่อาศัย:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "ที่อยู่อาศัย: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "ทะเลสาบเทราท์"
     },
     {
+      "source": "Lake World",
+      "value": "เลคเวิลด์"
+    },
+    {
       "source": "Language",
       "value": "ภาษา"
     },
@@ -677,6 +749,30 @@
       "value": "ระดับ"
     },
     {
+      "source": "Level 1",
+      "value": "ระดับ 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "ระดับ 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "ระดับ 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "ระดับ 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "ระดับ 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "ระดับ 6"
+    },
+    {
       "source": "Level Select",
       "value": "เลือกระดับ"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "เลเวล"
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "เลเวล {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "จับปลามาสเตอร์ได้แล้ว!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "จับปลาระดับตำนานแล้ว"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "มาสเตอร์ฟิชค้นพบ"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "ระดับเสียงเพลง"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "ปลดล็อกเหยื่อใหม่แล้ว"
+    },
+    {
+      "source": "New Species:",
+      "value": "สายพันธุ์ใหม่:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "ปลดล็อคโลกใหม่แล้ว!"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "ปลาหมึกทะเล"
+    },
+    {
+      "source": "Ocean World",
+      "value": "โอเชี่ยนเวิลด์"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "เล่น"
     },
     {
+      "source": "Play Time:",
+      "value": "เวลาเล่น:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "เวลาเล่น: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "พอลล็อค"
     },
     {
+      "source": "Power",
+      "value": "พลัง"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "พาวเวอร์: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "กด"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "จำเป็น:"
     },
     {
+      "source": "Required: {0}",
+      "value": "จำเป็น: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "รางวัล:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "รางวัล: +{0} เหรียญ"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "ริเวอร์มาสเตอร์ร็อด"
+    },
+    {
+      "source": "River World",
+      "value": "ริเวอร์เวิลด์"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "คันเบ็ดนักสำรวจทะเล"
+    },
+    {
+      "source": "Sea World",
+      "value": "ซีเวิลด์"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "การตั้งค่า"
     },
     {
+      "source": "Settings Menu",
+      "value": "เมนูการตั้งค่า"
+    },
+    {
       "source": "Shop",
       "value": "ร้านค้า"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "ปลาที่เก็บไว้:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "แนวปะการังน้ำขึ้นน้ำลง"
     },
     {
+      "source": "Total Caught:",
+      "value": "รวมที่จับได้:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "ปลาทั้งหมด:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "จับได้ทั้งหมด: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "ลองอีกครั้ง"
     },
     {
+      "source": "Try again and press",
+      "value": "ลองอีกครั้งแล้วกด"
+    },
+    {
       "source": "Tuna Lure",
       "value": "ทูน่าล่อ"
     },
@@ -1133,12 +1301,20 @@
       "value": "ธนาคารทไวไลท์"
     },
     {
+      "source": "Typical Weight:",
+      "value": "น้ำหนักทั่วไป:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "น้ำหนักโดยทั่วไป: {0}–{1} กก"
     },
     {
       "source": "Underwater movement",
       "value": "การเคลื่อนไหวใต้น้ำ"
+    },
+    {
+      "source": "Value:",
+      "value": "ค่า:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Walleye"
     },
     {
+      "source": "Weight:",
+      "value": "น้ำหนัก:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "น้ำหนัก: {0} กก"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "ทำงานเพื่อ"
+    },
+    {
+      "source": "World:",
+      "value": "โลก:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "คุณต้องมีเหรียญเพิ่มเพื่อเติมเหยื่อนี้"
     },
     {
+      "source": "Your bait has run out.",
+      "value": "เหยื่อของคุณหมดลงแล้ว"
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "เหยื่อที่คุณติดตั้งไว้หมดแล้ว"
     },
     {
       "source": "Zander",
       "value": "แซนเดอร์"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "เมื่อตัวบ่งชี้อยู่ในโซนสีเขียว"
     },
     {
       "source": "{0} / 16 species",

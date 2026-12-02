@@ -82,6 +82,7 @@ namespace HappyFishing
             font = Resources.Load<Font>("HappyFishing/Nunito") ?? Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
             headingFont = Resources.Load<Font>("HappyFishing/LilitaOne") ?? font;
             LoadFigmaLayout();
+            LoadLocalizedArtwork();
         }
 
         private void BuildView()
@@ -359,7 +360,7 @@ namespace HappyFishing
 
         private void SetArt(RawImage art, Rect rect, string key, Rect uv, bool preserveAspect = true)
         {
-            art.texture = Texture(key);
+            art.texture = LocalizedArtworkTexture(key);
             art.enabled = art.texture != null;
             art.uvRect = uv;
             if (art.enabled && preserveAspect)
@@ -370,6 +371,7 @@ namespace HappyFishing
                 rect = new Rect(rect.x + (rect.width - width) * .5f, rect.y + (rect.height - height) * .5f, width, height);
             }
             Place(art.rectTransform, rect);
+            DrawLocalizedArtworkText(art, key, uv, rect);
         }
 
         private static Rect GridUv(int index, int columns, int rows, float inset = 0)

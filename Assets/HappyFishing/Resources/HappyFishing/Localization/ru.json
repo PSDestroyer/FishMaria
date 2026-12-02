@@ -9,10 +9,6 @@
       "value": "+ ТекущееМестоположение, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Тр("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ профиль.Обнаружено(следующий) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Пауза"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} монеты"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-катушка"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Озеро"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Река"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Море"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Океан"
     },
     {
       "source": "A  Confirm",
@@ -221,6 +237,10 @@
       "value": "Барракуда"
     },
     {
+      "source": "Best Catch:",
+      "value": "Лучший улов:"
+    },
+    {
       "source": "Best catch: {0} kg",
       "value": "Лучший улов: {0} кг."
     },
@@ -301,8 +321,16 @@
       "value": "Поймай рыбу"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Поймать рыбу весом более {0} кг."
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Поймать рыбу свыше {0} кг (лучше всего {1} кг)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Поймать рыбу {0}"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "Треска"
     },
     {
+      "source": "Coins",
+      "value": "Монеты"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Заработано монет:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Монеты:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Монеты: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Завершите предыдущий уровень, чтобы разблокировать это место."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Концепция, визуальный дизайн и оформление"
+    },
+    {
       "source": "Confirm",
       "value": "Подтвердить"
     },
     {
       "source": "Continue",
       "value": "Продолжить"
+    },
+    {
+      "source": "Control",
+      "value": "Контроль"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Откройте для себя рыбу-хозяина"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Откройте для себя новый вид {0}"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Откройте для себя новый вид {0} ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Обнаруженные виды:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Обнаруженные виды: {0} / 16."
+    },
+    {
       "source": "Display Hints",
       "value": "Отображение подсказок"
     },
     {
       "source": "Drift Line",
       "value": "Линия дрейфа"
+    },
+    {
+      "source": "Durability",
+      "value": "Долговечность"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Рыбная наживка"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Пойманная рыба:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "морской окунь"
     },
     {
+      "source": "Habitat:",
+      "value": "Место обитания:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Место обитания: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "озерная форель."
     },
     {
+      "source": "Lake World",
+      "value": "Озерный мир"
+    },
+    {
       "source": "Language",
       "value": "Язык"
     },
@@ -677,6 +749,30 @@
       "value": "Уровень"
     },
     {
+      "source": "Level 1",
+      "value": "Уровень 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Уровень 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Уровень 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Уровень 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Уровень 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Уровень 6"
+    },
+    {
       "source": "Level Select",
       "value": "Выбор уровня"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Ур."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Ур. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Мастер-рыба поймана!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Рыба-мастер поймана"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Мастер Рыба обнаружил"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Громкость музыки"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Открыта новая наживка"
+    },
+    {
+      "source": "New Species:",
+      "value": "Новые виды:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Новый мир открыт!"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "Океанский кальмар"
+    },
+    {
+      "source": "Ocean World",
+      "value": "Океанский мир"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "Играть"
     },
     {
+      "source": "Play Time:",
+      "value": "Время игры:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Время игры: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Минтай"
     },
     {
+      "source": "Power",
+      "value": "Мощность"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Мощность: {0}/6"
+    },
+    {
+      "source": "Press",
+      "value": "Пресса"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "Требуется:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Требуется: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Награда:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Награда: +{0} монет."
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "Речной Мастер Род"
+    },
+    {
+      "source": "River World",
+      "value": "Речной мир"
     },
     {
       "source": "River Worm",
@@ -978,7 +1122,11 @@
     },
     {
       "source": "Sea Explorer Rod",
-      "value": "Удочка морского исследователя"
+      "value": "Морская удочка"
+    },
+    {
+      "source": "Sea World",
+      "value": "Морской мир"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Настройки"
     },
     {
+      "source": "Settings Menu",
+      "value": "Меню настроек"
+    },
+    {
       "source": "Shop",
       "value": "Магазин"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Стерлядь"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Хранящаяся рыба:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Приливный риф"
     },
     {
+      "source": "Total Caught:",
+      "value": "Всего поймано:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Всего рыбы:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Всего поймано: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Попробуйте еще раз"
     },
     {
+      "source": "Try again and press",
+      "value": "Попробуйте еще раз и нажмите"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Тунцовая приманка"
     },
@@ -1133,12 +1301,20 @@
       "value": "Сумеречный банк"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Типичный вес:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Типовой вес: {0}–{1} кг."
     },
     {
       "source": "Underwater movement",
       "value": "Подводное движение"
+    },
+    {
+      "source": "Value:",
+      "value": "Значение:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Судак"
     },
     {
+      "source": "Weight:",
+      "value": "Вес:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Вес: {0} кг"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Работает для"
+    },
+    {
+      "source": "World:",
+      "value": "Мир:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Вам нужно больше монет, чтобы пополнить эту приманку."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Ваша наживка закончилась."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Ваша снаряженная приманка закончилась."
     },
     {
       "source": "Zander",
       "value": "Судак"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "когда индикатор находится в зеленой зоне."
     },
     {
       "source": "{0} / 16 species",

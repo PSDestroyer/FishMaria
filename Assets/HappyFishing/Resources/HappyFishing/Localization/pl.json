@@ -9,10 +9,6 @@
       "value": "+ Obecna lokalizacja, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ profil.Odkryty(następny) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Pauza"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} monety"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-rolka"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Jezioro"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Rzeka"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Morze"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Ocean"
     },
     {
       "source": "A  Confirm",
@@ -221,6 +237,10 @@
       "value": "Barakuda"
     },
     {
+      "source": "Best Catch:",
+      "value": "Najlepszy połów:"
+    },
+    {
       "source": "Best catch: {0} kg",
       "value": "Najlepszy połów: {0} kg"
     },
@@ -301,8 +321,16 @@
       "value": "Złap rybę"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Złów rybę powyżej {0} kg"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Złów rybę powyżej {0} kg (najlepiej {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Złów rybę {0}"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "Dorsz"
     },
     {
+      "source": "Coins",
+      "value": "Monety"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Zdobyte monety:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Monety:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Monety: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Ukończ poprzedni poziom, aby odblokować tę lokację."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Koncepcja, projekt wizualny i grafika"
+    },
+    {
       "source": "Confirm",
       "value": "Potwierdź"
     },
     {
       "source": "Continue",
       "value": "Kontynuuj"
+    },
+    {
+      "source": "Control",
+      "value": "Kontrola"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Odkryj Mistrza Ryby"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Odkryj nowy gatunek {0}"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Odkryj nowy gatunek {0} ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Odkryte gatunki:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Odkryty gatunek: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "Wyświetl wskazówki"
     },
     {
       "source": "Drift Line",
       "value": "Linia dryfu"
+    },
+    {
+      "source": "Durability",
+      "value": "Trwałość"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Przynęta na ryby"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Złowione ryby:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "Grouper"
     },
     {
+      "source": "Habitat:",
+      "value": "Siedlisko:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Siedlisko: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "Pstrąg jeziorny"
     },
     {
+      "source": "Lake World",
+      "value": "Świat Jezior"
+    },
+    {
       "source": "Language",
       "value": "Język"
     },
@@ -677,6 +749,30 @@
       "value": "Poziom"
     },
     {
+      "source": "Level 1",
+      "value": "Poziom 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Poziom 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Poziom 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Poziom 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Poziom 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Poziom 6"
+    },
+    {
       "source": "Level Select",
       "value": "Poziom Wybierz"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Poziom"
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Poziom {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Mistrzowska ryba złapana!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Mistrzowska ryba złowiona"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Odkryto Mistrza Rybę"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Głośność muzyki"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Nowa przynęta odblokowana"
+    },
+    {
+      "source": "New Species:",
+      "value": "Nowy gatunek:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Nowy świat odblokowany!"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "Kałamarnica Oceaniczna"
+    },
+    {
+      "source": "Ocean World",
+      "value": "Świat Oceanu"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "Zagraj"
     },
     {
+      "source": "Play Time:",
+      "value": "Czas gry:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Czas gry: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "mintaj"
     },
     {
+      "source": "Power",
+      "value": "Moc"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Moc: {0}/6"
+    },
+    {
+      "source": "Press",
+      "value": "Naciśnij"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "Wymagane:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Wymagane: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Nagroda:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Nagroda: +{0} monety"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "Rod Mistrza Rzeki"
+    },
+    {
+      "source": "River World",
+      "value": "Rzeczny Świat"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "Wędka badacza morza"
+    },
+    {
+      "source": "Sea World",
+      "value": "Morski Świat"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Ustawienia"
     },
     {
+      "source": "Settings Menu",
+      "value": "Menu ustawień"
+    },
+    {
       "source": "Shop",
       "value": "Sklep"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Przechowywane ryby:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Rafa pływowa"
     },
     {
+      "source": "Total Caught:",
+      "value": "Łącznie złowionych:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Razem ryby:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Łącznie złowionych ryb: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Spróbuj ponownie"
     },
     {
+      "source": "Try again and press",
+      "value": "Spróbuj ponownie i naciśnij"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Przynęta na tuńczyka"
     },
@@ -1133,12 +1301,20 @@
       "value": "Bank Zmierzchu"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Typowa waga:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Typowa waga: {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Ruch podwodny"
+    },
+    {
+      "source": "Value:",
+      "value": "Wartość:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Walleye"
     },
     {
+      "source": "Weight:",
+      "value": "Waga:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Waga: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Pracuje dla"
+    },
+    {
+      "source": "World:",
+      "value": "Świat:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Potrzebujesz więcej monet, aby uzupełnić tę przynętę."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Twoja przynęta się skończyła."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Twoja przynęta się skończyła."
     },
     {
       "source": "Zander",
       "value": "Sandacz"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "gdy wskaźnik znajduje się w zielonej strefie."
     },
     {
       "source": "{0} / 16 species",

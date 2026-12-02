@@ -9,10 +9,6 @@
       "value": "+ Vị trí hiện tại, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ hồ sơ. Đã khám phá (tiếp theo) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Tạm dừng"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} xu"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-cuộn"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Hồ"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Sông"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Biển"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Đại dương"
     },
     {
       "source": "A  Confirm",
@@ -221,6 +237,10 @@
       "value": "Barracuda"
     },
     {
+      "source": "Best Catch:",
+      "value": "Bắt tốt nhất:"
+    },
+    {
       "source": "Best catch: {0} kg",
       "value": "Sản lượng đánh bắt tốt nhất: {0} kg"
     },
@@ -301,8 +321,16 @@
       "value": "Bắt một con cá"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Bắt được con cá hơn {0} kg"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Bắt được con cá trên {0} kg (tốt nhất là {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Bắt cá {0}"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "Cá tuyết"
     },
     {
+      "source": "Coins",
+      "value": "tiền xu"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Số tiền kiếm được:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Tiền xu:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Tiền xu: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Hoàn thành cấp độ trước để mở khóa vị trí này."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Ý tưởng, thiết kế trực quan và tác phẩm nghệ thuật"
+    },
+    {
       "source": "Confirm",
       "value": "Xác nhận"
     },
     {
       "source": "Continue",
       "value": "Tiếp tục"
+    },
+    {
+      "source": "Control",
+      "value": "Kiểm soát"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Khám phá loài cá bậc thầy"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Khám phá loài mới {0}"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Khám phá loài mới {0} ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Loài được phát hiện:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Loài được phát hiện: {0}/16"
+    },
+    {
       "source": "Display Hints",
       "value": "Hiển thị gợi ý"
     },
     {
       "source": "Drift Line",
       "value": "Đường trôi"
+    },
+    {
+      "source": "Durability",
+      "value": "Độ bền"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Mồi cá"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Cá bắt được:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "Cá mú"
     },
     {
+      "source": "Habitat:",
+      "value": "Môi trường sống:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Môi trường sống: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "Hồ cá hồi"
     },
     {
+      "source": "Lake World",
+      "value": "Hồ thế giới"
+    },
+    {
       "source": "Language",
       "value": "Ngôn ngữ"
     },
@@ -677,6 +749,30 @@
       "value": "Cấp độ"
     },
     {
+      "source": "Level 1",
+      "value": "Cấp 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Cấp 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Cấp 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Cấp 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Cấp 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Cấp 6"
+    },
+    {
       "source": "Level Select",
       "value": "Chọn cấp độ"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Cấp độ."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Cấp độ. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Thầy bắt cá rồi!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Đã bắt được cá bậc thầy"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Master Fish được phát hiện"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Âm lượng nhạc"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Đã mở khóa mồi mới"
+    },
+    {
+      "source": "New Species:",
+      "value": "Loài mới:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Thế giới mới đã được mở khóa!"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "mực đại dương"
+    },
+    {
+      "source": "Ocean World",
+      "value": "Thế giới đại dương"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "Chơi"
     },
     {
+      "source": "Play Time:",
+      "value": "Thời gian chơi:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Thời gian chơi: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Pollock"
     },
     {
+      "source": "Power",
+      "value": "Quyền lực"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Công suất: {0}/6"
+    },
+    {
+      "source": "Press",
+      "value": "Nhấn"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "bắt buộc:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Bắt buộc: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Phần thưởng:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Phần thưởng: + xu {0}"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "Thanh chủ sông"
+    },
+    {
+      "source": "River World",
+      "value": "Thế Giới Sông"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "Thanh thám hiểm biển"
+    },
+    {
+      "source": "Sea World",
+      "value": "Thế giới biển"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Cài đặt"
     },
     {
+      "source": "Settings Menu",
+      "value": "Trình đơn cài đặt"
+    },
+    {
       "source": "Shop",
       "value": "cửa hàng"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Cá dự trữ:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Rạn san hô thủy triều"
     },
     {
+      "source": "Total Caught:",
+      "value": "Tổng số bị bắt:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Tổng số cá:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Tổng số bắt được: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Thử lại"
     },
     {
+      "source": "Try again and press",
+      "value": "Hãy thử lại và nhấn"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Mồi cá ngừ"
     },
@@ -1133,12 +1301,20 @@
       "value": "Ngân hàng Chạng vạng"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Trọng lượng điển hình:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Trọng lượng điển hình: {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Chuyển động dưới nước"
+    },
+    {
+      "source": "Value:",
+      "value": "Giá trị:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Walleye"
     },
     {
+      "source": "Weight:",
+      "value": "Trọng lượng:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Trọng lượng: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Hoạt động cho"
+    },
+    {
+      "source": "World:",
+      "value": "Thế giới:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Bạn cần nhiều tiền hơn để nạp lại mồi này."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Mồi của bạn đã hết."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Mồi trang bị của bạn đã hết."
     },
     {
       "source": "Zander",
       "value": "Zander"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "khi chỉ báo nằm trong vùng màu xanh lá cây."
     },
     {
       "source": "{0} / 16 species",

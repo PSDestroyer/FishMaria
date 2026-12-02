@@ -9,10 +9,6 @@
       "value": "+ Emplacement actuel, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ profil.Découvert(suite) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Pause"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} pièces"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-bobine"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Lac"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Rivière"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Mer"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Océan"
     },
     {
       "source": "A  Confirm",
@@ -186,7 +202,7 @@
     },
     {
       "source": "Apply",
-      "value": "Postuler"
+      "value": "Appliquer"
     },
     {
       "source": "Asp",
@@ -219,6 +235,10 @@
     {
       "source": "Barracuda",
       "value": "Barracuda"
+    },
+    {
+      "source": "Best Catch:",
+      "value": "Meilleure prise :"
     },
     {
       "source": "Best catch: {0} kg",
@@ -301,12 +321,20 @@
       "value": "Attrapez un poisson"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Poisson de plus de {0} kg"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Attraper un poisson de plus de {0} kg (meilleur {1} kg)"
     },
     {
+      "source": "Catch {0} fish",
+      "value": "Attraper {0} poissons"
+    },
+    {
       "source": "Catch {0} fish ({1})",
-      "value": "Attraper le poisson {0} ({1})"
+      "value": "Attraper {0} poissons ({1})"
     },
     {
       "source": "Catfish Bait",
@@ -349,12 +377,24 @@
       "value": "Cabillaud"
     },
     {
+      "source": "Coins",
+      "value": "Pièces de monnaie"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Pièces gagnées :"
+    },
+    {
+      "source": "Coins:",
+      "value": "Pièces :"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Pièces : {0}"
     },
     {
       "source": "Collection",
-      "value": "Collecte"
+      "value": "Collection"
     },
     {
       "source": "Collection Complete!",
@@ -377,12 +417,20 @@
       "value": "Terminez le niveau précédent pour débloquer cet emplacement."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Concept, design visuel et graphisme"
+    },
+    {
       "source": "Confirm",
       "value": "Confirmer"
     },
     {
       "source": "Continue",
       "value": "Continuer"
+    },
+    {
+      "source": "Control",
+      "value": "Contrôle"
     },
     {
       "source": "Control: {0} / 6",
@@ -434,23 +482,35 @@
     },
     {
       "source": "Discover the Master Fish",
-      "value": "Découvrez le Maître Poisson"
+      "value": "Découvrir le poisson maître"
+    },
+    {
+      "source": "Discover {0} new species",
+      "value": "Découvrir {0} nouvelles espèces"
     },
     {
       "source": "Discover {0} new species ({1})",
-      "value": "Découvrez les nouvelles espèces de {0} ({1})"
+      "value": "Découvrir {0} nouvelles espèces ({1})"
     },
     {
       "source": "Discovered species:   ",
       "value": "Espèces découvertes :"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Espèces découvertes : {0} / 16"
+    },
+    {
       "source": "Display Hints",
-      "value": "Conseils d'affichage"
+      "value": "Afficher les indices"
     },
     {
       "source": "Drift Line",
       "value": "Ligne de dérive"
+    },
+    {
+      "source": "Durability",
+      "value": "Durabilité"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Appâts pour poissons"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Poisson capturé :"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "Mérou"
     },
     {
+      "source": "Habitat:",
+      "value": "Habitat :"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Habitat : {0}"
     },
@@ -653,6 +721,10 @@
       "value": "touladi"
     },
     {
+      "source": "Lake World",
+      "value": "Monde des lacs"
+    },
+    {
       "source": "Language",
       "value": "Langue"
     },
@@ -677,6 +749,30 @@
       "value": "Niveau"
     },
     {
+      "source": "Level 1",
+      "value": "Niveau 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Niveau 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Niveau 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Niveau 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Niveau 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Niveau 6"
+    },
+    {
       "source": "Level Select",
       "value": "Sélection du niveau"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Niv."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Niv. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Maître poisson attrapé !"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Poisson maître capturé"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Maître Poisson découvert"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Volume de la musique"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Nouvel appât débloqué"
+    },
+    {
+      "source": "New Species:",
+      "value": "Nouvelle espèce :"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Nouveau monde débloqué !"
     },
     {
       "source": "Next Fish",
@@ -766,7 +882,7 @@
     },
     {
       "source": "Normal",
-      "value": "Normale"
+      "value": "Normal"
     },
     {
       "source": "Northern Pike",
@@ -797,6 +913,10 @@
       "value": "Calmar océanique"
     },
     {
+      "source": "Ocean World",
+      "value": "Monde océanique"
+    },
+    {
       "source": "Off",
       "value": "Désactivé"
     },
@@ -810,7 +930,7 @@
     },
     {
       "source": "On",
-      "value": "Sur"
+      "value": "Activé"
     },
     {
       "source": "Open Water",
@@ -849,6 +969,10 @@
       "value": "Jouer"
     },
     {
+      "source": "Play Time:",
+      "value": "Temps de jeu :"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Temps de lecture : {0}"
     },
@@ -861,8 +985,16 @@
       "value": "goberge"
     },
     {
+      "source": "Power",
+      "value": "Puissance"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Puissance : {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "Appuyez sur"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,8 +1057,16 @@
       "value": "Obligatoire :"
     },
     {
+      "source": "Required: {0}",
+      "value": "Requis : {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Récompense :"
+    },
+    {
       "source": "Reward: +{0} coins",
-      "value": "Récompense : +pièces {0}"
+      "value": "Récompense : +{0} pièces"
     },
     {
       "source": "River",
@@ -938,7 +1078,11 @@
     },
     {
       "source": "River Master Rod",
-      "value": "Canne de maître de rivière"
+      "value": "Canne de rivière pro"
+    },
+    {
+      "source": "River World",
+      "value": "La rivière"
     },
     {
       "source": "River Worm",
@@ -978,7 +1122,11 @@
     },
     {
       "source": "Sea Explorer Rod",
-      "value": "Canne Explorateur de Mer"
+      "value": "Canne côtière"
+    },
+    {
+      "source": "Sea World",
+      "value": "Monde marin"
     },
     {
       "source": "Seamount",
@@ -986,7 +1134,7 @@
     },
     {
       "source": "Select",
-      "value": "Sélectionnez"
+      "value": "Choisir"
     },
     {
       "source": "Select Bait",
@@ -1022,6 +1170,10 @@
     },
     {
       "source": "Settings",
+      "value": "Paramètres"
+    },
+    {
+      "source": "Settings Menu",
       "value": "Paramètres"
     },
     {
@@ -1062,11 +1214,15 @@
     },
     {
       "source": "Starter Rod",
-      "value": "Tige de démarrage"
+      "value": "Canne de débutant"
     },
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Poisson stocké :"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Récif de marée"
     },
     {
+      "source": "Total Caught:",
+      "value": "Total capturé :"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Poisson total :"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Total capturé : {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Réessayez"
     },
     {
+      "source": "Try again and press",
+      "value": "Réessayez et appuyez sur"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Leurre au thon"
     },
@@ -1133,12 +1301,20 @@
       "value": "Banque du Crépuscule"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Poids typique :"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Poids typique : {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Mouvement sous-marin"
+    },
+    {
+      "source": "Value:",
+      "value": "Valeur :"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "doré jaune"
     },
     {
+      "source": "Weight:",
+      "value": "Poids :"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Poids : {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Fonctionne pour"
+    },
+    {
+      "source": "World:",
+      "value": "Monde :"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Vous avez besoin de plus de pièces pour remplir cet appât."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Votre appât est épuisé."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Votre appât équipé est épuisé."
     },
     {
       "source": "Zander",
       "value": "sandre"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "lorsque l'indicateur est dans la zone verte."
     },
     {
       "source": "{0} / 16 species",

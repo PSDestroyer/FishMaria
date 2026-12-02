@@ -9,10 +9,6 @@
       "value": "+ CurrentLocation, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ профил.Открит(следващ) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Пауза"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} монети"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "- макара"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Езеро"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Река"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Море"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Океан"
     },
     {
       "source": "A  Confirm",
@@ -186,7 +202,7 @@
     },
     {
       "source": "Apply",
-      "value": "Кандидатствайте"
+      "value": "Приложи"
     },
     {
       "source": "Asp",
@@ -219,6 +235,10 @@
     {
       "source": "Barracuda",
       "value": "Баракуда"
+    },
+    {
+      "source": "Best Catch:",
+      "value": "Най-добър улов:"
     },
     {
       "source": "Best catch: {0} kg",
@@ -301,8 +321,16 @@
       "value": "Хвани риба"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Хванете риба над {0} кг"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Хванете риба над {0} kg (най-добре {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Хвани {0} риба"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "Треска"
     },
     {
+      "source": "Coins",
+      "value": "Монети"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Спечелени монети:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Монети:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Монети: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Завършете предишното ниво, за да отключите това местоположение."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Концепция, визуален дизайн и произведения на изкуството"
+    },
+    {
       "source": "Confirm",
       "value": "Потвърдете"
     },
     {
       "source": "Continue",
       "value": "Продължи"
+    },
+    {
+      "source": "Control",
+      "value": "контрол"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Открийте Master Fish"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Открийте {0} нови видове"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Открийте нови видове {0} ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Открити видове:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Открити видове: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "Показване на съвети"
     },
     {
       "source": "Drift Line",
       "value": "Дрифт линия"
+    },
+    {
+      "source": "Durability",
+      "value": "Издръжливост"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Стръв за риба"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Уловена риба:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "групер"
     },
     {
+      "source": "Habitat:",
+      "value": "местообитание:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Местообитание: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "езерна пъстърва"
     },
     {
+      "source": "Lake World",
+      "value": "Езерен свят"
+    },
+    {
       "source": "Language",
       "value": "език"
     },
@@ -677,6 +749,30 @@
       "value": "Ниво"
     },
     {
+      "source": "Level 1",
+      "value": "Ниво 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "Ниво 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "Ниво 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "Ниво 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "Ниво 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "Ниво 6"
+    },
+    {
       "source": "Level Select",
       "value": "Избор на ниво"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Lvl."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Lvl. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Master Fish уловена!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Улови майсторска риба"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Master Fish открит"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Сила на звука на музиката"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Отключена е нова стръв"
+    },
+    {
+      "source": "New Species:",
+      "value": "Нови видове:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Нов свят отключен!"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "Океански калмари"
+    },
+    {
+      "source": "Ocean World",
+      "value": "Светът на океана"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "Играйте"
     },
     {
+      "source": "Play Time:",
+      "value": "Време за игра:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Време за игра: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Минтай"
     },
     {
+      "source": "Power",
+      "value": "Мощност"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Мощност: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "Натиснете"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "Задължително:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Задължително: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "награда:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Награда: +{0} монети"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "Речен магистър Род"
+    },
+    {
+      "source": "River World",
+      "value": "Речен свят"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "Въдица Sea Explorer"
+    },
+    {
+      "source": "Sea World",
+      "value": "Морски свят"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Настройки"
     },
     {
+      "source": "Settings Menu",
+      "value": "Меню с настройки"
+    },
+    {
       "source": "Shop",
       "value": "Магазин"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "стерляд"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Съхранена риба:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Приливен риф"
     },
     {
+      "source": "Total Caught:",
+      "value": "Общо уловено:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Общо риба:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Общо уловени: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Опитайте отново"
     },
     {
+      "source": "Try again and press",
+      "value": "Опитайте отново и натиснете"
+    },
+    {
       "source": "Tuna Lure",
       "value": "Примамка за риба тон"
     },
@@ -1133,12 +1301,20 @@
       "value": "Twilight Bank"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Типично тегло:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Типично тегло: {0}–{1} кг"
     },
     {
       "source": "Underwater movement",
       "value": "Подводно движение"
+    },
+    {
+      "source": "Value:",
+      "value": "Стойност:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Съдия"
     },
     {
+      "source": "Weight:",
+      "value": "Тегло:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Тегло: {0} кг"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Работи за"
+    },
+    {
+      "source": "World:",
+      "value": "свят:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Имате нужда от повече монети, за да презаредите тази стръв."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Вашата стръв свърши."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Вашата оборудвана стръв е свършила."
     },
     {
       "source": "Zander",
       "value": "Зандър"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "когато индикаторът е в зелената зона."
     },
     {
       "source": "{0} / 16 species",

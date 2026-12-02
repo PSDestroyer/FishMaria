@@ -17,6 +17,8 @@ namespace HappyFishing
             RectTransform rect = art.rectTransform;
             Vector2 origin = rect.anchoredPosition;
             Color color = art.color;
+            Transform artworkText = art.transform.Find(ArtworkTextLayer);
+            CanvasGroup textFade = artworkText ? artworkText.GetComponent<CanvasGroup>() : null;
             float start = Time.unscaledTime + delay;
             while (art && art.gameObject.activeInHierarchy)
             {
@@ -35,6 +37,7 @@ namespace HappyFishing
                 float opacity = transient ? Mathf.Clamp01(Mathf.Min(t * 9, (1 - t) * 4)) : Mathf.Lerp(.45f, 1, ease);
                 if (Time.unscaledTime < start) opacity = 0;
                 art.color = new Color(color.r, color.g, color.b, color.a * opacity);
+                if (textFade) textFade.alpha = opacity;
                 if (t >= 1) break;
                 yield return null;
             }

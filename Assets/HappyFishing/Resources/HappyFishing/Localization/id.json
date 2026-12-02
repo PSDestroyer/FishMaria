@@ -9,10 +9,6 @@
       "value": "+ Lokasi Saat Ini, 34,"
     },
     {
-      "source": " + Tr(",
-      "value": "+ Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ profil. Ditemukan (berikutnya) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  Jeda"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} koin"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-gulungan"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1. Danau"
+    },
+    {
+      "source": "2. River",
+      "value": "2. Sungai"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. Laut"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. Lautan"
     },
     {
       "source": "A  Confirm",
@@ -221,6 +237,10 @@
       "value": "Barakuda"
     },
     {
+      "source": "Best Catch:",
+      "value": "Tangkapan Terbaik:"
+    },
+    {
       "source": "Best catch: {0} kg",
       "value": "Hasil tangkapan terbaik: {0} kg"
     },
@@ -301,8 +321,16 @@
       "value": "Tangkap Ikan"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "Tangkap ikan lebih dari {0} kg"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "Menangkap ikan di atas {0} kg ({1} kg terbaik)"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "Tangkap ikan {0}"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "Cod"
     },
     {
+      "source": "Coins",
+      "value": "Koin"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "Koin yang Diperoleh:"
+    },
+    {
+      "source": "Coins:",
+      "value": "Koin:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "Koin: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "Selesaikan level sebelumnya untuk membuka kunci lokasi ini."
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "Konsep, desain visual, dan karya seni"
+    },
+    {
       "source": "Confirm",
-      "value": "Konfirmasikan"
+      "value": "Konfirmasi"
     },
     {
       "source": "Continue",
       "value": "Lanjutkan"
+    },
+    {
+      "source": "Control",
+      "value": "Kontrol"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "Temukan Ikan Utama"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "Temukan spesies baru {0}"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "Temukan {0} spesies baru ({1})"
     },
@@ -445,12 +497,20 @@
       "value": "Spesies yang ditemukan:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "Spesies yang ditemukan: {0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "Petunjuk Tampilan"
     },
     {
       "source": "Drift Line",
       "value": "Garis Melayang"
+    },
+    {
+      "source": "Durability",
+      "value": "Daya tahan"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "Umpan Ikan"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "Ikan Tertangkap:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "Kerapu"
     },
     {
+      "source": "Habitat:",
+      "value": "Habitat:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "Habitat: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "Danau Trout"
     },
     {
+      "source": "Lake World",
+      "value": "Danau Dunia"
+    },
+    {
       "source": "Language",
       "value": "Bahasa"
     },
@@ -677,6 +749,30 @@
       "value": "Tingkat"
     },
     {
+      "source": "Level 1",
+      "value": "tingkat 1"
+    },
+    {
+      "source": "Level 2",
+      "value": "tingkat 2"
+    },
+    {
+      "source": "Level 3",
+      "value": "tingkat 3"
+    },
+    {
+      "source": "Level 4",
+      "value": "tingkat 4"
+    },
+    {
+      "source": "Level 5",
+      "value": "tingkat 5"
+    },
+    {
+      "source": "Level 6",
+      "value": "tingkat 6"
+    },
+    {
       "source": "Level Select",
       "value": "Pilihan Tingkat"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "Lvl."
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "Lvl. {0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "Tuan Ikan Tertangkap!"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "Ikan juara tertangkap"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "Master Ikan ditemukan"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "Volume Musik"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "Umpan baru terbuka"
+    },
+    {
+      "source": "New Species:",
+      "value": "Spesies Baru:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "Dunia Baru Tidak Terkunci!"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "Cumi Laut"
+    },
+    {
+      "source": "Ocean World",
+      "value": "Dunia Laut"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "Mainkan"
     },
     {
+      "source": "Play Time:",
+      "value": "Waktu Bermain:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "Waktu bermain: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "Pollock"
     },
     {
+      "source": "Power",
+      "value": "Kekuatan"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "Kekuatan: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "Tekan"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "Diperlukan:"
     },
     {
+      "source": "Required: {0}",
+      "value": "Diperlukan: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "Hadiah:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "Hadiah: +koin {0}"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "Batang Master Sungai"
+    },
+    {
+      "source": "River World",
+      "value": "Dunia Sungai"
     },
     {
       "source": "River Worm",
@@ -979,6 +1123,10 @@
     {
       "source": "Sea Explorer Rod",
       "value": "Batang Penjelajah Laut"
+    },
+    {
+      "source": "Sea World",
+      "value": "Dunia Laut"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "Pengaturan"
     },
     {
+      "source": "Settings Menu",
+      "value": "Menu Pengaturan"
+    },
+    {
       "source": "Shop",
       "value": "Berbelanja"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "Sterlet"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "Ikan yang Disimpan:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "Terumbu Pasang Surut"
     },
     {
+      "source": "Total Caught:",
+      "value": "Jumlah Tertangkap:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "Jumlah Ikan:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "Jumlah yang tertangkap: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "Coba Lagi"
     },
     {
+      "source": "Try again and press",
+      "value": "Coba lagi dan tekan"
+    },
+    {
       "source": "Tuna Lure",
       "value": "umpan tuna"
     },
@@ -1133,12 +1301,20 @@
       "value": "Bank Senja"
     },
     {
+      "source": "Typical Weight:",
+      "value": "Berat Khas:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "Berat tipikal: {0}–{1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "Pergerakan bawah air"
+    },
+    {
+      "source": "Value:",
+      "value": "Nilai:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "Walleye"
     },
     {
+      "source": "Weight:",
+      "value": "Berat:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "Berat: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "Bekerja untuk"
+    },
+    {
+      "source": "World:",
+      "value": "Dunia:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "Anda membutuhkan lebih banyak koin untuk mengisi ulang umpan ini."
     },
     {
+      "source": "Your bait has run out.",
+      "value": "Umpanmu sudah habis."
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "Umpan perlengkapanmu telah habis."
     },
     {
       "source": "Zander",
       "value": "Zander"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "ketika indikator berada di zona hijau."
     },
     {
       "source": "{0} / 16 species",

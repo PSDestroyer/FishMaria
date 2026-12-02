@@ -9,10 +9,6 @@
       "value": "+ 現在の場所、34、"
     },
     {
-      "source": " + Tr(",
-      "value": "+Tr("
-    },
-    {
       "source": " + profile.Discovered(next) + ",
       "value": "+ プロフィール.発見(次へ) +"
     },
@@ -43,6 +39,10 @@
     {
       "source": "+  Pause",
       "value": "+  一時停止"
+    },
+    {
+      "source": "+{0} coins",
+      "value": "+{0} コイン"
     },
     {
       "source": ", Progress.best.ToString(",
@@ -107,6 +107,22 @@
     {
       "source": "-reel",
       "value": "-リール"
+    },
+    {
+      "source": "1. Lake",
+      "value": "1.湖"
+    },
+    {
+      "source": "2. River",
+      "value": "2. 川"
+    },
+    {
+      "source": "3. Sea",
+      "value": "3. 海"
+    },
+    {
+      "source": "4. Ocean",
+      "value": "4. オーシャン"
     },
     {
       "source": "A  Confirm",
@@ -186,7 +202,7 @@
     },
     {
       "source": "Apply",
-      "value": "申し込む"
+      "value": "適用"
     },
     {
       "source": "Asp",
@@ -219,6 +235,10 @@
     {
       "source": "Barracuda",
       "value": "魚種：カマス"
+    },
+    {
+      "source": "Best Catch:",
+      "value": "ベストキャッチ:"
     },
     {
       "source": "Best catch: {0} kg",
@@ -301,8 +321,16 @@
       "value": "魚を捕まえる"
     },
     {
+      "source": "Catch a fish over {0} kg",
+      "value": "{0} kg以上の魚を釣る"
+    },
+    {
       "source": "Catch a fish over {0} kg (best {1} kg)",
       "value": "{0} kgを超える魚を釣る（ベスト {1} kg）"
+    },
+    {
+      "source": "Catch {0} fish",
+      "value": "{0} の魚を釣る"
     },
     {
       "source": "Catch {0} fish ({1})",
@@ -349,6 +377,18 @@
       "value": "魚種：タラ"
     },
     {
+      "source": "Coins",
+      "value": "コイン"
+    },
+    {
+      "source": "Coins Earned:",
+      "value": "獲得コイン:"
+    },
+    {
+      "source": "Coins:",
+      "value": "コイン:"
+    },
+    {
       "source": "Coins: {0}",
       "value": "コイン: {0}"
     },
@@ -377,12 +417,20 @@
       "value": "この場所のロックを解除するには、前のレベルを完了してください。"
     },
     {
+      "source": "Concept, visual design and artwork",
+      "value": "コンセプト、ビジュアルデザイン、アートワーク"
+    },
+    {
       "source": "Confirm",
       "value": "確認する"
     },
     {
       "source": "Continue",
       "value": "続ける"
+    },
+    {
+      "source": "Control",
+      "value": "制御"
     },
     {
       "source": "Control: {0} / 6",
@@ -437,6 +485,10 @@
       "value": "マスターフィッシュを発見する"
     },
     {
+      "source": "Discover {0} new species",
+      "value": "{0}の新種を発見"
+    },
+    {
       "source": "Discover {0} new species ({1})",
       "value": "{0} 新種 ({1}) を発見"
     },
@@ -445,12 +497,20 @@
       "value": "発見された種:"
     },
     {
+      "source": "Discovered species: {0} / 16",
+      "value": "発見種：{0} / 16"
+    },
+    {
       "source": "Display Hints",
       "value": "ヒントを表示する"
     },
     {
       "source": "Drift Line",
       "value": "ドリフトライン"
+    },
+    {
+      "source": "Durability",
+      "value": "耐久性"
     },
     {
       "source": "Durability: {0} / 6",
@@ -479,6 +539,10 @@
     {
       "source": "Fish Bait",
       "value": "魚の餌"
+    },
+    {
+      "source": "Fish Caught:",
+      "value": "釣った魚:"
     },
     {
       "source": "Fish Collection",
@@ -569,6 +633,10 @@
       "value": "魚種：ハタ"
     },
     {
+      "source": "Habitat:",
+      "value": "生息地:"
+    },
+    {
       "source": "Habitat: {0}",
       "value": "生息地: {0}"
     },
@@ -653,6 +721,10 @@
       "value": "魚種：レイクトラウト"
     },
     {
+      "source": "Lake World",
+      "value": "レイクワールド"
+    },
+    {
       "source": "Language",
       "value": "言語"
     },
@@ -677,6 +749,30 @@
       "value": "レベル"
     },
     {
+      "source": "Level 1",
+      "value": "レベル1"
+    },
+    {
+      "source": "Level 2",
+      "value": "レベル2"
+    },
+    {
+      "source": "Level 3",
+      "value": "レベル3"
+    },
+    {
+      "source": "Level 4",
+      "value": "レベル4"
+    },
+    {
+      "source": "Level 5",
+      "value": "レベル5"
+    },
+    {
+      "source": "Level 6",
+      "value": "レベル6"
+    },
+    {
       "source": "Level Select",
       "value": "レベルセレクト"
     },
@@ -699,6 +795,10 @@
     {
       "source": "Lvl. ",
       "value": "レベル"
+    },
+    {
+      "source": "Lvl. {0}",
+      "value": "レベル{0}"
     },
     {
       "source": "Mackerel",
@@ -733,6 +833,10 @@
       "value": "マスター魚が釣れました！"
     },
     {
+      "source": "Master Fish Collected",
+      "value": "マスターフィッシュを釣った"
+    },
+    {
       "source": "Master Fish discovered",
       "value": "マスターフィッシュ発見"
     },
@@ -747,6 +851,18 @@
     {
       "source": "Music Volume",
       "value": "音楽の音量"
+    },
+    {
+      "source": "New Bait Unlocked",
+      "value": "新しい餌を解放"
+    },
+    {
+      "source": "New Species:",
+      "value": "新種:"
+    },
+    {
+      "source": "New World Unlocked!",
+      "value": "新しい世界がアンロックされました！"
     },
     {
       "source": "Next Fish",
@@ -795,6 +911,10 @@
     {
       "source": "Ocean Squid",
       "value": "オーシャンイカ"
+    },
+    {
+      "source": "Ocean World",
+      "value": "オーシャンワールド"
     },
     {
       "source": "Off",
@@ -849,6 +969,10 @@
       "value": "遊ぶ"
     },
     {
+      "source": "Play Time:",
+      "value": "プレイ時間:"
+    },
+    {
       "source": "Play time: {0}",
       "value": "再生時間: {0}"
     },
@@ -861,8 +985,16 @@
       "value": "魚種：スケトウダラ"
     },
     {
+      "source": "Power",
+      "value": "パワー"
+    },
+    {
       "source": "Power: {0} / 6",
       "value": "パワー: {0} / 6"
+    },
+    {
+      "source": "Press",
+      "value": "次のボタンを押そう"
     },
     {
       "source": "Press A when the red line is in the green zone.",
@@ -925,6 +1057,14 @@
       "value": "必須:"
     },
     {
+      "source": "Required: {0}",
+      "value": "必須: {0}"
+    },
+    {
+      "source": "Reward:",
+      "value": "報酬:"
+    },
+    {
       "source": "Reward: +{0} coins",
       "value": "報酬: +{0}コイン"
     },
@@ -939,6 +1079,10 @@
     {
       "source": "River Master Rod",
       "value": "リバーマスターロッド"
+    },
+    {
+      "source": "River World",
+      "value": "リバーワールド"
     },
     {
       "source": "River Worm",
@@ -978,7 +1122,11 @@
     },
     {
       "source": "Sea Explorer Rod",
-      "value": "シーエクスプローラーロッド"
+      "value": "海の探検ロッド"
+    },
+    {
+      "source": "Sea World",
+      "value": "シーワールド"
     },
     {
       "source": "Seamount",
@@ -1025,6 +1173,10 @@
       "value": "設定"
     },
     {
+      "source": "Settings Menu",
+      "value": "設定メニュー"
+    },
+    {
       "source": "Shop",
       "value": "ショップ"
     },
@@ -1067,6 +1219,10 @@
     {
       "source": "Sterlet",
       "value": "魚種：スターレット"
+    },
+    {
+      "source": "Stored Fish:",
+      "value": "保管魚:"
     },
     {
       "source": "Stored fish: {0}",
@@ -1113,6 +1269,14 @@
       "value": "タイダルリーフ"
     },
     {
+      "source": "Total Caught:",
+      "value": "合計捕獲数:"
+    },
+    {
+      "source": "Total Fish:",
+      "value": "合計魚:"
+    },
+    {
       "source": "Total caught: {0}",
       "value": "捕獲総数: {0}"
     },
@@ -1125,6 +1289,10 @@
       "value": "もう一度試してください"
     },
     {
+      "source": "Try again and press",
+      "value": "もう一度挑戦しよう。押すボタン："
+    },
+    {
       "source": "Tuna Lure",
       "value": "マグロルアー"
     },
@@ -1133,12 +1301,20 @@
       "value": "トワイライトバンク"
     },
     {
+      "source": "Typical Weight:",
+      "value": "標準的な重量:"
+    },
+    {
       "source": "Typical weight: {0}–{1} kg",
       "value": "一般的な重量: {0} ～ {1} kg"
     },
     {
       "source": "Underwater movement",
       "value": "水中移動"
+    },
+    {
+      "source": "Value:",
+      "value": "値:"
     },
     {
       "source": "Value: {0} coins",
@@ -1165,6 +1341,10 @@
       "value": "魚種：スケトウダラ"
     },
     {
+      "source": "Weight:",
+      "value": "重量:"
+    },
+    {
       "source": "Weight: {0} kg",
       "value": "重量: {0} kg"
     },
@@ -1179,6 +1359,10 @@
     {
       "source": "Works for",
       "value": "のために働く"
+    },
+    {
+      "source": "World:",
+      "value": "世界:"
     },
     {
       "source": "World: {0}",
@@ -1209,12 +1393,20 @@
       "value": "この餌を補充するにはさらに多くのコインが必要です。"
     },
     {
+      "source": "Your bait has run out.",
+      "value": "餌が尽きました。"
+    },
+    {
       "source": "Your equipped bait has run out.",
       "value": "装備している餌がなくなりました。"
     },
     {
       "source": "Zander",
       "value": "魚種：ザンダー"
+    },
+    {
+      "source": "when the indicator is in the green zone.",
+      "value": "インジケーターが緑色のゾーンにあるとき。"
     },
     {
       "source": "{0} / 16 species",

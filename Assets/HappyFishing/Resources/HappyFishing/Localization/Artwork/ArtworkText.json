@@ -1,0 +1,2355 @@
+{
+  "assets": [
+    {
+      "key": "Figma/button-back",
+      "asset": "button-back",
+      "labels": [
+        {
+          "text": "Back",
+          "x": 0.36111,
+          "y": 0.07619,
+          "w": 0.44444,
+          "h": 0.70476,
+          "style": "light",
+          "left": false,
+          "size": 0.66667
+        }
+      ]
+    },
+    {
+      "key": "Figma/level-card-0",
+      "asset": "level-card-0",
+      "labels": [
+        {
+          "text": "Level 1",
+          "x": 0.23909,
+          "y": 0.68043,
+          "w": 0.52182,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/level-card-0-focus",
+      "asset": "level-card-0-focus",
+      "labels": [
+        {
+          "text": "Level 1",
+          "x": 0.29311,
+          "y": 0.62952,
+          "w": 0.42225,
+          "h": 0.14259,
+          "style": "level",
+          "left": false,
+          "size": 0.13488
+        }
+      ]
+    },
+    {
+      "key": "Figma/level-card-1",
+      "asset": "level-card-1",
+      "labels": [
+        {
+          "text": "Level 2",
+          "x": 0.22773,
+          "y": 0.68043,
+          "w": 0.53318,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/level-card-1-focus",
+      "asset": "level-card-1-focus",
+      "labels": [
+        {
+          "text": "Level 2",
+          "x": 0.22773,
+          "y": 0.66696,
+          "w": 0.55591,
+          "h": 0.17696,
+          "style": "level",
+          "left": false,
+          "size": 0.16739
+        }
+      ]
+    },
+    {
+      "key": "Figma/level-card-2",
+      "asset": "level-card-2",
+      "labels": [
+        {
+          "text": "Level 3",
+          "x": 0.22773,
+          "y": 0.68043,
+          "w": 0.53318,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/level-card-2-focus",
+      "asset": "level-card-2-focus",
+      "labels": [
+        {
+          "text": "Level 3",
+          "x": 0.2255,
+          "y": 0.65467,
+          "w": 0.54901,
+          "h": 0.20152,
+          "style": "level",
+          "left": false,
+          "size": 0.19063
+        }
+      ]
+    },
+    {
+      "key": "Figma/level-card-3",
+      "asset": "level-card-3",
+      "labels": [
+        {
+          "text": "Level 4",
+          "x": 0.21636,
+          "y": 0.68043,
+          "w": 0.55591,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/level-card-3-focus",
+      "asset": "level-card-3-focus",
+      "labels": [
+        {
+          "text": "Level 4",
+          "x": 0.21466,
+          "y": 0.64468,
+          "w": 0.57067,
+          "h": 0.21063,
+          "style": "level",
+          "left": false,
+          "size": 0.19925
+        }
+      ]
+    },
+    {
+      "key": "Figma/level-card-4",
+      "asset": "level-card-4",
+      "labels": [
+        {
+          "text": "Level 5",
+          "x": 0.22739,
+          "y": 0.67852,
+          "w": 0.54521,
+          "h": 0.1647,
+          "style": "level",
+          "left": false,
+          "size": 0.1558
+        }
+      ]
+    },
+    {
+      "key": "Figma/level-card-4-focus",
+      "asset": "level-card-4-focus",
+      "labels": [
+        {
+          "text": "Level 5",
+          "x": 0.22773,
+          "y": 0.66696,
+          "w": 0.55591,
+          "h": 0.17696,
+          "style": "level",
+          "left": false,
+          "size": 0.16739
+        }
+      ]
+    },
+    {
+      "key": "Figma/level-card-5",
+      "asset": "level-card-5",
+      "labels": [
+        {
+          "text": "Level 6",
+          "x": 0.21526,
+          "y": 0.67379,
+          "w": 0.55811,
+          "h": 0.17416,
+          "style": "level",
+          "left": false,
+          "size": 0.16475
+        }
+      ]
+    },
+    {
+      "key": "Figma/level-card-5-focus",
+      "asset": "level-card-5-focus",
+      "labels": [
+        {
+          "text": "Level 6",
+          "x": 0.21554,
+          "y": 0.66238,
+          "w": 0.56892,
+          "h": 0.1861,
+          "style": "level",
+          "left": false,
+          "size": 0.17604
+        }
+      ]
+    },
+    {
+      "key": "Figma/motion-title-7",
+      "asset": "motion-title-7",
+      "labels": [
+        {
+          "text": "Nice Catch!",
+          "x": 0.11321,
+          "y": 0,
+          "w": 0.87466,
+          "h": 0.69575,
+          "style": "gold",
+          "left": false,
+          "size": 0.65815
+        }
+      ]
+    },
+    {
+      "key": "Figma/motion-title-8",
+      "asset": "motion-title-8",
+      "labels": [
+        {
+          "text": "Oh No!",
+          "x": 0.24552,
+          "y": 0,
+          "w": 0.5699,
+          "h": 0.7829,
+          "style": "gold",
+          "left": false,
+          "size": 0.74058
+        },
+        {
+          "text": "The Fish Escaped",
+          "x": 0.04167,
+          "y": 0.41278,
+          "w": 0.93791,
+          "h": 0.54353,
+          "style": "light",
+          "left": false,
+          "size": 0.51415
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-lake-icon",
+      "asset": "native-lake-icon",
+      "labels": [
+        {
+          "text": "Lake World",
+          "x": 0.00101,
+          "y": 0.62468,
+          "w": 0.94921,
+          "h": 0.37532,
+          "style": "badge",
+          "left": false,
+          "size": 0.37899
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-level-lake",
+      "asset": "native-level-lake",
+      "labels": [
+        {
+          "text": "Lake World",
+          "x": 0.04272,
+          "y": 0.62904,
+          "w": 0.92949,
+          "h": 0.34193,
+          "style": "badge",
+          "left": false,
+          "size": 0.32345
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-rod-card-0",
+      "asset": "native-rod-card-0",
+      "labels": [
+        {
+          "text": "Starter Rod",
+          "x": 0.188,
+          "y": 0.76895,
+          "w": 0.624,
+          "h": 0.12658,
+          "style": "ink",
+          "left": false,
+          "size": 0.11974
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-rod-card-1",
+      "asset": "native-rod-card-1",
+      "labels": [
+        {
+          "text": "Lake Pro Rod",
+          "x": 0.06755,
+          "y": 0.81771,
+          "w": 0.87627,
+          "h": 0.13557,
+          "style": "ink",
+          "left": false,
+          "size": 0.12824
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-rod-card-2",
+      "asset": "native-rod-card-2",
+      "labels": [
+        {
+          "text": "River Master Rod",
+          "x": 0.07846,
+          "y": 0.76658,
+          "w": 0.83172,
+          "h": 0.23342,
+          "style": "ink",
+          "left": false,
+          "size": 0.23768
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-rod-card-2-locked",
+      "asset": "native-rod-card-2-locked",
+      "labels": [
+        {
+          "text": "River Master Rod",
+          "x": 0.07828,
+          "y": 0.76568,
+          "w": 0.83207,
+          "h": 0.23432,
+          "style": "ink",
+          "left": false,
+          "size": 0.2387
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-rod-card-3",
+      "asset": "native-rod-card-3",
+      "labels": [
+        {
+          "text": "Sea Explorer Rod",
+          "x": 0.07812,
+          "y": 0.77456,
+          "w": 0.84377,
+          "h": 0.22544,
+          "style": "ink",
+          "left": false,
+          "size": 0.22868
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-rod-card-3-locked",
+      "asset": "native-rod-card-3-locked",
+      "labels": [
+        {
+          "text": "Sea Explorer Rod",
+          "x": 0.07832,
+          "y": 0.7753,
+          "w": 0.84336,
+          "h": 0.2247,
+          "style": "ink",
+          "left": false,
+          "size": 0.22783
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-rod-card-4",
+      "asset": "native-rod-card-4",
+      "labels": [
+        {
+          "text": "Ocean Pro Rod",
+          "x": 0.01073,
+          "y": 0.83481,
+          "w": 0.96718,
+          "h": 0.12427,
+          "style": "ink",
+          "left": false,
+          "size": 0.11756
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-rod-card-4-locked",
+      "asset": "native-rod-card-4-locked",
+      "labels": [
+        {
+          "text": "Ocean Pro Rod",
+          "x": 0.02209,
+          "y": 0.83481,
+          "w": 0.95582,
+          "h": 0.12427,
+          "style": "ink",
+          "left": false,
+          "size": 0.11756
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-rod-card-5",
+      "asset": "native-rod-card-5",
+      "labels": [
+        {
+          "text": "Legendary Rod",
+          "x": 0,
+          "y": 0.82168,
+          "w": 1,
+          "h": 0.15817,
+          "style": "ink",
+          "left": false,
+          "size": 0.14962
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-rod-card-5-locked",
+      "asset": "native-rod-card-5-locked",
+      "labels": [
+        {
+          "text": "Legendary Rod",
+          "x": 0,
+          "y": 0.82168,
+          "w": 1,
+          "h": 0.15817,
+          "style": "ink",
+          "left": false,
+          "size": 0.14962
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-unlock-river",
+      "asset": "native-unlock-river",
+      "labels": [
+        {
+          "text": "River World",
+          "x": 0.05172,
+          "y": 0.62388,
+          "w": 0.89656,
+          "h": 0.33845,
+          "style": "badge",
+          "left": false,
+          "size": 0.32015
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-world-card-0",
+      "asset": "native-world-card-0",
+      "labels": [
+        {
+          "text": "1. Lake",
+          "x": 0.32593,
+          "y": 0.68347,
+          "w": 0.38835,
+          "h": 0.11596,
+          "style": "badge",
+          "left": false,
+          "size": 0.1097
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-world-card-0-neutral",
+      "asset": "native-world-card-0-neutral",
+      "labels": [
+        {
+          "text": "1. Lake",
+          "x": 0.30319,
+          "y": 0.75712,
+          "w": 0.43363,
+          "h": 0.10958,
+          "style": "badge",
+          "left": false,
+          "size": 0.10365
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-world-card-1",
+      "asset": "native-world-card-1",
+      "labels": [
+        {
+          "text": "2. River",
+          "x": 0.30644,
+          "y": 0.68184,
+          "w": 0.41728,
+          "h": 0.11068,
+          "style": "badge",
+          "left": false,
+          "size": 0.1047
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-world-card-1-locked",
+      "asset": "native-world-card-1-locked",
+      "labels": [
+        {
+          "text": "2. River",
+          "x": 0.30643,
+          "y": 0.68179,
+          "w": 0.4173,
+          "h": 0.11077,
+          "style": "badge",
+          "left": false,
+          "size": 0.10479
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-world-card-2",
+      "asset": "native-world-card-2",
+      "labels": [
+        {
+          "text": "3. Sea",
+          "x": 0.34169,
+          "y": 0.68772,
+          "w": 0.34678,
+          "h": 0.1032,
+          "style": "badge",
+          "left": false,
+          "size": 0.09762
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-world-card-2-locked",
+      "asset": "native-world-card-2-locked",
+      "labels": [
+        {
+          "text": "3. Sea",
+          "x": 0.34171,
+          "y": 0.68781,
+          "w": 0.34673,
+          "h": 0.10301,
+          "style": "badge",
+          "left": false,
+          "size": 0.09744
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-world-card-3",
+      "asset": "native-world-card-3",
+      "labels": [
+        {
+          "text": "4. Ocean",
+          "x": 0.3056,
+          "y": 0.68996,
+          "w": 0.47391,
+          "h": 0.10076,
+          "style": "badge",
+          "left": false,
+          "size": 0.09531
+        }
+      ]
+    },
+    {
+      "key": "Figma/native-world-card-3-locked",
+      "asset": "native-world-card-3-locked",
+      "labels": [
+        {
+          "text": "4. Ocean",
+          "x": 0.30569,
+          "y": 0.68531,
+          "w": 0.47373,
+          "h": 0.10577,
+          "style": "badge",
+          "left": false,
+          "size": 0.10006
+        }
+      ]
+    },
+    {
+      "key": "Figma/ocean-level-card-0",
+      "asset": "ocean-level-card-0",
+      "labels": [
+        {
+          "text": "Level 1",
+          "x": 0.23909,
+          "y": 0.68043,
+          "w": 0.52182,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/ocean-level-card-0-focus",
+      "asset": "ocean-level-card-0-focus",
+      "labels": [
+        {
+          "text": "Level 1",
+          "x": 0.29398,
+          "y": 0.64426,
+          "w": 0.41203,
+          "h": 0.12131,
+          "style": "level",
+          "left": false,
+          "size": 0.11475
+        }
+      ]
+    },
+    {
+      "key": "Figma/ocean-level-card-1",
+      "asset": "ocean-level-card-1",
+      "labels": [
+        {
+          "text": "Level 2",
+          "x": 0.22773,
+          "y": 0.68043,
+          "w": 0.54455,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/ocean-level-card-1-focus",
+      "asset": "ocean-level-card-1-focus",
+      "labels": [
+        {
+          "text": "Level 2",
+          "x": 0.21636,
+          "y": 0.66696,
+          "w": 0.56727,
+          "h": 0.17696,
+          "style": "level",
+          "left": false,
+          "size": 0.16739
+        }
+      ]
+    },
+    {
+      "key": "Figma/ocean-level-card-2",
+      "asset": "ocean-level-card-2",
+      "labels": [
+        {
+          "text": "Level 3",
+          "x": 0.22773,
+          "y": 0.68043,
+          "w": 0.53318,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/ocean-level-card-2-focus",
+      "asset": "ocean-level-card-2-focus",
+      "labels": [
+        {
+          "text": "Level 3",
+          "x": 0.22773,
+          "y": 0.66696,
+          "w": 0.54455,
+          "h": 0.17696,
+          "style": "level",
+          "left": false,
+          "size": 0.16739
+        }
+      ]
+    },
+    {
+      "key": "Figma/ocean-level-card-3",
+      "asset": "ocean-level-card-3",
+      "labels": [
+        {
+          "text": "Level 4",
+          "x": 0.21606,
+          "y": 0.66534,
+          "w": 0.55652,
+          "h": 0.18019,
+          "style": "level",
+          "left": false,
+          "size": 0.17045
+        }
+      ]
+    },
+    {
+      "key": "Figma/ocean-level-card-3-focus",
+      "asset": "ocean-level-card-3-focus",
+      "labels": [
+        {
+          "text": "Level 4",
+          "x": 0.2158,
+          "y": 0.65064,
+          "w": 0.5684,
+          "h": 0.19872,
+          "style": "level",
+          "left": false,
+          "size": 0.18798
+        }
+      ]
+    },
+    {
+      "key": "Figma/ocean-level-card-4",
+      "asset": "ocean-level-card-4",
+      "labels": [
+        {
+          "text": "Level 5",
+          "x": 0.22575,
+          "y": 0.66836,
+          "w": 0.54851,
+          "h": 0.18501,
+          "style": "level",
+          "left": false,
+          "size": 0.17501
+        }
+      ]
+    },
+    {
+      "key": "Figma/ocean-level-card-4-focus",
+      "asset": "ocean-level-card-4-focus",
+      "labels": [
+        {
+          "text": "Level 5",
+          "x": 0.22773,
+          "y": 0.68043,
+          "w": 0.54455,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/ocean-level-card-5",
+      "asset": "ocean-level-card-5",
+      "labels": [
+        {
+          "text": "Level 6",
+          "x": 0.21636,
+          "y": 0.68043,
+          "w": 0.55591,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/ocean-level-card-5-focus",
+      "asset": "ocean-level-card-5-focus",
+      "labels": [
+        {
+          "text": "Level 6",
+          "x": 0.21636,
+          "y": 0.66696,
+          "w": 0.56727,
+          "h": 0.17696,
+          "style": "level",
+          "left": false,
+          "size": 0.16739
+        }
+      ]
+    },
+    {
+      "key": "Figma/river-level-card-0",
+      "asset": "river-level-card-0",
+      "labels": [
+        {
+          "text": "Level 1",
+          "x": 0.23909,
+          "y": 0.68043,
+          "w": 0.52182,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/river-level-card-0-focus",
+      "asset": "river-level-card-0-focus",
+      "labels": [
+        {
+          "text": "Level 1",
+          "x": 0.28551,
+          "y": 0.6341,
+          "w": 0.42898,
+          "h": 0.13344,
+          "style": "level",
+          "left": false,
+          "size": 0.12623
+        }
+      ]
+    },
+    {
+      "key": "Figma/river-level-card-1",
+      "asset": "river-level-card-1",
+      "labels": [
+        {
+          "text": "Level 2",
+          "x": 0.22773,
+          "y": 0.68043,
+          "w": 0.53318,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/river-level-card-1-focus",
+      "asset": "river-level-card-1-focus",
+      "labels": [
+        {
+          "text": "Level 2",
+          "x": 0.22773,
+          "y": 0.66696,
+          "w": 0.55591,
+          "h": 0.17696,
+          "style": "level",
+          "left": false,
+          "size": 0.16739
+        }
+      ]
+    },
+    {
+      "key": "Figma/river-level-card-2",
+      "asset": "river-level-card-2",
+      "labels": [
+        {
+          "text": "Level 3",
+          "x": 0.22773,
+          "y": 0.68043,
+          "w": 0.53318,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/river-level-card-2-focus",
+      "asset": "river-level-card-2-focus",
+      "labels": [
+        {
+          "text": "Level 3",
+          "x": 0.22773,
+          "y": 0.68043,
+          "w": 0.53318,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/river-level-card-3",
+      "asset": "river-level-card-3",
+      "labels": [
+        {
+          "text": "Level 4",
+          "x": 0.21636,
+          "y": 0.66696,
+          "w": 0.55591,
+          "h": 0.17696,
+          "style": "level",
+          "left": false,
+          "size": 0.16739
+        }
+      ]
+    },
+    {
+      "key": "Figma/river-level-card-3-focus",
+      "asset": "river-level-card-3-focus",
+      "labels": [
+        {
+          "text": "Level 4",
+          "x": 0.21542,
+          "y": 0.6487,
+          "w": 0.56916,
+          "h": 0.2026,
+          "style": "level",
+          "left": false,
+          "size": 0.19165
+        }
+      ]
+    },
+    {
+      "key": "Figma/river-level-card-4",
+      "asset": "river-level-card-4",
+      "labels": [
+        {
+          "text": "Level 5",
+          "x": 0.22773,
+          "y": 0.68043,
+          "w": 0.54455,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/river-level-card-4-focus",
+      "asset": "river-level-card-4-focus",
+      "labels": [
+        {
+          "text": "Level 5",
+          "x": 0.21416,
+          "y": 0.6542,
+          "w": 0.57167,
+          "h": 0.20246,
+          "style": "level",
+          "left": false,
+          "size": 0.19152
+        }
+      ]
+    },
+    {
+      "key": "Figma/river-level-card-5",
+      "asset": "river-level-card-5",
+      "labels": [
+        {
+          "text": "Level 6",
+          "x": 0.21557,
+          "y": 0.66258,
+          "w": 0.56885,
+          "h": 0.1857,
+          "style": "level",
+          "left": false,
+          "size": 0.17567
+        }
+      ]
+    },
+    {
+      "key": "Figma/river-level-card-5-focus",
+      "asset": "river-level-card-5-focus",
+      "labels": [
+        {
+          "text": "Level 6",
+          "x": 0.21513,
+          "y": 0.66001,
+          "w": 0.56975,
+          "h": 0.19084,
+          "style": "level",
+          "left": false,
+          "size": 0.18053
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen1-controls",
+      "asset": "screen1-controls",
+      "labels": [
+        {
+          "text": "Select",
+          "x": 0.333,
+          "y": 0.0419,
+          "w": 0.582,
+          "h": 0.91619,
+          "style": "light",
+          "left": false,
+          "size": 0.86667
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen10-chrome",
+      "asset": "screen10-chrome",
+      "labels": [
+        {
+          "text": "Fish Caught:",
+          "x": 0.45364,
+          "y": 0.34894,
+          "w": 0.21569,
+          "h": 0.06878,
+          "style": "ink",
+          "left": true,
+          "size": 0.06507
+        },
+        {
+          "text": "New Species:",
+          "x": 0.44974,
+          "y": 0.43033,
+          "w": 0.22552,
+          "h": 0.06989,
+          "style": "ink",
+          "left": true,
+          "size": 0.06611
+        },
+        {
+          "text": "Best Catch:",
+          "x": 0.46584,
+          "y": 0.51743,
+          "w": 0.19534,
+          "h": 0.06237,
+          "style": "ink",
+          "left": true,
+          "size": 0.059
+        },
+        {
+          "text": "Coins Earned:",
+          "x": 0.44974,
+          "y": 0.60456,
+          "w": 0.22753,
+          "h": 0.05756,
+          "style": "ink",
+          "left": true,
+          "size": 0.05444
+        },
+        {
+          "text": "Continue",
+          "x": 0.549,
+          "y": 0.80811,
+          "w": 0.216,
+          "h": 0.06989,
+          "style": "ink",
+          "left": false,
+          "size": 0.06611
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen11-chrome",
+      "asset": "screen11-chrome",
+      "labels": [
+        {
+          "text": "Settings Menu",
+          "x": 0.47008,
+          "y": 0.05405,
+          "w": 0.32866,
+          "h": 0.11111,
+          "style": "wood",
+          "left": false,
+          "size": 0.10511
+        },
+        {
+          "text": "Music Volume",
+          "x": 0.34401,
+          "y": 0.20468,
+          "w": 0.2403,
+          "h": 0.07111,
+          "style": "ink",
+          "left": true,
+          "size": 0.06727
+        },
+        {
+          "text": "SFX Volume",
+          "x": 0.34938,
+          "y": 0.31279,
+          "w": 0.22238,
+          "h": 0.07111,
+          "style": "ink",
+          "left": true,
+          "size": 0.06727
+        },
+        {
+          "text": "Vibration",
+          "x": 0.36902,
+          "y": 0.41993,
+          "w": 0.18668,
+          "h": 0.07305,
+          "style": "ink",
+          "left": true,
+          "size": 0.0691
+        },
+        {
+          "text": "Difficulty",
+          "x": 0.37778,
+          "y": 0.52694,
+          "w": 0.17812,
+          "h": 0.09027,
+          "style": "ink",
+          "left": true,
+          "size": 0.08539
+        },
+        {
+          "text": "Language",
+          "x": 0.37803,
+          "y": 0.63902,
+          "w": 0.18123,
+          "h": 0.07632,
+          "style": "ink",
+          "left": true,
+          "size": 0.0722
+        },
+        {
+          "text": "Display Hints",
+          "x": 0.35297,
+          "y": 0.74751,
+          "w": 0.23313,
+          "h": 0.07556,
+          "style": "ink",
+          "left": true,
+          "size": 0.07147
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen12-chrome",
+      "asset": "screen12-chrome",
+      "labels": [
+        {
+          "text": "New World Unlocked!",
+          "x": 0.34778,
+          "y": 0.08547,
+          "w": 0.49079,
+          "h": 0.10541,
+          "style": "wood",
+          "left": false,
+          "size": 0.09972
+        },
+        {
+          "text": "Back",
+          "x": 0.08672,
+          "y": 0.95043,
+          "w": 0.05535,
+          "h": 0.04217,
+          "style": "light",
+          "left": false,
+          "size": 0.03989
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen13-chrome",
+      "asset": "screen13-chrome",
+      "labels": [
+        {
+          "text": "Select Fishing Rod",
+          "x": 0.1745,
+          "y": 0.03885,
+          "w": 0.2957,
+          "h": 0.09427,
+          "style": "light",
+          "left": false,
+          "size": 0.08917
+        },
+        {
+          "text": "Power",
+          "x": 0.52373,
+          "y": 0.65004,
+          "w": 0.12228,
+          "h": 0.05342,
+          "style": "ink",
+          "left": true,
+          "size": 0.05053
+        },
+        {
+          "text": "Control",
+          "x": 0.52373,
+          "y": 0.7036,
+          "w": 0.12228,
+          "h": 0.05778,
+          "style": "ink",
+          "left": true,
+          "size": 0.05465
+        },
+        {
+          "text": "Durability",
+          "x": 0.52373,
+          "y": 0.75569,
+          "w": 0.12228,
+          "h": 0.07143,
+          "style": "ink",
+          "left": true,
+          "size": 0.06756
+        },
+        {
+          "text": "Back",
+          "x": 0.04502,
+          "y": 0.9335,
+          "w": 0.04984,
+          "h": 0.05656,
+          "style": "light",
+          "left": false,
+          "size": 0.0535
+        },
+        {
+          "text": "Confirm",
+          "x": 0.91479,
+          "y": 0.9335,
+          "w": 0.07717,
+          "h": 0.05656,
+          "style": "light",
+          "left": false,
+          "size": 0.0535
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen14-chrome",
+      "asset": "screen14-chrome",
+      "labels": [
+        {
+          "text": "Select Bait",
+          "x": 0.184,
+          "y": 0.01601,
+          "w": 0.18667,
+          "h": 0.09176,
+          "style": "light",
+          "left": false,
+          "size": 0.0868
+        },
+        {
+          "text": "Works for",
+          "x": 0.62299,
+          "y": 0.37245,
+          "w": 0.1061,
+          "h": 0.0499,
+          "style": "light",
+          "left": false,
+          "size": 0.0472
+        },
+        {
+          "text": "Back",
+          "x": 0.04484,
+          "y": 0.93848,
+          "w": 0.04857,
+          "h": 0.05139,
+          "style": "light",
+          "left": false,
+          "size": 0.04861
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen15-chrome",
+      "asset": "screen15-chrome",
+      "labels": [
+        {
+          "text": "Back",
+          "x": 0.04653,
+          "y": 0.94044,
+          "w": 0.0468,
+          "h": 0.04884,
+          "style": "light",
+          "left": false,
+          "size": 0.0462
+        },
+        {
+          "text": "Fish Collection",
+          "x": 0.10697,
+          "y": 0.02939,
+          "w": 0.26355,
+          "h": 0.09457,
+          "style": "light",
+          "left": false,
+          "size": 0.08946
+        },
+        {
+          "text": "Confirm",
+          "x": 0.91461,
+          "y": 0.93492,
+          "w": 0.07592,
+          "h": 0.05668,
+          "style": "light",
+          "left": false,
+          "size": 0.05362
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen16-chrome",
+      "asset": "screen16-chrome",
+      "labels": [
+        {
+          "text": "Fish Details",
+          "x": 0.13038,
+          "y": 0.03761,
+          "w": 0.24751,
+          "h": 0.09774,
+          "style": "wood",
+          "left": false,
+          "size": 0.09245
+        },
+        {
+          "text": "Back",
+          "x": 0.04781,
+          "y": 0.9398,
+          "w": 0.04843,
+          "h": 0.05436,
+          "style": "light",
+          "left": false,
+          "size": 0.05142
+        },
+        {
+          "text": "Habitat:",
+          "x": 0.56669,
+          "y": 0.16723,
+          "w": 0.19387,
+          "h": 0.06806,
+          "style": "ink",
+          "left": true,
+          "size": 0.06438
+        },
+        {
+          "text": "Typical Weight:",
+          "x": 0.56669,
+          "y": 0.2717,
+          "w": 0.19387,
+          "h": 0.06981,
+          "style": "ink",
+          "left": true,
+          "size": 0.06604
+        },
+        {
+          "text": "Best Catch:",
+          "x": 0.56669,
+          "y": 0.37225,
+          "w": 0.19387,
+          "h": 0.06682,
+          "style": "ink",
+          "left": true,
+          "size": 0.06321
+        },
+        {
+          "text": "Total Caught:",
+          "x": 0.56669,
+          "y": 0.4761,
+          "w": 0.19387,
+          "h": 0.06981,
+          "style": "ink",
+          "left": true,
+          "size": 0.06604
+        },
+        {
+          "text": "Stored Fish:",
+          "x": 0.56669,
+          "y": 0.58063,
+          "w": 0.19387,
+          "h": 0.06516,
+          "style": "ink",
+          "left": true,
+          "size": 0.06164
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen2-chrome",
+      "asset": "screen2-chrome",
+      "labels": [
+        {
+          "text": "Select a World",
+          "x": 0.40173,
+          "y": 0.07328,
+          "w": 0.32506,
+          "h": 0.09276,
+          "style": "wood",
+          "left": false,
+          "size": 0.08775
+        },
+        {
+          "text": "Back",
+          "x": 0.08082,
+          "y": 0.94915,
+          "w": 0.05491,
+          "h": 0.04472,
+          "style": "light",
+          "left": false,
+          "size": 0.0423
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen3-chrome",
+      "asset": "screen3-chrome",
+      "labels": [
+        {
+          "text": "Level 1",
+          "x": 0.11716,
+          "y": 0.55088,
+          "w": 0.152,
+          "h": 0.04638,
+          "style": "level",
+          "left": false,
+          "size": 0.04387
+        },
+        {
+          "text": "Back",
+          "x": 0.07631,
+          "y": 0.95043,
+          "w": 0.0461,
+          "h": 0.04217,
+          "style": "light",
+          "left": false,
+          "size": 0.03989
+        },
+        {
+          "text": "Select a Level",
+          "x": 0.37433,
+          "y": 0.07396,
+          "w": 0.27519,
+          "h": 0.08855,
+          "style": "wood",
+          "left": false,
+          "size": 0.08376
+        },
+        {
+          "text": "Level 2",
+          "x": 0.26179,
+          "y": 0.55394,
+          "w": 0.15368,
+          "h": 0.04311,
+          "style": "level",
+          "left": false,
+          "size": 0.04078
+        },
+        {
+          "text": "Level 3",
+          "x": 0.40962,
+          "y": 0.5537,
+          "w": 0.15373,
+          "h": 0.0436,
+          "style": "level",
+          "left": false,
+          "size": 0.04125
+        },
+        {
+          "text": "Level 4",
+          "x": 0.55581,
+          "y": 0.54947,
+          "w": 0.15546,
+          "h": 0.04922,
+          "style": "level",
+          "left": false,
+          "size": 0.04655
+        },
+        {
+          "text": "Level 5",
+          "x": 0.70363,
+          "y": 0.55248,
+          "w": 0.15394,
+          "h": 0.04604,
+          "style": "level",
+          "left": false,
+          "size": 0.04355
+        },
+        {
+          "text": "Level 6",
+          "x": 0.84996,
+          "y": 0.5532,
+          "w": 0.15004,
+          "h": 0.04459,
+          "style": "level",
+          "left": false,
+          "size": 0.04218
+        },
+        {
+          "text": "Select",
+          "x": 0.92672,
+          "y": 0.94151,
+          "w": 0.06229,
+          "h": 0.05715,
+          "style": "ink",
+          "left": false,
+          "size": 0.05407
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen3-lake",
+      "asset": "screen3-lake",
+      "labels": [
+        {
+          "text": "Back",
+          "x": 0.07467,
+          "y": 0.95003,
+          "w": 0.04779,
+          "h": 0.04296,
+          "style": "light",
+          "left": false,
+          "size": 0.04064
+        },
+        {
+          "text": "Select a Level",
+          "x": 0.37433,
+          "y": 0.07396,
+          "w": 0.27519,
+          "h": 0.08855,
+          "style": "wood",
+          "left": false,
+          "size": 0.08376
+        },
+        {
+          "text": "Select",
+          "x": 0.92676,
+          "y": 0.94179,
+          "w": 0.06222,
+          "h": 0.05658,
+          "style": "light",
+          "left": false,
+          "size": 0.05353
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen5-chrome",
+      "asset": "screen5-chrome",
+      "labels": [
+        {
+          "text": "Bait",
+          "x": 0.90666,
+          "y": 0.32784,
+          "w": 0.07663,
+          "h": 0.07629,
+          "style": "light",
+          "left": false,
+          "size": 0.07216
+        },
+        {
+          "text": "Waiting for a bite…",
+          "x": 0.26073,
+          "y": 0.59216,
+          "w": 0.4929,
+          "h": 0.16275,
+          "style": "light",
+          "left": false,
+          "size": 0.15395
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen6-chrome",
+      "asset": "screen6-chrome",
+      "labels": [
+        {
+          "text": "Fish On!",
+          "x": 0.30036,
+          "y": 0.13696,
+          "w": 0.35462,
+          "h": 0.35446,
+          "style": "gold",
+          "left": false,
+          "size": 0.3353
+        },
+        {
+          "text": "Bait",
+          "x": 0.90666,
+          "y": 0.3223,
+          "w": 0.07663,
+          "h": 0.075,
+          "style": "light",
+          "left": false,
+          "size": 0.07095
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen6-reel",
+      "asset": "screen6-reel",
+      "labels": [
+        {
+          "text": "Fish On!",
+          "x": 0.30297,
+          "y": 0.16756,
+          "w": 0.351,
+          "h": 0.42935,
+          "style": "gold",
+          "left": false,
+          "size": 0.40614
+        },
+        {
+          "text": "Bait",
+          "x": 0.90666,
+          "y": 0.39421,
+          "w": 0.07663,
+          "h": 0.09174,
+          "style": "light",
+          "left": false,
+          "size": 0.08678
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen7-chrome",
+      "asset": "screen7-chrome",
+      "labels": [
+        {
+          "text": "Weight:",
+          "x": 0.17657,
+          "y": 0.64318,
+          "w": 0.07544,
+          "h": 0.06307,
+          "style": "ink",
+          "left": false,
+          "size": 0.05966
+        },
+        {
+          "text": "Value:",
+          "x": 0.68524,
+          "y": 0.64334,
+          "w": 0.0629,
+          "h": 0.05707,
+          "style": "ink",
+          "left": false,
+          "size": 0.05398
+        },
+        {
+          "text": "Confirm",
+          "x": 0.912,
+          "y": 0.9379,
+          "w": 0.072,
+          "h": 0.05886,
+          "style": "light",
+          "left": false,
+          "size": 0.05567
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen8-chrome",
+      "asset": "screen8-chrome",
+      "labels": []
+    },
+    {
+      "key": "Figma/screen8-empty",
+      "asset": "screen8-empty",
+      "labels": [
+        {
+          "text": "Out of Bait",
+          "x": 0.30711,
+          "y": 0.118,
+          "w": 0.33629,
+          "h": 0.145,
+          "style": "gold",
+          "left": false,
+          "size": 0.17122
+        },
+        {
+          "text": "Your bait has run out.",
+          "x": 0.23169,
+          "y": 0.266,
+          "w": 0.4411,
+          "h": 0.132,
+          "style": "light",
+          "left": false,
+          "size": 0.15348
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen9-chrome",
+      "asset": "screen9-chrome",
+      "labels": [
+        {
+          "text": "Pause Menu",
+          "x": 0.35891,
+          "y": 0.04826,
+          "w": 0.28036,
+          "h": 0.10675,
+          "style": "wood",
+          "left": false,
+          "size": 0.10098
+        },
+        {
+          "text": "Player",
+          "x": 0.59971,
+          "y": 0.24908,
+          "w": 0.17514,
+          "h": 0.12479,
+          "style": "ink",
+          "left": false,
+          "size": 0.11804
+        },
+        {
+          "text": "Coins:",
+          "x": 0.70927,
+          "y": 0.37587,
+          "w": 0.10509,
+          "h": 0.06793,
+          "style": "ink",
+          "left": true,
+          "size": 0.06426
+        },
+        {
+          "text": "Total Fish:",
+          "x": 0.69836,
+          "y": 0.48157,
+          "w": 0.15236,
+          "h": 0.06308,
+          "style": "ink",
+          "left": true,
+          "size": 0.05967
+        },
+        {
+          "text": "New Species:",
+          "x": 0.70016,
+          "y": 0.58128,
+          "w": 0.18696,
+          "h": 0.0735,
+          "style": "ink",
+          "left": true,
+          "size": 0.06953
+        },
+        {
+          "text": "World:",
+          "x": 0.69989,
+          "y": 0.68482,
+          "w": 0.11658,
+          "h": 0.07299,
+          "style": "ink",
+          "left": true,
+          "size": 0.06905
+        },
+        {
+          "text": "Play Time:",
+          "x": 0.69988,
+          "y": 0.78827,
+          "w": 0.15479,
+          "h": 0.07592,
+          "style": "ink",
+          "left": true,
+          "size": 0.07182
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen9-menu-0",
+      "asset": "screen9-menu-0",
+      "labels": [
+        {
+          "text": "Continue",
+          "x": 0.315,
+          "y": 0.06239,
+          "w": 0.565,
+          "h": 0.11749,
+          "style": "ink",
+          "left": true,
+          "size": 0.11114
+        },
+        {
+          "text": "Map",
+          "x": 0.315,
+          "y": 0.25608,
+          "w": 0.565,
+          "h": 0.13732,
+          "style": "light",
+          "left": true,
+          "size": 0.1299
+        },
+        {
+          "text": "Collection",
+          "x": 0.315,
+          "y": 0.45202,
+          "w": 0.565,
+          "h": 0.13204,
+          "style": "light",
+          "left": true,
+          "size": 0.12491
+        },
+        {
+          "text": "Shop",
+          "x": 0.315,
+          "y": 0.65175,
+          "w": 0.565,
+          "h": 0.14495,
+          "style": "light",
+          "left": true,
+          "size": 0.13711
+        },
+        {
+          "text": "Settings",
+          "x": 0.315,
+          "y": 0.84793,
+          "w": 0.565,
+          "h": 0.15207,
+          "style": "light",
+          "left": true,
+          "size": 0.14629
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen9-menu-1",
+      "asset": "screen9-menu-1",
+      "labels": [
+        {
+          "text": "Continue",
+          "x": 0.315,
+          "y": 0,
+          "w": 0.565,
+          "h": 0.14698,
+          "style": "light",
+          "left": true,
+          "size": 0.13903
+        },
+        {
+          "text": "Map",
+          "x": 0.315,
+          "y": 0.22139,
+          "w": 0.565,
+          "h": 0.11872,
+          "style": "ink",
+          "left": true,
+          "size": 0.1123
+        },
+        {
+          "text": "Collection",
+          "x": 0.315,
+          "y": 0.40727,
+          "w": 0.565,
+          "h": 0.12663,
+          "style": "light",
+          "left": true,
+          "size": 0.11979
+        },
+        {
+          "text": "Shop",
+          "x": 0.315,
+          "y": 0.61733,
+          "w": 0.565,
+          "h": 0.15037,
+          "style": "light",
+          "left": true,
+          "size": 0.14225
+        },
+        {
+          "text": "Settings",
+          "x": 0.315,
+          "y": 0.8045,
+          "w": 0.565,
+          "h": 0.17711,
+          "style": "light",
+          "left": true,
+          "size": 0.16753
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen9-menu-2",
+      "asset": "screen9-menu-2",
+      "labels": [
+        {
+          "text": "Continue",
+          "x": 0.315,
+          "y": 0,
+          "w": 0.565,
+          "h": 0.14652,
+          "style": "light",
+          "left": true,
+          "size": 0.1386
+        },
+        {
+          "text": "Map",
+          "x": 0.315,
+          "y": 0.22139,
+          "w": 0.565,
+          "h": 0.11872,
+          "style": "light",
+          "left": true,
+          "size": 0.1123
+        },
+        {
+          "text": "Collection",
+          "x": 0.315,
+          "y": 0.40666,
+          "w": 0.565,
+          "h": 0.12786,
+          "style": "ink",
+          "left": true,
+          "size": 0.12094
+        },
+        {
+          "text": "Shop",
+          "x": 0.315,
+          "y": 0.61733,
+          "w": 0.565,
+          "h": 0.15037,
+          "style": "light",
+          "left": true,
+          "size": 0.14225
+        },
+        {
+          "text": "Settings",
+          "x": 0.315,
+          "y": 0.80453,
+          "w": 0.565,
+          "h": 0.17704,
+          "style": "light",
+          "left": true,
+          "size": 0.16747
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen9-menu-3",
+      "asset": "screen9-menu-3",
+      "labels": [
+        {
+          "text": "Continue",
+          "x": 0.315,
+          "y": 0,
+          "w": 0.565,
+          "h": 0.14652,
+          "style": "light",
+          "left": true,
+          "size": 0.1386
+        },
+        {
+          "text": "Map",
+          "x": 0.315,
+          "y": 0.22139,
+          "w": 0.565,
+          "h": 0.11872,
+          "style": "light",
+          "left": true,
+          "size": 0.1123
+        },
+        {
+          "text": "Collection",
+          "x": 0.315,
+          "y": 0.40665,
+          "w": 0.565,
+          "h": 0.12788,
+          "style": "light",
+          "left": true,
+          "size": 0.12097
+        },
+        {
+          "text": "Shop",
+          "x": 0.315,
+          "y": 0.61989,
+          "w": 0.565,
+          "h": 0.13455,
+          "style": "ink",
+          "left": true,
+          "size": 0.12727
+        },
+        {
+          "text": "Settings",
+          "x": 0.315,
+          "y": 0.8045,
+          "w": 0.565,
+          "h": 0.17711,
+          "style": "light",
+          "left": true,
+          "size": 0.16753
+        }
+      ]
+    },
+    {
+      "key": "Figma/screen9-menu-4",
+      "asset": "screen9-menu-4",
+      "labels": [
+        {
+          "text": "Continue",
+          "x": 0.315,
+          "y": 0,
+          "w": 0.565,
+          "h": 0.14652,
+          "style": "light",
+          "left": true,
+          "size": 0.1386
+        },
+        {
+          "text": "Map",
+          "x": 0.315,
+          "y": 0.22139,
+          "w": 0.565,
+          "h": 0.11872,
+          "style": "light",
+          "left": true,
+          "size": 0.1123
+        },
+        {
+          "text": "Collection",
+          "x": 0.315,
+          "y": 0.40727,
+          "w": 0.565,
+          "h": 0.12663,
+          "style": "light",
+          "left": true,
+          "size": 0.11979
+        },
+        {
+          "text": "Shop",
+          "x": 0.315,
+          "y": 0.61733,
+          "w": 0.565,
+          "h": 0.15037,
+          "style": "light",
+          "left": true,
+          "size": 0.14225
+        },
+        {
+          "text": "Settings",
+          "x": 0.315,
+          "y": 0.82053,
+          "w": 0.565,
+          "h": 0.15037,
+          "style": "ink",
+          "left": true,
+          "size": 0.14225
+        }
+      ]
+    },
+    {
+      "key": "Figma/sea-level-card-0",
+      "asset": "sea-level-card-0",
+      "labels": [
+        {
+          "text": "Level 1",
+          "x": 0.23909,
+          "y": 0.68043,
+          "w": 0.52182,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/sea-level-card-0-focus",
+      "asset": "sea-level-card-0-focus",
+      "labels": [
+        {
+          "text": "Level 1",
+          "x": 0.28551,
+          "y": 0.64426,
+          "w": 0.42051,
+          "h": 0.12131,
+          "style": "level",
+          "left": false,
+          "size": 0.11475
+        }
+      ]
+    },
+    {
+      "key": "Figma/sea-level-card-1",
+      "asset": "sea-level-card-1",
+      "labels": [
+        {
+          "text": "Level 2",
+          "x": 0.22773,
+          "y": 0.68043,
+          "w": 0.53318,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/sea-level-card-1-focus",
+      "asset": "sea-level-card-1-focus",
+      "labels": [
+        {
+          "text": "Level 2",
+          "x": 0.22773,
+          "y": 0.68043,
+          "w": 0.54455,
+          "h": 0.16087,
+          "style": "level",
+          "left": false,
+          "size": 0.15217
+        }
+      ]
+    },
+    {
+      "key": "Figma/sea-level-card-2",
+      "asset": "sea-level-card-2",
+      "labels": [
+        {
+          "text": "Level 3",
+          "x": 0.22572,
+          "y": 0.6685,
+          "w": 0.5372,
+          "h": 0.18475,
+          "style": "level",
+          "left": false,
+          "size": 0.17476
+        }
+      ]
+    },
+    {
+      "key": "Figma/sea-level-card-2-focus",
+      "asset": "sea-level-card-2-focus",
+      "labels": [
+        {
+          "text": "Level 3",
+          "x": 0.22571,
+          "y": 0.66845,
+          "w": 0.53722,
+          "h": 0.18483,
+          "style": "level",
+          "left": false,
+          "size": 0.17484
+        }
+      ]
+    },
+    {
+      "key": "Figma/sea-level-card-3",
+      "asset": "sea-level-card-3",
+      "labels": [
+        {
+          "text": "Level 4",
+          "x": 0.21636,
+          "y": 0.66696,
+          "w": 0.55591,
+          "h": 0.17696,
+          "style": "level",
+          "left": false,
+          "size": 0.16739
+        }
+      ]
+    },
+    {
+      "key": "Figma/sea-level-card-3-focus",
+      "asset": "sea-level-card-3-focus",
+      "labels": [
+        {
+          "text": "Level 4",
+          "x": 0.21636,
+          "y": 0.65348,
+          "w": 0.56727,
+          "h": 0.19304,
+          "style": "level",
+          "left": false,
+          "size": 0.18261
+        }
+      ]
+    },
+    {
+      "key": "Figma/sea-level-card-4",
+      "asset": "sea-level-card-4",
+      "labels": [
+        {
+          "text": "Level 5",
+          "x": 0.22573,
+          "y": 0.66822,
+          "w": 0.54855,
+          "h": 0.18529,
+          "style": "level",
+          "left": false,
+          "size": 0.17528
+        }
+      ]
+    },
+    {
+      "key": "Figma/sea-level-card-4-focus",
+      "asset": "sea-level-card-4-focus",
+      "labels": [
+        {
+          "text": "Level 5",
+          "x": 0.22552,
+          "y": 0.65446,
+          "w": 0.56033,
+          "h": 0.20194,
+          "style": "level",
+          "left": false,
+          "size": 0.19103
+        }
+      ]
+    },
+    {
+      "key": "Figma/sea-level-card-5",
+      "asset": "sea-level-card-5",
+      "labels": [
+        {
+          "text": "Level 6",
+          "x": 0.21526,
+          "y": 0.67374,
+          "w": 0.55812,
+          "h": 0.17426,
+          "style": "level",
+          "left": false,
+          "size": 0.16484
+        }
+      ]
+    },
+    {
+      "key": "Figma/sea-level-card-5-focus",
+      "asset": "sea-level-card-5-focus",
+      "labels": [
+        {
+          "text": "Level 6",
+          "x": 0.2159,
+          "y": 0.66443,
+          "w": 0.5682,
+          "h": 0.18201,
+          "style": "level",
+          "left": false,
+          "size": 0.17217
+        }
+      ]
+    },
+    {
+      "key": "Figma/world-card-1-focus",
+      "asset": "world-card-1-focus",
+      "labels": [
+        {
+          "text": "2. River",
+          "x": 0.30619,
+          "y": 0.68062,
+          "w": 0.41777,
+          "h": 0.11313,
+          "style": "badge",
+          "left": false,
+          "size": 0.10701
+        }
+      ]
+    },
+    {
+      "key": "Figma/world-card-1-focus-locked",
+      "asset": "world-card-1-focus-locked",
+      "labels": [
+        {
+          "text": "2. River",
+          "x": 0.30621,
+          "y": 0.68071,
+          "w": 0.41773,
+          "h": 0.11294,
+          "style": "badge",
+          "left": false,
+          "size": 0.10684
+        }
+      ]
+    },
+    {
+      "key": "Figma/world-card-2-focus",
+      "asset": "world-card-2-focus",
+      "labels": [
+        {
+          "text": "3. Sea",
+          "x": 0.34164,
+          "y": 0.68753,
+          "w": 0.34687,
+          "h": 0.10357,
+          "style": "badge",
+          "left": false,
+          "size": 0.09798
+        }
+      ]
+    },
+    {
+      "key": "Figma/world-card-2-focus-locked",
+      "asset": "world-card-2-focus-locked",
+      "labels": [
+        {
+          "text": "3. Sea",
+          "x": 0.34179,
+          "y": 0.68813,
+          "w": 0.34657,
+          "h": 0.10236,
+          "style": "badge",
+          "left": false,
+          "size": 0.09683
+        }
+      ]
+    },
+    {
+      "key": "Figma/world-card-3-focus",
+      "asset": "world-card-3-focus",
+      "labels": [
+        {
+          "text": "4. Ocean",
+          "x": 0.30562,
+          "y": 0.68491,
+          "w": 0.47388,
+          "h": 0.10657,
+          "style": "badge",
+          "left": false,
+          "size": 0.1008
+        }
+      ]
+    },
+    {
+      "key": "Figma/world-card-3-focus-locked",
+      "asset": "world-card-3-focus-locked",
+      "labels": [
+        {
+          "text": "4. Ocean",
+          "x": 0.30562,
+          "y": 0.68495,
+          "w": 0.47386,
+          "h": 0.1065,
+          "style": "badge",
+          "left": false,
+          "size": 0.10074
+        }
+      ]
+    },
+    {
+      "key": "worlds",
+      "asset": "worlds",
+      "labels": [
+        {
+          "text": "Lake World",
+          "x": 0.02825,
+          "y": 0.645,
+          "w": 0.19649,
+          "h": 0.128,
+          "style": "badge",
+          "left": false,
+          "size": 0.1
+        },
+        {
+          "text": "River World",
+          "x": 0.27725,
+          "y": 0.645,
+          "w": 0.19649,
+          "h": 0.128,
+          "style": "badge",
+          "left": false,
+          "size": 0.1
+        },
+        {
+          "text": "Sea World",
+          "x": 0.52625,
+          "y": 0.645,
+          "w": 0.19649,
+          "h": 0.128,
+          "style": "badge",
+          "left": false,
+          "size": 0.1
+        },
+        {
+          "text": "Ocean World",
+          "x": 0.77525,
+          "y": 0.645,
+          "w": 0.19649,
+          "h": 0.128,
+          "style": "badge",
+          "left": false,
+          "size": 0.1
+        }
+      ]
+    }
+  ]
+}
