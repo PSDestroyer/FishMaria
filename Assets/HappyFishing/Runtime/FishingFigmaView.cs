@@ -88,7 +88,7 @@ namespace HappyFishing
             label.alignment = align;
             label.verticalOverflow = VerticalWrapMode.Overflow;
             label.raycastTarget = false;
-            label.text = value;
+            LocalizeLabel(label, value);
             if (outline)
             {
                 var edge = label.gameObject.AddComponent<Outline>();
@@ -163,6 +163,8 @@ namespace HappyFishing
             figmaMenu = null;
             titleMenuCenter = null;
             titleMenuRight = null;
+            if (!language.IsEnglish && screen != Screen.Title) return false;
+
             if (figmaFrame >= 17 && figmaLayers.ContainsKey("wood-title"))
             {
                 DrawFigmaAdditionalScreen();
@@ -189,7 +191,12 @@ namespace HappyFishing
                 figmaMenu = FigmaArt(prefix + "-menu-0");
                 titleMenuCenter = FigmaArt(prefix + "-menu-0");
                 titleMenuRight = FigmaArt(prefix + "-menu-0");
-                FigmaArt(prefix + "-controls");
+                if (language.IsEnglish) FigmaArt(prefix + "-controls");
+                else
+                {
+                    Panel(new Rect(1020, 657, 243, 42), Ink);
+                    FigmaText(1030, 657, 223, 42, "A  Select", 23, color: FigmaWhite, parent: page);
+                }
             }
             else
             {
@@ -605,7 +612,7 @@ namespace HappyFishing
             approachingFish.rectTransform.anchoredPosition = new Vector2(noseX, -noseY);
             approachingFish.rectTransform.localRotation = Quaternion.Euler(0, 0, -12f * pull + 6f * settle);
             approachingFish.rectTransform.localScale = new Vector3(1 + .025f * Mathf.Sin(elapsed * 8), 1, 1);
-            approachingFish.color = new Color(.78f, .93f, 1f, Mathf.Clamp01(swim * 5));
+            approachingFish.color = new Color(0f, 0f, 0f, .65f * Mathf.Clamp01(swim * 5));
 
             if (!waitingFill || !waitingFish) return;
 

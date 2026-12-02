@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (seviye + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ Geçerli Konum, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ TR("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ profil.Keşfedildi(sonraki) +"
+    },
+    {
+      "source": " Fish",
+      "value": "Balık"
+    },
+    {
+      "source": " New Species",
+      "value": "Yeni Türler"
+    },
+    {
+      "source": " World   ›",
+      "value": "Dünya ›"
+    },
+    {
+      "source": " coins",
+      "value": "paralar"
+    },
+    {
+      "source": " kg",
+      "value": "kilo"
+    },
+    {
+      "source": " to unlock.",
+      "value": "kilidini açmak için."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Duraklat"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", İlerleme.yakalandı) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", geri,"
+    },
+    {
+      "source": "-art",
+      "value": "-sanat"
+    },
+    {
+      "source": "-chrome",
+      "value": "-krom"
+    },
+    {
+      "source": "-controls",
+      "value": "-kontroller"
+    },
+    {
+      "source": "-empty",
+      "value": "-boş"
+    },
+    {
+      "source": "-focus",
+      "value": "-odaklanma"
+    },
+    {
+      "source": "-lake",
+      "value": "-göl"
+    },
+    {
+      "source": "-location-",
+      "value": "-konum-"
+    },
+    {
+      "source": "-locked",
+      "value": "-kilitli"
+    },
+    {
+      "source": "-logo",
+      "value": "-logo"
+    },
+    {
+      "source": "-menu-",
+      "value": "-menü-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-menü-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-önizleme-"
+    },
+    {
+      "source": "-reel",
+      "value": "-makara"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Onayla"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Kanca    +  Duraklat"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Seç"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Seç    B  Geri"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Seç    B  Koleksiyon"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Seç    B  Seviye Seçimi"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Seç    B  Seviye Seçimi    +  Duraklat"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Seç    B  Dünyalar"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Balıkları Görüntüle    B  Geri"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Tanıdık balıkların bulunduğu huzurlu bir göl. Yeni başlayanlar için mükemmel!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Pek çok tanıdık balığın bulunduğu huzurlu bir göl. Yeni başlayanlar için mükemmel!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Abisal Marlin"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Koleksiyona Ekle"
+    },
+    {
+      "source": "Adjust",
+      "value": "Ayarla"
+    },
+    {
+      "source": "Albacore",
+      "value": "Albacore"
+    },
+    {
+      "source": "All",
+      "value": "Hepsi"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "64 türün tamamı keşfedildi"
+    },
+    {
+      "source": "Amberjack",
+      "value": "Amberjack"
+    },
+    {
+      "source": "Anchovy",
+      "value": "Hamsi"
+    },
+    {
+      "source": "Apply",
+      "value": "Uygula"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "Atlantik Somonu"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Seçilmiş türleri kendine çeker."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Usta Balık'ı cezbeder."
+    },
+    {
+      "source": "Back",
+      "value": "Geri"
+    },
+    {
+      "source": "Bait",
+      "value": "Yem"
+    },
+    {
+      "source": "Barbel",
+      "value": "Barbel"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barracuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "En iyi yakalama: {0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "Büyük Göz Ton Balığı"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Kara Çipura"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Kara Marlin"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Mavi Raf"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "Mavi yüzgeçli orkinos"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Bluegill"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Mavi Su Körfezi"
+    },
+    {
+      "source": "Bonito",
+      "value": "Palamut"
+    },
+    {
+      "source": "Bread",
+      "value": "Ekmek"
+    },
+    {
+      "source": "Bream",
+      "value": "Çipura"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Dere Alabalığı"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Kahverengi Bullhead"
+    },
+    {
+      "source": "Burbot",
+      "value": "Burbot"
+    },
+    {
+      "source": "Buy",
+      "value": "Satın al"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "{0} paraları karşılığında satın alın"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Oltayı at"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Kıyıdan çıkın ve resifleri, koyları ve gelgitleri keşfedin."
+    },
+    {
+      "source": "Catch ",
+      "value": "Yakala"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Bir Balık Yakala"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "{0} kg'ın üzerinde balık yakalayın (en iyi {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "{0} balığı yakala ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Yayın balığı yemi"
+    },
+    {
+      "source": "Change World",
+      "value": "Dünyayı Değiştir"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Kanal Yayın Balığı"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Yem Seç"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Başka bir yem seçin veya stokunuzu mağazada yeniden doldurun."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Başka bir yem seçin veya stokunuzu yeniden doldurun."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Bu konuma uygun yem ve oltayı seçin."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Roach veya Levrek için yem seçin."
+    },
+    {
+      "source": "Chub",
+      "value": "Chub"
+    },
+    {
+      "source": "Cod",
+      "value": "Morina"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Madeni paralar: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Koleksiyon"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Koleksiyon Tamamlandı!"
+    },
+    {
+      "source": "Common",
+      "value": "Ortak"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Sazan"
+    },
+    {
+      "source": "Complete",
+      "value": "Tamamlandı"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Bu konumun kilidini açmak için önceki seviyeyi tamamlayın."
+    },
+    {
+      "source": "Confirm",
+      "value": "Onayla"
+    },
+    {
+      "source": "Continue",
+      "value": "Devam et"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Kontrol: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Mercan Koyu"
+    },
+    {
+      "source": "Corn",
+      "value": "Mısır"
+    },
+    {
+      "source": "Credits",
+      "value": "Kredi"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "Havuz Sazanı"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Derin Mavi"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Derin Kanal"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Derin Deniz Yemi"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Zorluk"
+    },
+    {
+      "source": "Discover ",
+      "value": "Keşfet"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "İçindeki her türü keşfedin"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Kilidini açmak için {0}'deki her türü keşfedin."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Usta Balığı Keşfedin"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "{0} yeni türlerini keşfedin ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Keşfedilen türler:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "İpuçlarını Göster"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Sürüklenme Hattı"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Dayanıklılık: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "Kolay"
+    },
+    {
+      "source": "Equip",
+      "value": "donatmak"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Çubuğu donat"
+    },
+    {
+      "source": "Equipped",
+      "value": "Donanımlı"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Hızlı su, daha güçlü balıklar ve keşfedilecek yeni türler."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Balık Yemi"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Balık Koleksiyonu"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Balık Detayları"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Balık oltada!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Balık Parçaları"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Olta"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Oltalar"
+    },
+    {
+      "source": "Flounder",
+      "value": "Pisi balığı"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Sinek Yemi"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Uçan Balık"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Uçan Balık Cazibesi"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Odak halkası"
+    },
+    {
+      "source": "Free",
+      "value": "Ücretsiz"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "Tatlı Su Davul"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Dev Yayın Balığı Yemi"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Yaldızlı Çipura"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Altın Turna"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "Ot Sazanı"
+    },
+    {
+      "source": "Grayling",
+      "value": "Grayling"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Yerel balıklar için harika."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Küçük göl balıkları için idealdir."
+    },
+    {
+      "source": "Grouper",
+      "value": "Orfoz"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Habitat: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "Halibut"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Halibut Yemi"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Mutlu Balık Tutma Kanvası"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Liman Ağzı"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "En büyük balığı bulmak için açık suya gidin."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Ağır Balık Yemi"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Ağır Yem"
+    },
+    {
+      "source": "Herring",
+      "value": "Ringa balığı"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Misinayı sarmak için basılı tut."
+    },
+    {
+      "source": "Hook",
+      "value": "Kanca"
+    },
+    {
+      "source": "Ide",
+      "value": "İde"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Böcek Yemi"
+    },
+    {
+      "source": "Keep",
+      "value": "Tut"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Sakla • Koleksiyona Ekle"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Henüz basma."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Yosun Bahçesi"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "Kral Uskumru"
+    },
+    {
+      "source": "Lake",
+      "value": "Göl"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Lake Pro Çubuk"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "Göl Alabalığı"
+    },
+    {
+      "source": "Language",
+      "value": "Dil"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Sol / Sağ"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Sol / Sağ  Ayarla    A  Seç    B  Geri"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Efsanevi Çubuk"
+    },
+    {
+      "source": "Let go!",
+      "value": "Bırak!"
+    },
+    {
+      "source": "Level ",
+      "value": "Seviye"
+    },
+    {
+      "source": "Level Select",
+      "value": "Seviye Seçimi"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Seviye {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Lily Cenneti"
+    },
+    {
+      "source": "Live values",
+      "value": "Canlı değerler"
+    },
+    {
+      "source": "Locked",
+      "value": "Kilitli"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Seviye"
+    },
+    {
+      "source": "Mackerel",
+      "value": "Uskumru"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Uskumru Yemi"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "Harita"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Marlin Yemi"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Usta Balık"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Usta Balık"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Usta Balık Yakalandı!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Usta Balık keşfedildi"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Usta Balık {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Maksimum: {0} kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Müzik Sesi"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Sonraki Balık"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Sonraki Balık ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Güzel av!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Depolanmış Balık Yok"
+    },
+    {
+      "source": "Normal",
+      "value": "normal"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Kuzey Pike"
+    },
+    {
+      "source": "Now!",
+      "value": "Şimdi!"
+    },
+    {
+      "source": "OFF",
+      "value": "KAPALI"
+    },
+    {
+      "source": "ON",
+      "value": "AÇIK"
+    },
+    {
+      "source": "Ocean",
+      "value": "Okyanus"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Okyanus Pro Çubuk"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Okyanus Kalamar"
+    },
+    {
+      "source": "Off",
+      "value": "Kapalı"
+    },
+    {
+      "source": "Oh No!",
+      "value": "Ah Hayır!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Eski Köprü"
+    },
+    {
+      "source": "On",
+      "value": "Açık"
+    },
+    {
+      "source": "Open Water",
+      "value": "Açık Su"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Yem Dışı"
+    },
+    {
+      "source": "Owned",
+      "value": "Sahip olunan"
+    },
+    {
+      "source": "Pause",
+      "value": "Duraklat"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Duraklatma Menüsü"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Çakıl Taşı Koşusu"
+    },
+    {
+      "source": "Perch",
+      "value": "Tatlı su levreği"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Çam Noktası"
+    },
+    {
+      "source": "Play",
+      "value": "Oyna"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Çalma süresi: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Oyuncu"
+    },
+    {
+      "source": "Pollock",
+      "value": "Pollock"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Güç: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Kırmızı çizgi yeşil bölgedeyken A tuşuna basın."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Kırmızı çizgi yeşil bölgenin içindeyken A tuşuna basın."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Önceki Balık"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Bu yemin kilidini açmak için daha da ilerleyin."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Bu çubuğun kilidini açmak için daha da ilerleyin."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Kabak çekirdeği"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Sessiz Sahil"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "Gökkuşağı Alabalığı"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Hızlı Erişim"
+    },
+    {
+      "source": "Rare",
+      "value": "Nadir"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "Barbunya"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Reef Monarch"
+    },
+    {
+      "source": "Refill",
+      "value": "Yeniden doldurma"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Kalan: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Gerekli:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Ödül: +{0} jeton"
+    },
+    {
+      "source": "River",
+      "value": "Nehir"
+    },
+    {
+      "source": "River Dace",
+      "value": "Dace Nehri"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "Nehir Ustası Çubuğu"
+    },
+    {
+      "source": "River Worm",
+      "value": "Nehir Solucanı"
+    },
+    {
+      "source": "Roach",
+      "value": "Kızılgöz"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Kayalık Sahil"
+    },
+    {
+      "source": "Rudd",
+      "value": "Kızılkanat"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "SFX Hacmi"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Yelkenbalığı"
+    },
+    {
+      "source": "Sardine",
+      "value": "Sardalya"
+    },
+    {
+      "source": "Sea",
+      "value": "Deniz"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "Levrek"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Deniz Kaşifi Çubuğu"
+    },
+    {
+      "source": "Seamount",
+      "value": "Deniz Dağı"
+    },
+    {
+      "source": "Select",
+      "value": "Seç"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Yem Seçin"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Olta Seçiniz"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Bir Seviye Seçin"
+    },
+    {
+      "source": "Select a World",
+      "value": "Bir Dünya Seçin"
+    },
+    {
+      "source": "Sell",
+      "value": "Sat"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Depolanan Balıkları Sat"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "+{0} jeton karşılığında sat"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Depolanan balıkları +{0} jeton karşılığında sat"
+    },
+    {
+      "source": "Settings",
+      "value": "Ayarlar"
+    },
+    {
+      "source": "Shop",
+      "value": "Mağaza"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Gümüş Çipura"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Gümüş Şelalesi"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Skipjack"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Küçük Karides"
+    },
+    {
+      "source": "Snapper",
+      "value": "Snapper"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Tür: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Döndürücü Yemi"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Kalamar Yemi"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Başlangıç Çubuğu"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Sterlet"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Depolanan balık: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Şimdi saldır"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Mersin Balığı Kral"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Güneşli İskele"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Gün Batımı Gölü"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Kılıçbalığı"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Kılıçbalığı Cazibesi"
+    },
+    {
+      "source": "Tench",
+      "value": "Kadife balığı"
+    },
+    {
+      "source": "The Abyss",
+      "value": "Uçurum"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "Balık kaçtı"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Gelgit Resifi"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Toplam yakalanan: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Toplam balık: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Tekrar Deneyin"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Ton balığı yemi"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Alacakaranlık Bankası"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Tipik ağırlık: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Sualtı hareketi"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Değer: {0} madeni paralar"
+    },
+    {
+      "source": "Vibration",
+      "value": "Titreşim"
+    },
+    {
+      "source": "View Fish",
+      "value": "Balıkları Görüntüle"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Balığın yemi alması bekleniyor…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Walleye"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Ağırlık: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "Beyaz Enayi"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Söğüt Kıvrımı"
+    },
+    {
+      "source": "Works for",
+      "value": "için çalışıyor"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Dünya: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "Dünyalar"
+    },
+    {
+      "source": "Worm",
+      "value": "Solucan"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Dünyayı Değiştir"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "Sarı yüzgeçli"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Bu çubuk için daha fazla paraya ihtiyacınız var."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Bu yemi yeniden doldurmak için daha fazla paraya ihtiyacınız var."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Donanımlı yeminiz bitti."
+    },
+    {
+      "source": "Zander",
+      "value": "Zander"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 tür"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} balık"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Abyssal Marlin'i yakalamak için Marlin Yemi."
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} Dünya"
+    },
+    {
+      "source": "{0} coins",
+      "value": "{0} madeni paralar"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} donanımlı."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg maksimum • Yem {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {2}'de balık tutmak için {1}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "<  Öncesi"
+    }
+  ]
+}

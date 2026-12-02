@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (nivel + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ CurrentLocation, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ profil.Descoperit(următorul) +"
+    },
+    {
+      "source": " Fish",
+      "value": "Pește"
+    },
+    {
+      "source": " New Species",
+      "value": "Specii noi"
+    },
+    {
+      "source": " World   ›",
+      "value": "Lumea ›"
+    },
+    {
+      "source": " coins",
+      "value": "monede"
+    },
+    {
+      "source": " kg",
+      "value": "kg"
+    },
+    {
+      "source": " to unlock.",
+      "value": "pentru a debloca."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Pauză"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Progres.prins) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", spate,"
+    },
+    {
+      "source": "-art",
+      "value": "-art"
+    },
+    {
+      "source": "-chrome",
+      "value": "-crom"
+    },
+    {
+      "source": "-controls",
+      "value": "- controale"
+    },
+    {
+      "source": "-empty",
+      "value": "- gol"
+    },
+    {
+      "source": "-focus",
+      "value": "-concentrare"
+    },
+    {
+      "source": "-lake",
+      "value": "-lacul"
+    },
+    {
+      "source": "-location-",
+      "value": "-locatie-"
+    },
+    {
+      "source": "-locked",
+      "value": "-incuiat"
+    },
+    {
+      "source": "-logo",
+      "value": "-logo"
+    },
+    {
+      "source": "-menu-",
+      "value": "-meniu-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-meniu-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-previzualizare-"
+    },
+    {
+      "source": "-reel",
+      "value": "-bobina"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Confirmați"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Cârlig    +  Pauză"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Selectați"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Selectați    B  Înapoi"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Selectați    B  Colecție"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Selectați    B  Selectare nivel"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Selectați    B  Selectare nivel    +  Pauză"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Selectați    B  Lumi"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Vezi pește    B  Înapoi"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Un lac liniștit cu pești familiari. Perfect pentru incepatori!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Un lac liniștit cu mulți pești familiari. Perfect pentru incepatori!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Abyssal Marlin"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Adăugați la colecție"
+    },
+    {
+      "source": "Adjust",
+      "value": "Ajustați"
+    },
+    {
+      "source": "Albacore",
+      "value": "albacore"
+    },
+    {
+      "source": "All",
+      "value": "Toate"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Toate cele 64 de specii descoperite"
+    },
+    {
+      "source": "Amberjack",
+      "value": "chibric"
+    },
+    {
+      "source": "Anchovy",
+      "value": "hamșa"
+    },
+    {
+      "source": "Apply",
+      "value": "Aplicați"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "somon de Atlantic"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Atrage specii selectate."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Atrage peștele maestru."
+    },
+    {
+      "source": "Back",
+      "value": "Înapoi"
+    },
+    {
+      "source": "Bait",
+      "value": "Momeală"
+    },
+    {
+      "source": "Barbel",
+      "value": "mreana"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barracuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Cea mai bună captură: {0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "ton obez"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Dorada neagră"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Black Marlin"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Platoul albastru"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "Ton roșu"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Bluegill"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Golful apelor albastre"
+    },
+    {
+      "source": "Bonito",
+      "value": "Bonito"
+    },
+    {
+      "source": "Bread",
+      "value": "pâine"
+    },
+    {
+      "source": "Bream",
+      "value": "platică"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Păstrăvul de pârâu"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Bullhead maro"
+    },
+    {
+      "source": "Burbot",
+      "value": "Burbot"
+    },
+    {
+      "source": "Buy",
+      "value": "Cumpără"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Cumpărați pentru monede {0}"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Aruncă undița"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Alungați coasta și explorați recifele, golfurile și mareele."
+    },
+    {
+      "source": "Catch ",
+      "value": "Prinde"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Prinde un pește peste"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Prinde un pește de peste {0} kg (cel mai bun {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Prinde pește {0} ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Momeală somn"
+    },
+    {
+      "source": "Change World",
+      "value": "Schimba lumea"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Somn de canal"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Alege momeala"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Alegeți o altă momeală sau umpleți-vă stocul în magazin."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Alegeți o altă momeală sau umpleți-vă stocul."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Alegeți momeală și o lansetă potrivite acestei locații."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Alege momeală pentru gândac sau biban."
+    },
+    {
+      "source": "Chub",
+      "value": "Chub"
+    },
+    {
+      "source": "Cod",
+      "value": "Cod"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Monede: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Colecție"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Colecția completă!"
+    },
+    {
+      "source": "Common",
+      "value": "comună"
+    },
+    {
+      "source": "Common Carp",
+      "value": "crapul comun"
+    },
+    {
+      "source": "Complete",
+      "value": "Complet"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Completați nivelul anterior pentru a debloca această locație."
+    },
+    {
+      "source": "Confirm",
+      "value": "Confirmați"
+    },
+    {
+      "source": "Continue",
+      "value": "Continuă"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Control: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Golful coralilor"
+    },
+    {
+      "source": "Corn",
+      "value": "Porumb"
+    },
+    {
+      "source": "Credits",
+      "value": "Credite"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "Carasul"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Adâncul albastru"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Canalul adânc"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Momeală de mare adâncime"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Dificultate"
+    },
+    {
+      "source": "Discover ",
+      "value": "Descoperă"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Descoperiți fiecare specie din"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Descoperă fiecare specie din {0} pentru a debloca."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Descoperă peștele maestru"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Descoperiți specii noi {0} ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Specii descoperite:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Afișează indicații"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Curentul marin"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Durabilitate: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "Ușor"
+    },
+    {
+      "source": "Equip",
+      "value": "Echipat"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Echipați Rod"
+    },
+    {
+      "source": "Equipped",
+      "value": "Echipat"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Apă rapidă, pești mai puternici și specii noi de descoperit."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Momeală de pește"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Colecția de pești"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Detalii pește"
+    },
+    {
+      "source": "Fish On!",
+      "value": "A mușcat!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Bucăți de pește"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Undița"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Undițe de pescuit"
+    },
+    {
+      "source": "Flounder",
+      "value": "lipișor"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Fly Bait"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Pește zburător"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Naluca de pește zburător"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Inel de focalizare"
+    },
+    {
+      "source": "Free",
+      "value": "Gratuit"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "Drum de apă dulce"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Momeală uriașă de somn"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Dorada"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Știuca de Aur"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "Crap de iarbă"
+    },
+    {
+      "source": "Grayling",
+      "value": "lipan"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Excelent pentru peștele local."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Excelent pentru peștii mici de lac."
+    },
+    {
+      "source": "Grouper",
+      "value": "Meri"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Habitat: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "Halibut"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Momeală pentru halibut"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Pânză fericită de pescuit"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Intrarea în port"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Îndreptați-vă în apă deschisă în căutarea celui mai mare pește."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Momeală grea de pește"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Momeală grea"
+    },
+    {
+      "source": "Herring",
+      "value": "hering"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Ține apăsat ca să mulinezi."
+    },
+    {
+      "source": "Hook",
+      "value": "Cârlig"
+    },
+    {
+      "source": "Ide",
+      "value": "Ide"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Momeală pentru insecte"
+    },
+    {
+      "source": "Keep",
+      "value": "Păstrează"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Păstrează în colecție"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Mai așteaptă."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Grădina de alge"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "macrou regele"
+    },
+    {
+      "source": "Lake",
+      "value": "Lacul"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Lacul Pro Rod"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "Păstrăvul de lac"
+    },
+    {
+      "source": "Language",
+      "value": "Limba"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Stânga/Dreapta"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Stânga/Dreapta  Ajustați    A  Selectați    B  Înapoi"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Legendarul Rod"
+    },
+    {
+      "source": "Let go!",
+      "value": "Dă drumul!"
+    },
+    {
+      "source": "Level ",
+      "value": "Nivel"
+    },
+    {
+      "source": "Level Select",
+      "value": "Selectare nivel"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Nivelul {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Golful nuferilor"
+    },
+    {
+      "source": "Live values",
+      "value": "Valori vii"
+    },
+    {
+      "source": "Locked",
+      "value": "Blocat"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Niv."
+    },
+    {
+      "source": "Mackerel",
+      "value": "macrou"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Momeală de macrou"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "Harta"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Marlin Bait"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Master Fish"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Master Fish"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Master Fish prins!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Master Fish a descoperit"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Master Fish {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Maxim: {0} kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Volum muzică"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Următorul Pește"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Următorul Pește ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Frumoasă captură!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Fără pește depozitat"
+    },
+    {
+      "source": "Normal",
+      "value": "Normal"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Știuca de Nord"
+    },
+    {
+      "source": "Now!",
+      "value": "Acum!"
+    },
+    {
+      "source": "OFF",
+      "value": "OFF"
+    },
+    {
+      "source": "ON",
+      "value": "ON"
+    },
+    {
+      "source": "Ocean",
+      "value": "Ocean"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Ocean Pro Rod"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Calamar de Ocean"
+    },
+    {
+      "source": "Off",
+      "value": "Oprit"
+    },
+    {
+      "source": "Oh No!",
+      "value": "Oh, nu!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Podul vechi"
+    },
+    {
+      "source": "On",
+      "value": "Pornit"
+    },
+    {
+      "source": "Open Water",
+      "value": "În larg"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Ai rămas fără momeală"
+    },
+    {
+      "source": "Owned",
+      "value": "Deținut"
+    },
+    {
+      "source": "Pause",
+      "value": "Pauză"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Meniu pauză"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Pragul cu pietricele"
+    },
+    {
+      "source": "Perch",
+      "value": "Biban"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Capul pinilor"
+    },
+    {
+      "source": "Play",
+      "value": "Joacă"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Timp de joc: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Jucător"
+    },
+    {
+      "source": "Pollock",
+      "value": "Pollock"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Putere: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Apăsați A când linia roșie se află în zona verde."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Apăsați A când linia roșie se află în zona verde."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Anterior Pește"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Progresați în continuare pentru a debloca această momeală."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Progresați mai departe pentru a debloca această tijă."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "semințe de dovleac"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Malul liniștit"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "păstrăv curcubeu"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Vadul repezit"
+    },
+    {
+      "source": "Rare",
+      "value": "Rar"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "chefin roșu"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Reef Monarch"
+    },
+    {
+      "source": "Refill",
+      "value": "Reumpleți"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Rămas: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Necesar:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Recompensă: +{0} monede"
+    },
+    {
+      "source": "River",
+      "value": "Râul"
+    },
+    {
+      "source": "River Dace",
+      "value": "River Dace"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "River Master Rod"
+    },
+    {
+      "source": "River Worm",
+      "value": "Râul Vierme"
+    },
+    {
+      "source": "Roach",
+      "value": "Babușcă"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Coasta stâncoasă"
+    },
+    {
+      "source": "Rudd",
+      "value": "Rudd"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "Volum efecte"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Pește velier"
+    },
+    {
+      "source": "Sardine",
+      "value": "Sardine"
+    },
+    {
+      "source": "Sea",
+      "value": "mare"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "biban de mare"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Sea Explorer Rod"
+    },
+    {
+      "source": "Seamount",
+      "value": "Muntele subacvatic"
+    },
+    {
+      "source": "Select",
+      "value": "Selectați"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Selectați Momeală"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Selectați undița"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Selectați un nivel"
+    },
+    {
+      "source": "Select a World",
+      "value": "Selectați o lume"
+    },
+    {
+      "source": "Sell",
+      "value": "Vinde"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Vinde pește depozitat"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Vindeți pentru +{0} monede"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Vinde pește stocat pentru monede +{0}"
+    },
+    {
+      "source": "Settings",
+      "value": "Setări"
+    },
+    {
+      "source": "Shop",
+      "value": "Magazin"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Dorada"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Cascada de argint"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Skipjack"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Creveți Mici"
+    },
+    {
+      "source": "Snapper",
+      "value": "Snapper"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Specie: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Spinner Bait"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Momeală de calmar"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Tija de pornire"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Sterlet"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Pește depozitat: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Loviți acum"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Regele Sturgeon"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Pontoul însorit"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Lacul apusului"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Pește-spadă"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Naluca de pește-spadă"
+    },
+    {
+      "source": "Tench",
+      "value": "Tench"
+    },
+    {
+      "source": "The Abyss",
+      "value": "Abisul"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "Peștele a scăpat"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Reciful mareelor"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Total prins: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Total pește: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Încercați din nou"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Momeala pentru ton"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Bancul crepusculului"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Greutate tipică: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Mișcarea subacvatică"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Valoare: monede {0}"
+    },
+    {
+      "source": "Vibration",
+      "value": "Vibrație"
+    },
+    {
+      "source": "View Fish",
+      "value": "Vezi pește"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Așteptăm să muște peștele…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Walleye"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Greutate: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "Ventița albă"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Cotul sălciilor"
+    },
+    {
+      "source": "Works for",
+      "value": "Lucrează pentru"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Lumea: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "Lumi"
+    },
+    {
+      "source": "Worm",
+      "value": "vierme"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Schimba lumea"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "înotătoare galbenă"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Ai nevoie de mai multe monede pentru această tijă."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Ai nevoie de mai multe monede pentru a reumple această momeală."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Momeala ta echipată s-a terminat."
+    },
+    {
+      "source": "Zander",
+      "value": "șandru"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 specii"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} pește"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlin Momeală pentru a pescui Abyssal Marlin."
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} Lumea"
+    },
+    {
+      "source": "{0} coins",
+      "value": "{0} monede"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} echipat."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg max • Momeală {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} pentru a pescui la {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "‹ Anterior"
+    }
+  ]
+}

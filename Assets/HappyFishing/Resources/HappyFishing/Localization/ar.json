@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (1+ ﻯﻮﺘﺴﻤﻟﺍ) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "،34 ،ﻲﻟﺎﺤﻟﺍ ﻊﻗﻮﻤﻟﺍ +"
+    },
+    {
+      "source": " + Tr(",
+      "value": ")ﺮﺗ +"
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ (ﻲﻟﺎﺘﻟﺍ) ﻪﻓﺎﺸﺘﻛﺍ ﻢﺗ.ﻲﺼﺨﺸﻟﺍ ﻒﻠﻤﻟﺍ +"
+    },
+    {
+      "source": " Fish",
+      "value": "ﻚﻤﺴﻟﺍ"
+    },
+    {
+      "source": " New Species",
+      "value": "ﺓﺪﻳﺪﺟ ﻉﺍﻮﻧﺃ"
+    },
+    {
+      "source": " World   ›",
+      "value": "‹ ﻢﻟﺎﻌﻟﺍ"
+    },
+    {
+      "source": " coins",
+      "value": "ﺔﻴﻧﺪﻌﻣ ﺕﻼﻤﻋ"
+    },
+    {
+      "source": " kg",
+      "value": "ﻢﺠﻛ"
+    },
+    {
+      "source": " to unlock.",
+      "value": ".ﺢﺘﻔﻟ"
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  ﺔﻔﻗﻭ"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ")Progress.best.ToString ،"
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": "+ (ﺖﻠﻌﺘﺷﺍ .ﻡﺪﻘﺘﻟﺍ ،"
+    },
+    {
+      "source": ", back, ",
+      "value": ",ﺓﺩﻮﻌﻟﺍ"
+    },
+    {
+      "source": "-art",
+      "value": "ﻦﻓ-"
+    },
+    {
+      "source": "-chrome",
+      "value": "ﻡﻭﺮﻜﻟﺍ-"
+    },
+    {
+      "source": "-controls",
+      "value": "ﻂﺑﺍﻮﻀﻟﺍ-"
+    },
+    {
+      "source": "-empty",
+      "value": "ﺔﻏﺭﺎﻓ-"
+    },
+    {
+      "source": "-focus",
+      "value": "ﺰﻴﻛﺮﺘﻟﺍ-"
+    },
+    {
+      "source": "-lake",
+      "value": "ﺓﺮﻴﺤﺑ-"
+    },
+    {
+      "source": "-location-",
+      "value": "-ﻊﻗﻮﻤﻟﺍ-"
+    },
+    {
+      "source": "-locked",
+      "value": "ﻞﻔﻘﻣ-"
+    },
+    {
+      "source": "-logo",
+      "value": "ﺭﺎﻌﺸﻟﺍ-"
+    },
+    {
+      "source": "-menu-",
+      "value": "-ﺔﻤﺋﺎﻘﻟﺍ-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "0-ﺔﻤﺋﺎﻘﻟﺍ-"
+    },
+    {
+      "source": "-preview-",
+      "value": "-ﺔﻨﻳﺎﻌﻣ-"
+    },
+    {
+      "source": "-reel",
+      "value": "ﺓﺮﻜﺑ-"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  ﺪﻴﻛﺄﺗ"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  ﻙﻮﻫ    +  ﺔﻔﻗﻭ"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  ﺮﺘﺧﺍ"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  ﺮﺘﺧﺍ    B  ﺓﺩﻮﻌﻟﺍ"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  ﺮﺘﺧﺍ    B  ﺔﻋﻮﻤﺠﻤﻟﺍ"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  ﺮﺘﺧﺍ    B  ﻯﻮﺘﺴﻤﻟﺍ ﺪﻳﺪﺤﺗ"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  ﺮﺘﺧﺍ    B  ﻯﻮﺘﺴﻤﻟﺍ ﺪﻳﺪﺤﺗ    +  ﺔﻔﻗﻭ"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  ﺮﺘﺧﺍ    B  ﻢﻟﺍﻮﻋ"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  ﻚﻤﺴﻟﺍ ﺽﺮﻋ    B  ﺓﺩﻮﻌﻟﺍ"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "!ﻦﻴﺋﺪﺘﺒﻤﻠﻟ ﺔﻴﻟﺎﺜﻣ .ﺔﻓﻮﻟﺄﻣ ﻙﺎﻤﺳﺃ ﺎﻬﺑ ﺔﺋﺩﺎﻫ ﺓﺮﻴﺤﺑ"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "!ﻦﻴﺋﺪﺘﺒﻤﻠﻟ ﺔﻴﻟﺎﺜﻣ .ﺔﻓﻮﻟﺄﻤﻟﺍ ﻙﺎﻤﺳﻷﺍ ﻦﻣ ﺪﻳﺪﻌﻟﺍ ﺎﻬﺑ ﺔﺋﺩﺎﻫ ﺓﺮﻴﺤﺑ"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "ﻦﻟﺭﺎﻣ ﺔﻘﻴﺤﺴﻟﺍ"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "ﺔﻋﻮﻤﺠﻤﻟﺍ ﻰﻟﺇ ﻒﺿﺃ"
+    },
+    {
+      "source": "Adjust",
+      "value": "ﻂﺒﺿ"
+    },
+    {
+      "source": "Albacore",
+      "value": "ﺓﺭﻮﻜﺒﻟﺍ"
+    },
+    {
+      "source": "All",
+      "value": "ﻞﻜﻟﺍ"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "64 ـﻟﺍ ﻉﺍﻮﻧﻷﺍ ﻊﻴﻤﺟ ﻑﺎﺸﺘﻛﺍ ﻢﺗ"
+    },
+    {
+      "source": "Amberjack",
+      "value": "ﻻﻮﻳﺮﺴﻟﺍ"
+    },
+    {
+      "source": "Anchovy",
+      "value": "ﺔﺟﻮﺸﻧﻷﺍ"
+    },
+    {
+      "source": "Apply",
+      "value": "ﻖﻴﺒﻄﺗ"
+    },
+    {
+      "source": "Asp",
+      "value": "ﺐﺳﺃ"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "ﻲﺴﻠﻃﻷﺍ ﻥﻮﻤﻠﺴﻟﺍ ﻚﻤﺳ"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": ".ﺓﺭﺎﺘﺨﻤﻟﺍ ﻉﺍﻮﻧﻷﺍ ﺏﺬﺠﻳ"
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": ".ﺔﻴﺴﻴﺋﺮﻟﺍ ﻙﺎﻤﺳﻷﺍ ﺏﺬﺠﻳ"
+    },
+    {
+      "source": "Back",
+      "value": "ﺓﺩﻮﻌﻟﺍ"
+    },
+    {
+      "source": "Bait",
+      "value": "ﻢﻌﻄﻟﺍ"
+    },
+    {
+      "source": "Barbel",
+      "value": "ﻞﺑﺭﺎﺑ"
+    },
+    {
+      "source": "Barracuda",
+      "value": "ﺍﺩﻮﻛﺍﺭﺎﺑ"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "ﻢﺠﻛ {0} :ﺪﻴﺻ ﻞﻀﻓﺃ"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "ﻦﻴﻌﻟﺍ ﺓﺮﻴﺒﻜﻟﺍ ﺔﻧﻮﺘﻟﺍ ﺔﻜﻤﺳ"
+    },
+    {
+      "source": "Black Bream",
+      "value": "ﺩﻮﺳﻷﺍ ﺲﻴﻧﺪﻟﺍ"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "ﺩﻮﺳﻷﺍ ﻦﻟﺭﺎﻤﻟﺍ"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "ﻕﺭﺯﻷﺍ ﻑﺮﻟﺍ"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "ﺀﺎﻗﺭﺰﻟﺍ ﻒﻧﺎﻋﺰﻟﺍ ﻭﺫ ﺔﻧﻮﺘﻟﺍ ﻚﻤﺳ"
+    },
+    {
+      "source": "Bluegill",
+      "value": "ﻡﻮﺸﻴﺨﻟﺍ"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "ﺮﺗﻭﻭ ﻮﻠﺑ ﺞﻴﻠﺧ"
+    },
+    {
+      "source": "Bonito",
+      "value": "ﻮﺘﻴﻧﻮﺑ"
+    },
+    {
+      "source": "Bread",
+      "value": "ﺰﺒﺧ"
+    },
+    {
+      "source": "Bream",
+      "value": "ﺲﻴﻧﺪﻟﺍ"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "ﻙﻭﺮﺑ ﺕﻭﺍﺮﺗ"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "ﺭﻮﺜﻟﺍ ﻲﻨﺑ"
+    },
+    {
+      "source": "Burbot",
+      "value": "ﻁﻮﺑﺮﺒﻟﺍ"
+    },
+    {
+      "source": "Buy",
+      "value": "ﺀﺍﺮﺷ"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "{0} ﺕﻼﻤﻋ ﺀﺍﺮﺸﺑ ﻢﻗ"
+    },
+    {
+      "source": "Cast Line",
+      "value": "ﺓﺭﺎﻨﺴﻟﺍ ﻡﺭﺍ"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": ".ﺭﺰﺠﻟﺍﻭ ﺪﻤﻟﺍﻭ ﻥﺎﺠﻠﺨﻟﺍﻭ ﺔﻴﻧﺎﺟﺮﻤﻟﺍ ﺏﺎﻌﺸﻟﺍ ﻒﺸﻜﺘﺳﺍﻭ ﻞﺣﺎﺴﻟﺍ ﺔﻟﺎﺒﻗ ﻖﻠﻄﻧﺍ"
+    },
+    {
+      "source": "Catch ",
+      "value": "ﺾﺒﻗ"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "ﺔﻜﻤﺴﻟﺍ ﻰﻠﻋ ﺾﺒﻗ"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "(ﻢﺠﻛ {1} ﻞﻀﻓﺃ) ﻢﺠﻛ {0} ﻦﻋ ﺎﻬﻧﺯﻭ ﺪﻳﺰﻳ ﺔﻜﻤﺳ ﺩﺎﻴﻄﺻﺍ"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "({0} ({1} ﻚﻤﺴﻟﺍ ﺪﻴﺻ"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "ﺭﻮﻠﺴﻟﺍ ﻚﻤﺳ ﻢﻌﻃ"
+    },
+    {
+      "source": "Change World",
+      "value": "ﻢﻟﺎﻌﻟﺍ ﺮﻴﻴﻐﺗ"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "ﺓﺎﻨﻘﻟﺍ ﺭﻮﻠﺴﻟﺍ ﻚﻤﺳ"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "ﻢﻌﻄﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": ".ﺮﺠﺘﻤﻟﺍ ﻲﻓ ﻚﻧﻭﺰﺨﻣ ﺀﻞﻣ ﺪﻋﺃ ﻭﺃ ﺮﺧﺁ ﺎﻤﻌﻃ ﺮﺘﺧﺍ"
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": ".ﻚﻧﻭﺰﺨﻣ ﺀﻞﻣ ﺪﻋﺃ ﻭﺃ ﺮﺧﺁ ﺎﻤﻌﻃ ﺮﺘﺧﺍ"
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": ".ﻊﻗﻮﻤﻟﺍ ﺍﺬﻬﻟ ﻦﻴﺒﺳﺎﻨﻤﻟﺍ ﺐﻴﻀﻘﻟﺍﻭ ﻢﻌﻄﻟﺍ ﺮﺘﺧﺍ"
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": ".ﺥﺮﻔﻟﺍ ﻭﺃ ﺮﻴﺻﺍﺮﺼﻠﻟ ﺎﻤﻌﻃ ﺮﺘﺧﺍ"
+    },
+    {
+      "source": "Chub",
+      "value": "ﺏﻮﺸﻟﺍ"
+    },
+    {
+      "source": "Cod",
+      "value": "ﺪﻘﻟﺍ ﻚﻤﺳ"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "{0} :ﺔﻴﻧﺪﻌﻤﻟﺍ ﺕﻼﻤﻌﻟﺍ"
+    },
+    {
+      "source": "Collection",
+      "value": "ﺔﻋﻮﻤﺠﻤﻟﺍ"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "!ﺔﻋﻮﻤﺠﻤﻟﺍ ﺖﻠﻤﺘﻛﺍ"
+    },
+    {
+      "source": "Common",
+      "value": "ﻙﺮﺘﺸﻣ"
+    },
+    {
+      "source": "Common Carp",
+      "value": "ﻊﺋﺎﺸﻟﺍ ﺏﺭﺎﻜﻟﺍ"
+    },
+    {
+      "source": "Complete",
+      "value": "ﻞﻣﺎﻛ"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": ".ﻊﻗﻮﻤﻟﺍ ﺍﺬﻫ ﺢﺘﻔﻟ ﻖﺑﺎﺴﻟﺍ ﻯﻮﺘﺴﻤﻟﺍ ﻞﻤﻛﺃ"
+    },
+    {
+      "source": "Confirm",
+      "value": "ﺪﻴﻛﺄﺗ"
+    },
+    {
+      "source": "Continue",
+      "value": "ﺔﻌﺑﺎﺘﻣ"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "{0}/6 :ﻢﻜﺤﺘﻟﺍ"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "ﻑﻮﻛ ﻝﺍﺭﻮﻛ"
+    },
+    {
+      "source": "Corn",
+      "value": "ﺓﺭﺬﻟﺍ"
+    },
+    {
+      "source": "Credits",
+      "value": "ﺕﺍﺩﺎﻤﺘﻋﻻﺍ"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "ﻉﻭﺪﻟﺍ ﻙﻭﺮﺒﻣ"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "ﻮﻠﺑ ﺐﻳﺩ"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "ﺔﻘﻴﻤﻋ ﺓﺎﻨﻗ"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "ﺭﺎﺤﺒﻟﺍ ﻕﺎﻤﻋﺃ ﻢﻌﻃ"
+    },
+    {
+      "source": "Difficulty",
+      "value": "ﺔﺑﻮﻌﺻ"
+    },
+    {
+      "source": "Discover ",
+      "value": "ﻒﺸﺘﻛﺍ"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "ﻲﻓ ﻉﺍﻮﻧﻷﺍ ﻞﻛ ﻑﺎﺸﺘﻛﺍ"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": ".ﺎﻬﺤﺘﻔﻟ {0} ﻲﻓ ﻉﺍﻮﻧﻷﺍ ﻞﻛ ﻒﺸﺘﻛﺍ"
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻜﻤﺴﻟﺍ ﻒﺸﺘﻛﺍ"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "({0} ({1} ﺓﺪﻳﺪﺠﻟﺍ ﻉﺍﻮﻧﻷﺍ ﻒﺸﺘﻛﺍ"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": ":ﺔﻔﺸﺘﻜﻤﻟﺍ ﻉﺍﻮﻧﻷﺍ"
+    },
+    {
+      "source": "Display Hints",
+      "value": "ﺕﺎﺤﻴﻤﻠﺗ ﺽﺮﻋ"
+    },
+    {
+      "source": "Drift Line",
+      "value": "ﻑﺍﺮﺠﻧﻻﺍ ﻂﺧ"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "{0}/6 :ﺔﻧﺎﺘﻤﻟﺍ"
+    },
+    {
+      "source": "Easy",
+      "value": "ﻞﻬﺳ"
+    },
+    {
+      "source": "Equip",
+      "value": "ﺰﻴﻬﺠﺗ"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "ﺩﻭﺭ ﺰﻴﻬﺠﺗ"
+    },
+    {
+      "source": "Equipped",
+      "value": "ﺓﺰﻬﺠﻣ"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": ".ﺎﻬﻓﺎﺸﺘﻛﻻ ﺓﺪﻳﺪﺟ ﻉﺍﻮﻧﺃﻭ ﻯﻮﻗﺃ ﻙﺎﻤﺳﺃﻭ ﺔﻌﻳﺮﺳ ﻩﺎﻴﻣ"
+    },
+    {
+      "source": "Fish Bait",
+      "value": "ﻚﻤﺴﻟﺍ ﻢﻌﻃ"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "ﻙﺎﻤﺳﻷﺍ ﺔﻋﻮﻤﺠﻣ"
+    },
+    {
+      "source": "Fish Details",
+      "value": "ﻚﻤﺴﻟﺍ ﻞﻴﺻﺎﻔﺗ"
+    },
+    {
+      "source": "Fish On!",
+      "value": "!ﺔﻜﻤﺳ ﺖﻘﻠﻋ"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "ﻚﻤﺴﻟﺍ ﻊﻄﻗ"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "ﺪﻴﺼﻟﺍ ﺔﺒﺼﻗ"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "ﺪﻴﺼﻟﺍ ﻥﺎﺒﻀﻗ"
+    },
+    {
+      "source": "Flounder",
+      "value": "ﺢﻄﻠﻔﻤﻟﺍ ﻚﻤﺴﻟﺍ"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "ﺔﺑﺎﺑﺬﻟﺍ ﻢﻌﻃ"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "ﺓﺮﺋﺎﻄﻟﺍ ﻙﺎﻤﺳﻷﺍ"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "ﺓﺮﺋﺎﻄﻟﺍ ﻙﺎﻤﺳﻷﺍ ﺀﺍﺮﻏﺇ"
+    },
+    {
+      "source": "Focus ring",
+      "value": "ﺰﻴﻛﺮﺘﻟﺍ ﺔﻘﻠﺣ"
+    },
+    {
+      "source": "Free",
+      "value": "ﻲﻧﺎﺠﻣ"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "ﺔﺑﺬﻌﻟﺍ ﻩﺎﻴﻤﻟﺍ ﻞﺒﻃ"
+    },
+    {
+      "source": "Gar",
+      "value": "ﺭﺎﺟ"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "ﻕﻼﻤﻌﻟﺍ ﺭﻮﻠﺴﻟﺍ ﻚﻤﺳ ﻢﻌﻃ"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "ﺐﻫﺬﻤﻟﺍ ﺱﺃﺮﻟﺍ ﻭﺫ ﺲﻴﻧﺪﻟﺍ"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "ﻲﺒﻫﺬﻟﺍ ﻚﻳﺎﺒﻟﺍ"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "ﻲﺒﺸﻌﻟﺍ ﺏﺭﺎﻜﻟﺍ"
+    },
+    {
+      "source": "Grayling",
+      "value": "ﺞﻨﻴﻠﻳﺍﺮﺟ"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": ".ﺔﻴﻠﺤﻤﻟﺍ ﻙﺎﻤﺳﻸﻟ ﻢﻴﻈﻋ"
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": ".ﺓﺮﻴﻐﺼﻟﺍ ﺓﺮﻴﺤﺒﻟﺍ ﻙﺎﻤﺳﻷ ﺔﻌﺋﺍﺭ"
+    },
+    {
+      "source": "Grouper",
+      "value": "ﺭﻮﻣﺎﻬﻟﺍ"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "{0} :ﻞﺋﻮﻤﻟﺍ"
+    },
+    {
+      "source": "Halibut",
+      "value": "ﺕﻮﺒﻠﻬﻟﺍ"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "ﺕﻮﺒﻠﻬﻟﺍ ﻢﻌﻃ"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "ﺪﻴﻌﺴﻟﺍ ﺪﻴﺼﻟﺍ ﺵﺎﻤﻗ"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "ﺀﺎﻨﻴﻤﻟﺍ ﻢﻓ"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": ".ﻙﺎﻤﺳﻷﺍ ﺮﺒﻛﺃ ﻦﻋ ﺎﺜﺤﺑ ﺔﺣﻮﺘﻔﻤﻟﺍ ﻩﺎﻴﻤﻟﺍ ﻰﻟﺇ ﻪﺟﻮﺗ"
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "ﻞﻴﻘﺜﻟﺍ ﻚﻤﺴﻟﺍ ﻢﻌﻃ"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "ﻞﻴﻘﺛ ﺀﺍﺮﻏﺇ"
+    },
+    {
+      "source": "Herring",
+      "value": "ﺔﺠﻧﺮﻟﺍ"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": ".ﺔﻜﻤﺴﻟﺍ ﺐﺤﺴﻟ ﻻﻮﻄﻣ ﻂﻐﺿﺍ"
+    },
+    {
+      "source": "Hook",
+      "value": "ﻙﻮﻫ"
+    },
+    {
+      "source": "Ide",
+      "value": "ﻱﺪﻳﺇ"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "ﺕﺍﺮﺸﺤﻟﺍ ﻢﻌﻃ"
+    },
+    {
+      "source": "Keep",
+      "value": "ﻆﻔﺘﺣﺍ"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "ﺔﻋﻮﻤﺠﻤﻟﺍ ﻰﻟﺇ ﻒﺿﺃ • ﻆﻔﺘﺣﺍ"
+    },
+    {
+      "source": "Keep it released.",
+      "value": ".ﺪﻌﺑ ﻂﻐﻀﺗ ﻻ"
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "ﺮﺤﺒﻟﺍ ﺐﺸﻋ ﺔﻘﻳﺪﺣ"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "ﻲﻜﻠﻤﻟﺍ ﻱﺮﻤﻘﺳﻹﺍ"
+    },
+    {
+      "source": "Lake",
+      "value": "ﺓﺮﻴﺤﺑ"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "ﺩﻭﺭ ﻭﺮﺑ ﺓﺮﻴﺤﺑ"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "ﺕﻭﺍﺮﺗ ﺓﺮﻴﺤﺑ"
+    },
+    {
+      "source": "Language",
+      "value": "ﺔﻐﻠﻟﺍ"
+    },
+    {
+      "source": "Left / Right",
+      "value": "ﻦﻴﻤﻳ / ﺭﺎﺴﻳ"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "ﻦﻴﻤﻳ / ﺭﺎﺴﻳ  ﻂﺒﺿ    A  ﺮﺘﺧﺍ    B  ﺓﺩﻮﻌﻟﺍ"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "ﻱﺭﻮﻄﺳﻷﺍ ﺩﻭﺭ"
+    },
+    {
+      "source": "Let go!",
+      "value": "!ﺭﺰﻟﺍ ﻙﺮﺗﺍ"
+    },
+    {
+      "source": "Level ",
+      "value": "ﻯﻮﺘﺴﻤﻟﺍ"
+    },
+    {
+      "source": "Level Select",
+      "value": "ﻯﻮﺘﺴﻤﻟﺍ ﺪﻳﺪﺤﺗ"
+    },
+    {
+      "source": "Level {0}",
+      "value": "{0} ﻯﻮﺘﺴﻤﻟﺍ"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "ﻦﻓﺎﻫ ﻲﻠﻴﻟ"
+    },
+    {
+      "source": "Live values",
+      "value": "ﺔﻴﺤﻟﺍ ﻢﻴﻘﻟﺍ"
+    },
+    {
+      "source": "Locked",
+      "value": "ﻖﻠﻐﻣ"
+    },
+    {
+      "source": "Lvl. ",
+      "value": ".ﻯﻮﺘﺴﻤﻟﺍ"
+    },
+    {
+      "source": "Mackerel",
+      "value": "ﻞﻳﺮﻛﺎﻤﻟﺍ"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "ﻞﻳﺮﻛﺎﻤﻟﺍ ﻢﻌﻃ"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "ﻲﻫﺎﻣ ﻲﻫﺎﻣ"
+    },
+    {
+      "source": "Map",
+      "value": "ﺔﻄﻳﺮﺧ"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "ﺖﻴﺑ ﻦﻴﻟﺭﺎﻣ"
+    },
+    {
+      "source": "Master Fish",
+      "value": "ﻚﻤﺴﻟﺍ ﺪﻴﺳ"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "ﻚﻤﺴﻟﺍ ﺪﻴﺳ"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "!ﺔﻴﺴﻴﺋﺮﻟﺍ ﺔﻜﻤﺴﻟﺍ ﺩﺎﻴﻄﺻﺍ ﻢﺗ"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "ﺶﻴﻓ ﺪﻴﺴﻟﺍ ﻒﺸﺘﻛﺍ"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "{0}/3 ﺶﻴﻓ ﺮﺘﺳﺎﻣ"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "ﻢﺠﻛ {0} :ﻰﺼﻗﻷﺍ ﺪﺤﻟﺍ"
+    },
+    {
+      "source": "Music Volume",
+      "value": "ﻰﻘﻴﺳﻮﻤﻟﺍ ﻢﺠﺣ"
+    },
+    {
+      "source": "Next Fish",
+      "value": "ﺔﻴﻟﺎﺘﻟﺍ ﺔﻜﻤﺴﻟﺍ"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "‹ ﻚﻤﺴﻟﺍ ﻲﻟﺎﺘﻟﺍ"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "!ﻊﺋﺍﺭ ﺪﻴﺻ"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "ﺔﻧﺰﺨﻣ ﻙﺎﻤﺳﺃ ﺪﺟﻮﺗ ﻻ"
+    },
+    {
+      "source": "Normal",
+      "value": "ﻱﺩﺎﻋ"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "ﻲﻟﺎﻤﺸﻟﺍ ﻚﻳﺎﺑ"
+    },
+    {
+      "source": "Now!",
+      "value": "!ﻥﻵﺍ"
+    },
+    {
+      "source": "OFF",
+      "value": "ﻑﺎﻘﻳﺇ"
+    },
+    {
+      "source": "ON",
+      "value": "ﻞﻴﻐﺸﺗ"
+    },
+    {
+      "source": "Ocean",
+      "value": "ﻂﻴﺤﻤﻟﺍ"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "ﺩﻭﺭ ﻭﺮﺑ ﻦﺷﻭﺃ"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "ﻂﻴﺤﻤﻟﺍ ﺭﺎﺒﺣ"
+    },
+    {
+      "source": "Off",
+      "value": "ﻑﺎﻘﻳﺇ"
+    },
+    {
+      "source": "Oh No!",
+      "value": "!ﻻ ﻩﻭﺃ"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "ﻢﻳﺪﻘﻟﺍ ﺮﺴﺠﻟﺍ"
+    },
+    {
+      "source": "On",
+      "value": "ﻞﻴﻐﺸﺗ"
+    },
+    {
+      "source": "Open Water",
+      "value": "ﺔﺣﻮﺘﻔﻤﻟﺍ ﻩﺎﻴﻤﻟﺍ"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "ﻢﻌﻄﻟﺍ ﺝﺭﺎﺧ"
+    },
+    {
+      "source": "Owned",
+      "value": "ﺔﻛﻮﻠﻤﻣ"
+    },
+    {
+      "source": "Pause",
+      "value": "ﺔﻔﻗﻭ"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "ﺖﻗﺆﻤﻟﺍ ﻑﺎﻘﻳﻹﺍ ﺔﻤﺋﺎﻗ"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "ﻞﺒﻴﺑ ﻞﻴﻐﺸﺗ"
+    },
+    {
+      "source": "Perch",
+      "value": "ﻱﺮﻬﻨﻟﺍ ﺥﺮﻔﻟﺍ"
+    },
+    {
+      "source": "Pine Point",
+      "value": "ﺖﻨﻳﻮﺑ ﻦﻳﺎﺑ"
+    },
+    {
+      "source": "Play",
+      "value": "ﺐﻌﻟﺍ"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "{0} :ﺐﻌﻠﻟﺍ ﺖﻗﻭ"
+    },
+    {
+      "source": "Player",
+      "value": "ﺐﻋﻻ"
+    },
+    {
+      "source": "Pollock",
+      "value": "ﻙﻮﻟﻮﺑ"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "{0}/6 :ﺔﻗﺎﻄﻟﺍ"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": ".ﺀﺍﺮﻀﺨﻟﺍ ﺔﻘﻄﻨﻤﻟﺍ ﻲﻓ ﺮﻤﺣﻷﺍ ﻂﺨﻟﺍ ﻥﻮﻜﻳ ﺎﻣﺪﻨﻋ A ﻰﻠﻋ ﻂﻐﺿﺍ"
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": ".ﺀﺍﺮﻀﺨﻟﺍ ﺔﻘﻄﻨﻤﻟﺍ ﻞﺧﺍﺩ ﺮﻤﺣﻷﺍ ﻂﺨﻟﺍ ﻥﻮﻜﻳ ﺎﻣﺪﻨﻋ A ﻰﻠﻋ ﻂﻐﺿﺍ"
+    },
+    {
+      "source": "Previous Fish",
+      "value": "ﺔﻘﺑﺎﺴﻟﺍ ﺔﻜﻤﺴﻟﺍ"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": ".ﻢﻌﻄﻟﺍ ﺍﺬﻫ ﺢﺘﻔﻟ ﺮﺜﻛﺃ ﻡﺪﻘﺗ"
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": ".ﺐﻴﻀﻘﻟﺍ ﺍﺬﻫ ﺢﺘﻔﻟ ﺮﺜﻛﺃ ﻡﺪﻘﺗ"
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "ﻦﻴﻄﻘﻴﻟﺍ"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "ﺉﺩﺎﻫ ﺊﻃﺎﺷ"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "ﺡﺰﻗ ﺱﻮﻗ ﺕﻭﺍﺮﺗ"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "ﻊﻳﺮﺴﻟﺍ ﻝﻮﺻﻮﻟﺍ"
+    },
+    {
+      "source": "Rare",
+      "value": "ﺭﺩﺎﻧ"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "ﺮﻤﺣﻷﺍ ﻱﺭﻮﺒﻟﺍ"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "ﻙﺭﺎﻧﻮﻣ ﻒﻳﺭ"
+    },
+    {
+      "source": "Refill",
+      "value": "ﺀﻞﻤﻟﺍ ﺓﺩﺎﻋﺇ"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "{0}/10 :ﻲﻘﺒﺘﻤﻟﺍ"
+    },
+    {
+      "source": "Required: ",
+      "value": ":ﺏﻮﻠﻄﻣ"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "{0} ﺕﻼﻤﻋ + :ﺓﺄﻓﺎﻜﻤﻟﺍ"
+    },
+    {
+      "source": "River",
+      "value": "ﺮﻬﻧ"
+    },
+    {
+      "source": "River Dace",
+      "value": "ﺱﺍﺪﻟﺍ ﺮﻬﻧ"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "ﺩﻭﺭ ﺮﺘﺳﺎﻣ ﺮﻬﻧ"
+    },
+    {
+      "source": "River Worm",
+      "value": "ﺮﻬﻨﻟﺍ ﺓﺩﻭﺩ"
+    },
+    {
+      "source": "Roach",
+      "value": "ﻊﺋﺎﺸﻟﺍ ﺵﻭﺮﻟﺍ"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "ﺖﺳﻮﻛ ﻲﻛﻭﺭ"
+    },
+    {
+      "source": "Rudd",
+      "value": "ﺩﻭﺭ"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "ﺔﻴﺗﻮﺻ ﺕﺍﺮﺛﺆﻣ ﻢﺠﺣ"
+    },
+    {
+      "source": "Sailfish",
+      "value": "ﻉﺍﺮﺷ ﻮﺑﺃ ﺔﻜﻤﺳ"
+    },
+    {
+      "source": "Sardine",
+      "value": "ﻦﻳﺩﺮﺴﻟﺍ"
+    },
+    {
+      "source": "Sea",
+      "value": "ﺮﺤﺒﻟﺍ"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "ﺮﺤﺒﻟﺍ ﺹﻭﺭﺎﻗ"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "ﺮﺤﺒﻟﺍ ﻒﺸﻜﺘﺴﻣ ﺐﻴﻀﻗ"
+    },
+    {
+      "source": "Seamount",
+      "value": "ﻱﺮﺤﺒﻟﺍ ﻞﺒﺠﻟﺍ"
+    },
+    {
+      "source": "Select",
+      "value": "ﺮﺘﺧﺍ"
+    },
+    {
+      "source": "Select Bait",
+      "value": "ﻢﻌﻄﻟﺍ ﺩﺪﺣ"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "ﺪﻴﺼﻟﺍ ﺔﺒﺼﻗ ﺩﺪﺣ"
+    },
+    {
+      "source": "Select a Level",
+      "value": "ﻯﻮﺘﺴﻤﻟﺍ ﺩﺪﺣ"
+    },
+    {
+      "source": "Select a World",
+      "value": "ﺎﻤﻟﺎﻋ ﺮﺘﺧﺍ"
+    },
+    {
+      "source": "Sell",
+      "value": "ﻊﻴﺑ"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "ﺔﻧﺰﺨﻤﻟﺍ ﻙﺎﻤﺳﻷﺍ ﻊﻴﺑ"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "{0}+ ﺕﻼﻤﻋ ﻞﺑﺎﻘﻣ ﻊﻴﺒﻟﺍ"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "{0}+ ﺕﻼﻤﻋ ﻞﺑﺎﻘﻣ ﺔﻧﺰﺨﻤﻟﺍ ﻙﺎﻤﺳﻷﺍ ﻊﻴﺑ"
+    },
+    {
+      "source": "Settings",
+      "value": "ﺕﺍﺩﺍﺪﻋﻹﺍ"
+    },
+    {
+      "source": "Shop",
+      "value": "ﻕﻮﺴﺗ"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "ﻲﻀﻔﻟﺍ ﺲﻴﻧﺪﻟﺍ"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "ﺔﻀﻔﻟﺍ ﺕﻻﻼﺷ"
+    },
+    {
+      "source": "Skipjack",
+      "value": "ﺔﺑﺎﺛﻮﻟﺍ"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "ﺮﻴﻐﺻ ﻱﺮﺒﻤﺟ"
+    },
+    {
+      "source": "Snapper",
+      "value": "ﺵﺎﻬﻨﻟﺍ"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "{0}/64 :ﻉﺍﻮﻧﻷﺍ"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "ﻢﻌﻄﻟﺍ ﺮﻨﻴﺒﺳ"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "ﺭﺎﺒﺤﻟﺍ ﻢﻌﻃ"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "ﺔﻳﺍﺪﺒﻟﺍ ﺐﻴﻀﻗ"
+    },
+    {
+      "source": "Sterlet",
+      "value": "ﺖﻴﻟﺮﻴﺘﺳ"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "{0} :ﺔﻧﺰﺨﻤﻟﺍ ﻙﺎﻤﺳﻷﺍ"
+    },
+    {
+      "source": "Strike now",
+      "value": "ﻥﻵﺍ ﺏﺮﺿﺍ"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "ﻚﻠﻤﻟﺍ ﺶﻔﺤﻟﺍ ﻚﻤﺳ"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "ﺮﻴﻴﺑ ﻲﻨﺻ"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "ﺏﻭﺮﻐﻟﺍ ﺓﺮﻴﺤﺑ"
+    },
+    {
+      "source": "Swordfish",
+      "value": "ﻒﻴﺳ ﻮﺑﺃ ﻚﻤﺳ"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "ﻒﻴﺳ ﻮﺑﺃ ﻚﻤﺳ ﺀﺍﺮﻏﺇ"
+    },
+    {
+      "source": "Tench",
+      "value": "ﺶﻨﺘﻟﺍ"
+    },
+    {
+      "source": "The Abyss",
+      "value": "ﺔﻳﻭﺎﻬﻟﺍ"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "ﺔﻜﻤﺴﻟﺍ ﺖﺑﺮﻫ"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "ﺔﻴﻧﺎﺟﺮﻤﻟﺍ ﺭﺰﺠﻟﺍﻭ ﺪﻤﻟﺍ"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "{0} :ﻪﻴﻠﻋ ﺾﺒﻘﻟﺍ ﻢﺗ ﺎﻣ ﻲﻟﺎﻤﺟﺇ"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "{0} :ﻙﺎﻤﺳﻷﺍ ﻲﻟﺎﻤﺟﺇ"
+    },
+    {
+      "source": "Try Again",
+      "value": "ﻯﺮﺧﺃ ﺓﺮﻣ ﻝﻭﺎﺣ"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "ﺔﻧﻮﺘﻟﺍ ﺀﺍﺮﻏﺇ"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "ﻖﻔﺸﻟﺍ ﻚﻨﺑ"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "ﻢﺠﻛ {0}–{1} :ﻲﺟﺫﻮﻤﻨﻟﺍ ﻥﺯﻮﻟﺍ"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "ﺀﺎﻤﻟﺍ ﺖﺤﺗ ﺔﻛﺮﺤﻟﺍ"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "{0} ﺕﻼﻤﻋ :ﺔﻤﻴﻘﻟﺍ"
+    },
+    {
+      "source": "Vibration",
+      "value": "ﺯﺍﺰﺘﻫﻻﺍ"
+    },
+    {
+      "source": "View Fish",
+      "value": "ﻚﻤﺴﻟﺍ ﺽﺮﻋ"
+    },
+    {
+      "source": "Wahoo",
+      "value": "ﻮﻫﺍﻮﻟﺍ"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "…ﺔﻜﻤﺳ ﺾﻌﺗ ﻥﺃ ﺭﺎﻈﺘﻧﺍ ﻲﻓ"
+    },
+    {
+      "source": "Walleye",
+      "value": "ﻥﻮﻠﻟﺍ ﺔﺤﺗﺎﻓ ﺔﻳﺩﺎﻣﺭ ﻦﻴﻌﻟﺍ"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "ﻢﺠﻛ {0} :ﻥﺯﻮﻟﺍ"
+    },
+    {
+      "source": "White Sucker",
+      "value": "ﺀﺎﻀﻴﺒﻟﺍ ﺔﺻﺎﺼﻤﻟﺍ"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "ﺪﻨﻴﺑ ﻑﺎﺼﻔﺼﻟﺍ"
+    },
+    {
+      "source": "Works for",
+      "value": "ﻝ ﻞﻤﻌﻳ"
+    },
+    {
+      "source": "World: {0}",
+      "value": "{0} :ﻢﻟﺎﻌﻟﺍ"
+    },
+    {
+      "source": "Worlds",
+      "value": "ﻢﻟﺍﻮﻋ"
+    },
+    {
+      "source": "Worm",
+      "value": "ﺓﺩﻭﺩ"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  ﻢﻟﺎﻌﻟﺍ ﺮﻴﻴﻐﺗ"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "ﻒﻧﺎﻋﺰﻟﺍ ﺀﺍﺮﻔﺻ"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": ".ﺐﻴﻀﻘﻟﺍ ﺍﺬﻬﻟ ﺔﻴﻧﺪﻌﻤﻟﺍ ﺕﻼﻤﻌﻟﺍ ﻦﻣ ﺪﻳﺰﻤﻟﺍ ﻰﻟﺇ ﺔﺟﺎﺤﺑ ﺖﻧﺃ"
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": ".ﻢﻌﻄﻟﺍ ﺍﺬﻫ ﺀﻞﻣ ﺓﺩﺎﻋﻹ ﺔﻴﻧﺪﻌﻤﻟﺍ ﺕﻼﻤﻌﻟﺍ ﻦﻣ ﺪﻳﺰﻤﻟﺍ ﻰﻟﺇ ﺔﺟﺎﺤﺑ ﺖﻧﺃ"
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": ".ﻚﺑ ﺹﺎﺨﻟﺍ ﺰﻬﺠﻤﻟﺍ ﻢﻌﻄﻟﺍ ﺪﻔﻧ ﺪﻘﻟ"
+    },
+    {
+      "source": "Zander",
+      "value": "ﺭﺪﻧﺍﺯ"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "ﺎﻋﻮﻧ {0} / 16"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} ﻙﺎﻤﺳﺃ"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": ".Abyssal Marlin ﺔﻜﻤﺳ ﺪﻴﺼﻟ ﻦﻴﻟﺭﺎﻣ ﻢﻌﻃ {0}"
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} ﻢﻟﺎﻌﻟﺍ"
+    },
+    {
+      "source": "{0} coins",
+      "value": "{0} ﺕﻼﻤﻋ"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": ".{0} ﺓﺰﻬﺠﻣ"
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{1}/10 ﻢﻌﻄﻟﺍ • ﻰﺼﻗﺃ ﺪﺤﻛ ﻢﺠﻛ {0}"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": ".{2} ﻲﻓ ﻚﻤﺴﻟﺍ ﺪﻴﺼﻟ {0} {1}"
+    },
+    {
+      "source": "‹  Previous",
+      "value": "ﻖﺑﺎﺳ  >"
+    }
+  ]
+}

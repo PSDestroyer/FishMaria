@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (cấp +1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ Vị trí hiện tại, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ hồ sơ. Đã khám phá (tiếp theo) +"
+    },
+    {
+      "source": " Fish",
+      "value": "cá"
+    },
+    {
+      "source": " New Species",
+      "value": "Loài mới"
+    },
+    {
+      "source": " World   ›",
+      "value": "Thế giới >"
+    },
+    {
+      "source": " coins",
+      "value": "đồng xu"
+    },
+    {
+      "source": " kg",
+      "value": "kg"
+    },
+    {
+      "source": " to unlock.",
+      "value": "để mở khóa."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Tạm dừng"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Progress.caught) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", quay lại,"
+    },
+    {
+      "source": "-art",
+      "value": "-nghệ thuật"
+    },
+    {
+      "source": "-chrome",
+      "value": "-chrome"
+    },
+    {
+      "source": "-controls",
+      "value": "-điều khiển"
+    },
+    {
+      "source": "-empty",
+      "value": "-trống"
+    },
+    {
+      "source": "-focus",
+      "value": "-tập trung"
+    },
+    {
+      "source": "-lake",
+      "value": "-hồ"
+    },
+    {
+      "source": "-location-",
+      "value": "-vị trí-"
+    },
+    {
+      "source": "-locked",
+      "value": "-bị khóa"
+    },
+    {
+      "source": "-logo",
+      "value": "-logo"
+    },
+    {
+      "source": "-menu-",
+      "value": "-thực đơn-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-menu-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-xem trước-"
+    },
+    {
+      "source": "-reel",
+      "value": "-cuộn"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Xác nhận"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Móc    +  Tạm dừng"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  chọn"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  chọn    B  Quay lại"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  chọn    B  Bộ sưu tập"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  chọn    B  Chọn cấp độ"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  chọn    B  Chọn cấp độ    +  Tạm dừng"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  chọn    B  thế giới"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Xem cá    B  Quay lại"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Một mặt hồ yên bình với những đàn cá quen thuộc. Hoàn hảo cho người mới bắt đầu!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Một mặt hồ yên bình với nhiều loài cá quen thuộc. Hoàn hảo cho người mới bắt đầu!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Marlin vực thẳm"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Thêm vào bộ sưu tập"
+    },
+    {
+      "source": "Adjust",
+      "value": "điều chỉnh"
+    },
+    {
+      "source": "Albacore",
+      "value": "Albacore"
+    },
+    {
+      "source": "All",
+      "value": "Tất cả"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Tất cả 64 loài được phát hiện"
+    },
+    {
+      "source": "Amberjack",
+      "value": "hổ phách"
+    },
+    {
+      "source": "Anchovy",
+      "value": "Cá cơm"
+    },
+    {
+      "source": "Apply",
+      "value": "Áp dụng"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "Cá hồi Đại Tây Dương"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Thu hút các loài chọn lọc."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Thu hút cá chủ."
+    },
+    {
+      "source": "Back",
+      "value": "Quay lại"
+    },
+    {
+      "source": "Bait",
+      "value": "Mồi"
+    },
+    {
+      "source": "Barbel",
+      "value": "Barbel"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barracuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Sản lượng đánh bắt tốt nhất: {0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "Cá ngừ mắt to"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Cá tráp đen"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Marlin đen"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "kệ màu xanh"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "Cá ngừ vây xanh"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Bluegill"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Vịnh Bluewater"
+    },
+    {
+      "source": "Bonito",
+      "value": "Bonito"
+    },
+    {
+      "source": "Bread",
+      "value": "bánh mì"
+    },
+    {
+      "source": "Bream",
+      "value": "Cá tráp"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Cá hồi Brook"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Đầu bò nâu"
+    },
+    {
+      "source": "Burbot",
+      "value": "Burbot"
+    },
+    {
+      "source": "Buy",
+      "value": "Mua"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Mua bằng đồng xu {0}"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Thả câu"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Ra khơi và khám phá các rạn san hô, vịnh nhỏ và thủy triều."
+    },
+    {
+      "source": "Catch ",
+      "value": "Bắt"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Bắt một con cá"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Bắt được con cá trên {0} kg (tốt nhất là {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Bắt cá {0} ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Mồi cá trê"
+    },
+    {
+      "source": "Change World",
+      "value": "Thay đổi thế giới"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Cá trê kênh"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Chọn mồi"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Chọn mồi khác hoặc nạp lại hàng của bạn trong cửa hàng."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Chọn mồi khác hoặc nạp lại kho của bạn."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Chọn mồi và cần câu phù hợp với vị trí này."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Chọn mồi cho Roach hoặc Perch."
+    },
+    {
+      "source": "Chub",
+      "value": "Chub"
+    },
+    {
+      "source": "Cod",
+      "value": "Cá tuyết"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Tiền xu: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Bộ sưu tập"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Bộ sưu tập hoàn tất!"
+    },
+    {
+      "source": "Common",
+      "value": "chung"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Cá chép"
+    },
+    {
+      "source": "Complete",
+      "value": "Hoàn thành"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Hoàn thành cấp độ trước để mở khóa vị trí này."
+    },
+    {
+      "source": "Confirm",
+      "value": "Xác nhận"
+    },
+    {
+      "source": "Continue",
+      "value": "Tiếp tục"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Điều khiển: {0}/6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Vịnh San Hô"
+    },
+    {
+      "source": "Corn",
+      "value": "ngô"
+    },
+    {
+      "source": "Credits",
+      "value": "Tín dụng"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "Cá chép"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Màu xanh đậm"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Kênh sâu"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Mồi biển sâu"
+    },
+    {
+      "source": "Difficulty",
+      "value": "độ khó"
+    },
+    {
+      "source": "Discover ",
+      "value": "Khám phá"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Khám phá mọi loài trong"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Khám phá mọi loài trong {0} để mở khóa."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Khám phá loài cá bậc thầy"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Khám phá loài mới {0} ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Loài được phát hiện:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Hiển thị gợi ý"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Đường trôi"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Độ bền: {0}/6"
+    },
+    {
+      "source": "Easy",
+      "value": "Dễ dàng"
+    },
+    {
+      "source": "Equip",
+      "value": "Trang bị"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Thanh trang bị"
+    },
+    {
+      "source": "Equipped",
+      "value": "Được trang bị"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Nước nhanh, cá mạnh hơn và các loài mới để khám phá."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Mồi cá"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Bộ sưu tập cá"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Chi tiết cá"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Cá cắn câu rồi!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "miếng cá"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Cần câu"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Cần Câu"
+    },
+    {
+      "source": "Flounder",
+      "value": "Cá bơn"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Mồi ruồi"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Cá chuồn"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Mồi cá chuồn"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Vòng lấy nét"
+    },
+    {
+      "source": "Free",
+      "value": "miễn phí"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "Cá Trống Nước Ngọt"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Mồi câu cá trê khổng lồ"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Cá tráp đầu vàng"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Golden Pike"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "Cá trắm cỏ"
+    },
+    {
+      "source": "Grayling",
+      "value": "Grayling"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Tuyệt vời cho cá địa phương."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Tuyệt vời cho cá hồ nhỏ."
+    },
+    {
+      "source": "Grouper",
+      "value": "Cá mú"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Môi trường sống: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "Cá bơn"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Mồi cá bơn"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Canvas câu cá vui vẻ"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Cửa Cảng"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Đi vào vùng nước mở để tìm kiếm những con cá lớn nhất."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Mồi cá nặng"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Thu hút nặng"
+    },
+    {
+      "source": "Herring",
+      "value": "Cá trích"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Giữ nút để thu dây."
+    },
+    {
+      "source": "Hook",
+      "value": "Móc"
+    },
+    {
+      "source": "Ide",
+      "value": "Ide"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Mồi côn trùng"
+    },
+    {
+      "source": "Keep",
+      "value": "Giữ"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Giữ lại • Thêm vào Bộ sưu tập"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Chưa bấm vội."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "vườn tảo bẹ"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "Cá thu vua"
+    },
+    {
+      "source": "Lake",
+      "value": "hồ"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Hồ Pro Rod"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "Hồ cá hồi"
+    },
+    {
+      "source": "Language",
+      "value": "Ngôn ngữ"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Trái / Phải"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Trái / Phải  điều chỉnh    A  chọn    B  Quay lại"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Cây gậy huyền thoại"
+    },
+    {
+      "source": "Let go!",
+      "value": "Thả nút ra!"
+    },
+    {
+      "source": "Level ",
+      "value": "Cấp độ"
+    },
+    {
+      "source": "Level Select",
+      "value": "Chọn cấp độ"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Cấp độ {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Lily Haven"
+    },
+    {
+      "source": "Live values",
+      "value": "Giá trị sống"
+    },
+    {
+      "source": "Locked",
+      "value": "Đã khóa"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Cấp độ."
+    },
+    {
+      "source": "Mackerel",
+      "value": "Cá thu"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Mồi cá thu"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "Bản đồ"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Mồi Marlin"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Cá bậc thầy"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Cá bậc thầy"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Thầy bắt cá rồi!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Master Fish được phát hiện"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Cá Thầy {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Tối đa: {0} kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Âm lượng nhạc"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Cá tiếp theo"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Cá tiếp theo >"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Câu được cá rồi!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Không có cá dự trữ"
+    },
+    {
+      "source": "Normal",
+      "value": "Bình thường"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Bắc Pike"
+    },
+    {
+      "source": "Now!",
+      "value": "Bây giờ!"
+    },
+    {
+      "source": "OFF",
+      "value": "TẮT"
+    },
+    {
+      "source": "ON",
+      "value": "BẬT"
+    },
+    {
+      "source": "Ocean",
+      "value": "đại dương"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Thanh chuyên nghiệp Ocean"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "mực đại dương"
+    },
+    {
+      "source": "Off",
+      "value": "Tắt"
+    },
+    {
+      "source": "Oh No!",
+      "value": "Ồ Không!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Cầu Cũ"
+    },
+    {
+      "source": "On",
+      "value": "Bật"
+    },
+    {
+      "source": "Open Water",
+      "value": "Nước mở"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Hết mồi"
+    },
+    {
+      "source": "Owned",
+      "value": "Sở hữu"
+    },
+    {
+      "source": "Pause",
+      "value": "Tạm dừng"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Trình đơn tạm dừng"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Chạy sỏi"
+    },
+    {
+      "source": "Perch",
+      "value": "Cá rô châu Âu"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Điểm thông"
+    },
+    {
+      "source": "Play",
+      "value": "Chơi"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Thời gian chơi: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Người chơi"
+    },
+    {
+      "source": "Pollock",
+      "value": "Pollock"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Công suất: {0}/6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Nhấn A khi đường màu đỏ nằm trong vùng màu xanh lá cây."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Nhấn A khi đường màu đỏ nằm trong vùng màu xanh lá cây."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Trước Cá"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Tiến xa hơn để mở khóa mồi này."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Tiến xa hơn để mở khóa thanh này."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Bí ngô"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Bờ biển yên tĩnh"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "Cá hồi cầu vồng"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Tiếp cận nhanh"
+    },
+    {
+      "source": "Rare",
+      "value": "hiếm"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "Cá đối đỏ"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Reef Monarch"
+    },
+    {
+      "source": "Refill",
+      "value": "Nạp tiền"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Còn lại: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "bắt buộc:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Phần thưởng: + xu {0}"
+    },
+    {
+      "source": "River",
+      "value": "sông"
+    },
+    {
+      "source": "River Dace",
+      "value": "Sông Đắc"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "Thanh chủ sông"
+    },
+    {
+      "source": "River Worm",
+      "value": "Giun sông"
+    },
+    {
+      "source": "Roach",
+      "value": "Cá roach"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Bờ biển đá"
+    },
+    {
+      "source": "Rudd",
+      "value": "Rudd"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "Khối lượng SFX"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Cá cờ"
+    },
+    {
+      "source": "Sardine",
+      "value": "Cá mòi"
+    },
+    {
+      "source": "Sea",
+      "value": "Biển"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "Cá chẽm"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Thanh thám hiểm biển"
+    },
+    {
+      "source": "Seamount",
+      "value": "Đường nối"
+    },
+    {
+      "source": "Select",
+      "value": "chọn"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Chọn mồi"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Chọn cần câu"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Chọn một cấp độ"
+    },
+    {
+      "source": "Select a World",
+      "value": "Chọn một thế giới"
+    },
+    {
+      "source": "Sell",
+      "value": "Bán"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Bán cá dự trữ"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Bán với giá +{0} xu"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Bán cá được lưu trữ với giá +{0} xu"
+    },
+    {
+      "source": "Settings",
+      "value": "Cài đặt"
+    },
+    {
+      "source": "Shop",
+      "value": "cửa hàng"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Cá tráp bạc"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Thác Bạc"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Cá ngừ vằn"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Tôm Nhỏ"
+    },
+    {
+      "source": "Snapper",
+      "value": "Cá hồng"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Loài: {0}/64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Mồi quay"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Mồi mực"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Thanh khởi đầu"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Sterlet"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Cá được lưu trữ: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Tấn công ngay bây giờ"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Cá tầm vua"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Bến tàu đầy nắng"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Hồ hoàng hôn"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Cá kiếm"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Mồi cá kiếm"
+    },
+    {
+      "source": "Tench",
+      "value": "Tench"
+    },
+    {
+      "source": "The Abyss",
+      "value": "Vực thẳm"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "Cá trốn thoát"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Rạn san hô thủy triều"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Tổng số bắt được: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Tổng số cá: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Thử lại"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Mồi cá ngừ"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Ngân hàng Chạng vạng"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Trọng lượng điển hình: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Chuyển động dưới nước"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Giá trị: đồng xu {0}"
+    },
+    {
+      "source": "Vibration",
+      "value": "Rung"
+    },
+    {
+      "source": "View Fish",
+      "value": "Xem cá"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Đang chờ cá cắn câu…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Walleye"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Trọng lượng: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "White Sucker"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Cây liễu uốn cong"
+    },
+    {
+      "source": "Works for",
+      "value": "Hoạt động cho"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Thế giới: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "thế giới"
+    },
+    {
+      "source": "Worm",
+      "value": "sâu"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Thay đổi thế giới"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "Cá vây vàng"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Bạn cần nhiều tiền hơn cho cây gậy này."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Bạn cần nhiều tiền hơn để nạp lại mồi này."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Mồi trang bị của bạn đã hết."
+    },
+    {
+      "source": "Zander",
+      "value": "Zander"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 loài"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "Cá {0} / {1}"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlin Mồi để câu cá Marlin Abyssal."
+    },
+    {
+      "source": "{0} World",
+      "value": "Thế giới {0}"
+    },
+    {
+      "source": "{0} coins",
+      "value": "đồng xu {0}"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "Trang bị {0}."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg tối đa • Mồi {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} để câu cá tại {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "<  Trước"
+    }
+  ]
+}

@@ -19,6 +19,7 @@ namespace HappyFishing
 
         private SaveManager saveManager;
         private FishingProfile profile;
+        private readonly FishingLocalization language = new FishingLocalization();
         private Screen screen;
         private Screen pausedScreen;
         private Screen shopReturn;
@@ -84,6 +85,7 @@ namespace HappyFishing
                 MarkDirty();
             }
             profile.Initialize();
+            language.Select(profile.language);
             world = inspectedWorld = Mathf.Clamp(profile.selectedWorld, 0, 3);
             CreateView();
             CreateAudio();
@@ -189,6 +191,9 @@ namespace HappyFishing
             if (!CompleteLevelIfReady()) Show(Screen.Cast);
         }
 
+        private string Tr(string source) => language.Text(source);
+        private string Tr(string source, params object[] args) => language.Format(source, args);
+
         private bool CheckFishingGear()
         {
             int rod = FishingContent.RequiredRod(world, level);
@@ -197,7 +202,7 @@ namespace HappyFishing
                 rodReturn = Screen.Cast;
                 inspectedRod = rod;
                 string action = profile.ownedRods[rod] ? "Equip" : "Buy";
-                Show(Screen.Rods, $"{action} the {FishingContent.Rods[rod]} to fish at {CurrentLocation}.");
+                Show(Screen.Rods, Tr("{0} the {1} to fish at {2}.", Tr(action), Tr(FishingContent.Rods[rod]), Tr(CurrentLocation)));
                 return false;
             }
 
@@ -208,7 +213,7 @@ namespace HappyFishing
                 baitReturn = Screen.Cast;
                 inspectedBait = marlinBait;
                 string action = profile.baitStock[marlinBait] == 0 ? "Refill" : "Equip";
-                Show(Screen.Bait, $"{action} Marlin Bait to fish for the Abyssal Marlin.");
+                Show(Screen.Bait, Tr("{0} Marlin Bait to fish for the Abyssal Marlin.", Tr(action)));
                 return false;
             }
             return true;

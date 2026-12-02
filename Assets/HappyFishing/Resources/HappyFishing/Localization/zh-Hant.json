@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+（等級+1）+"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ 目前位置, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ 簡介. 發現（下一個） +"
+    },
+    {
+      "source": " Fish",
+      "value": "魚"
+    },
+    {
+      "source": " New Species",
+      "value": "新物種"
+    },
+    {
+      "source": " World   ›",
+      "value": "世界 ›"
+    },
+    {
+      "source": " coins",
+      "value": "硬幣"
+    },
+    {
+      "source": " kg",
+      "value": "公斤"
+    },
+    {
+      "source": " to unlock.",
+      "value": "解鎖。"
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  暫停"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", 進度.caught) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", 回來,"
+    },
+    {
+      "source": "-art",
+      "value": "-藝術"
+    },
+    {
+      "source": "-chrome",
+      "value": "-鉻"
+    },
+    {
+      "source": "-controls",
+      "value": "-控制"
+    },
+    {
+      "source": "-empty",
+      "value": "-空"
+    },
+    {
+      "source": "-focus",
+      "value": "-焦點"
+    },
+    {
+      "source": "-lake",
+      "value": "-湖"
+    },
+    {
+      "source": "-location-",
+      "value": "-地點-"
+    },
+    {
+      "source": "-locked",
+      "value": "-鎖定"
+    },
+    {
+      "source": "-logo",
+      "value": "-標誌"
+    },
+    {
+      "source": "-menu-",
+      "value": "-菜單-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-菜單-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-預覽-"
+    },
+    {
+      "source": "-reel",
+      "value": "-捲軸"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  確認"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  鉤子    +  暫停"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  選擇"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  選擇    B  返回"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  選擇    B  收藏"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  選擇    B  等級選擇"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  選擇    B  等級選擇    +  暫停"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  選擇    B  世界"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  觀魚    B  返回"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "寧靜的湖水裡有熟悉的魚。非常適合初學者！"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "寧靜的湖水裡有許多熟悉的魚。非常適合初學者！"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "深海馬林魚"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "加入收藏"
+    },
+    {
+      "source": "Adjust",
+      "value": "調整"
+    },
+    {
+      "source": "Albacore",
+      "value": "長鰭鮪魚"
+    },
+    {
+      "source": "All",
+      "value": "全部"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "已發現全部 64 種"
+    },
+    {
+      "source": "Amberjack",
+      "value": "鰤魚"
+    },
+    {
+      "source": "Anchovy",
+      "value": "鳳尾魚"
+    },
+    {
+      "source": "Apply",
+      "value": "申請"
+    },
+    {
+      "source": "Asp",
+      "value": "天門冬胺酸"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "大西洋鮭魚"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "吸引特定物種。"
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "吸引魚大師。"
+    },
+    {
+      "source": "Back",
+      "value": "返回"
+    },
+    {
+      "source": "Bait",
+      "value": "誘餌"
+    },
+    {
+      "source": "Barbel",
+      "value": "觸鬚"
+    },
+    {
+      "source": "Barracuda",
+      "value": "梭魚"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "最佳捕獲量：{0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "大眼鮪魚"
+    },
+    {
+      "source": "Black Bream",
+      "value": "黑鯛"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "黑馬林魚"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "藍色架子"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "藍鰭鮪魚"
+    },
+    {
+      "source": "Bluegill",
+      "value": "藍鰓太陽魚"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "藍水灣"
+    },
+    {
+      "source": "Bonito",
+      "value": "鰹魚"
+    },
+    {
+      "source": "Bread",
+      "value": "麵包"
+    },
+    {
+      "source": "Bream",
+      "value": "歐鯿"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "溪鱒"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "魚種： 褐牛頭魚"
+    },
+    {
+      "source": "Burbot",
+      "value": "江鱈"
+    },
+    {
+      "source": "Buy",
+      "value": "購買"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "購買 {0} 硬幣"
+    },
+    {
+      "source": "Cast Line",
+      "value": "拋竿"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "離開海岸，探索珊瑚礁、海灣和潮汐。"
+    },
+    {
+      "source": "Catch ",
+      "value": "抓住"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "釣到一條魚"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "釣到一條超過{0}公斤的魚（最好是{1}公斤）"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "釣到{0}魚（{1}）"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "鯰魚餌"
+    },
+    {
+      "source": "Change World",
+      "value": "改變世界"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "斑點叉尾鮰"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "選擇誘餌"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "選擇其他魚餌或在商店補充庫存。"
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "選擇其他誘餌或補充您的庫存。"
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "選擇適合該位置的魚餌和魚竿。"
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "選擇蟑螂或鱸魚的誘餌。"
+    },
+    {
+      "source": "Chub",
+      "value": "鰱魚"
+    },
+    {
+      "source": "Cod",
+      "value": "鱈魚"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "硬幣：{0}"
+    },
+    {
+      "source": "Collection",
+      "value": "收藏"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "收藏完畢！"
+    },
+    {
+      "source": "Common",
+      "value": "常見"
+    },
+    {
+      "source": "Common Carp",
+      "value": "鯉魚"
+    },
+    {
+      "source": "Complete",
+      "value": "完成"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "完成上一關即可解鎖該位置。"
+    },
+    {
+      "source": "Confirm",
+      "value": "確認"
+    },
+    {
+      "source": "Continue",
+      "value": "繼續"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "控制：{0}/6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "珊瑚灣"
+    },
+    {
+      "source": "Corn",
+      "value": "玉米"
+    },
+    {
+      "source": "Credits",
+      "value": "製作人員"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "鯽魚"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "深藍"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "深水道"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "深海魚餌"
+    },
+    {
+      "source": "Difficulty",
+      "value": "難度"
+    },
+    {
+      "source": "Discover ",
+      "value": "發現"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "發現每一個物種"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "發現 {0} 中的每個物種並解鎖。"
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "發現魚大師"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "發現{0}新種（{1}）"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "發現物種："
+    },
+    {
+      "source": "Display Hints",
+      "value": "顯示提示"
+    },
+    {
+      "source": "Drift Line",
+      "value": "漂移線"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "耐久性：{0}/6"
+    },
+    {
+      "source": "Easy",
+      "value": "簡單"
+    },
+    {
+      "source": "Equip",
+      "value": "裝備"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "裝備棒"
+    },
+    {
+      "source": "Equipped",
+      "value": "裝備齊全"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "流速快的水，更強的魚，還有新物種等待發現。"
+    },
+    {
+      "source": "Fish Bait",
+      "value": "魚餌"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "魚系列"
+    },
+    {
+      "source": "Fish Details",
+      "value": "魚的詳細信息"
+    },
+    {
+      "source": "Fish On!",
+      "value": "魚上鉤了！"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "魚片"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "釣竿"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "釣竿"
+    },
+    {
+      "source": "Flounder",
+      "value": "比目魚"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "蒼蠅誘餌"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "飛魚"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "飛魚餌"
+    },
+    {
+      "source": "Focus ring",
+      "value": "對焦環"
+    },
+    {
+      "source": "Free",
+      "value": "免費"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "淡水鼓魚"
+    },
+    {
+      "source": "Gar",
+      "value": "雀鱔"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "巨型鯰魚餌"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "金頭鯛"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "金梭魚"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "草魚"
+    },
+    {
+      "source": "Grayling",
+      "value": "河鱒"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "非常適合當地魚類。"
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "非常適合小湖魚。"
+    },
+    {
+      "source": "Grouper",
+      "value": "石斑魚"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "棲息環境：{0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "大比目魚"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "大比目魚餌"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "快樂釣魚畫布"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "港口口"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "進入開放水域尋找最大的魚。"
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "重魚餌"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "重餌"
+    },
+    {
+      "source": "Herring",
+      "value": "鯡魚"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "按住收線。"
+    },
+    {
+      "source": "Hook",
+      "value": "鉤子"
+    },
+    {
+      "source": "Ide",
+      "value": "井魚"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "昆蟲誘餌"
+    },
+    {
+      "source": "Keep",
+      "value": "保留"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "保留 • 新增至收藏"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "先別按。"
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "海帶花園"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "鯖魚"
+    },
+    {
+      "source": "Lake",
+      "value": "湖"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "湖臨棒"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "湖鱒魚"
+    },
+    {
+      "source": "Language",
+      "value": "語言"
+    },
+    {
+      "source": "Left / Right",
+      "value": "左/右"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "左/右  調整    A  選擇    B  返回"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "傳奇棒"
+    },
+    {
+      "source": "Let go!",
+      "value": "放開！"
+    },
+    {
+      "source": "Level ",
+      "value": "等級"
+    },
+    {
+      "source": "Level Select",
+      "value": "等級選擇"
+    },
+    {
+      "source": "Level {0}",
+      "value": "等級{0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "莉莉港"
+    },
+    {
+      "source": "Live values",
+      "value": "即時值"
+    },
+    {
+      "source": "Locked",
+      "value": "鎖定"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "等級。"
+    },
+    {
+      "source": "Mackerel",
+      "value": "鯖魚"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "鯖魚餌"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "魚種：鯕魚"
+    },
+    {
+      "source": "Map",
+      "value": "地圖"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "馬林魚餌"
+    },
+    {
+      "source": "Master Fish",
+      "value": "魚大師"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "魚大師"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "魚大師釣到了！"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "魚大師發現了"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "魚大師 {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "最大：{0}公斤"
+    },
+    {
+      "source": "Music Volume",
+      "value": "音樂音量"
+    },
+    {
+      "source": "Next Fish",
+      "value": "下一條魚"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "下一條魚 ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "釣得好！"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "沒有儲存魚"
+    },
+    {
+      "source": "Normal",
+      "value": "正常"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "白斑狗魚"
+    },
+    {
+      "source": "Now!",
+      "value": "現在！"
+    },
+    {
+      "source": "OFF",
+      "value": "關閉"
+    },
+    {
+      "source": "ON",
+      "value": "開"
+    },
+    {
+      "source": "Ocean",
+      "value": "海洋"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "海洋專業棒"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "海洋魷魚"
+    },
+    {
+      "source": "Off",
+      "value": "關閉"
+    },
+    {
+      "source": "Oh No!",
+      "value": "哦不！"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "老橋"
+    },
+    {
+      "source": "On",
+      "value": "開"
+    },
+    {
+      "source": "Open Water",
+      "value": "開放水域"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "脫離誘餌"
+    },
+    {
+      "source": "Owned",
+      "value": "擁有"
+    },
+    {
+      "source": "Pause",
+      "value": "暫停"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "暫停選單"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "卵石跑"
+    },
+    {
+      "source": "Perch",
+      "value": "河鱸"
+    },
+    {
+      "source": "Pine Point",
+      "value": "松點"
+    },
+    {
+      "source": "Play",
+      "value": "玩"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "遊玩時間：{0}"
+    },
+    {
+      "source": "Player",
+      "value": "玩家"
+    },
+    {
+      "source": "Pollock",
+      "value": "鱈魚"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "功率：{0}/6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "當紅線位於綠色區域時按 A。"
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "當紅線位於綠色區域內時按 A。"
+    },
+    {
+      "source": "Previous Fish",
+      "value": "上一條魚"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "進一步取得進展以解鎖此誘餌。"
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "進一步進展以解鎖該桿。"
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "南瓜子"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "安靜的海岸"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "虹鱒魚"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "快速到達"
+    },
+    {
+      "source": "Rare",
+      "value": "稀有"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "紅鯔魚"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "帝王珊瑚"
+    },
+    {
+      "source": "Refill",
+      "value": "補充裝"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "剩餘：{0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "要求："
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "獎勵：+{0}金幣"
+    },
+    {
+      "source": "River",
+      "value": "河"
+    },
+    {
+      "source": "River Dace",
+      "value": "鯪魚"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "河流大師棒"
+    },
+    {
+      "source": "River Worm",
+      "value": "河蟲"
+    },
+    {
+      "source": "Roach",
+      "value": "擬鯉"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "岩石海岸"
+    },
+    {
+      "source": "Rudd",
+      "value": "陸克魚"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "音效音量"
+    },
+    {
+      "source": "Sailfish",
+      "value": "旗魚"
+    },
+    {
+      "source": "Sardine",
+      "value": "沙丁魚"
+    },
+    {
+      "source": "Sea",
+      "value": "海"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "鱸魚"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "海洋探險棒"
+    },
+    {
+      "source": "Seamount",
+      "value": "海山"
+    },
+    {
+      "source": "Select",
+      "value": "選擇"
+    },
+    {
+      "source": "Select Bait",
+      "value": "選擇誘餌"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "選擇釣竿"
+    },
+    {
+      "source": "Select a Level",
+      "value": "選擇等級"
+    },
+    {
+      "source": "Select a World",
+      "value": "選擇一個世界"
+    },
+    {
+      "source": "Sell",
+      "value": "出售"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "出售儲存的魚"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "出售 +{0} 幣"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "出售儲存的魚以獲得+{0}金幣"
+    },
+    {
+      "source": "Settings",
+      "value": "設定"
+    },
+    {
+      "source": "Shop",
+      "value": "商店"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "銀鯛"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "銀瀑布"
+    },
+    {
+      "source": "Skipjack",
+      "value": "鰹魚"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "小蝦"
+    },
+    {
+      "source": "Snapper",
+      "value": "鯛魚"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "品種：{0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "旋轉誘餌"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "魷魚餌"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "啟動桿"
+    },
+    {
+      "source": "Sterlet",
+      "value": "小鱘魚"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "儲存魚：{0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "立即罷工"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "鱘魚王"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "陽光碼頭"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "日落湖"
+    },
+    {
+      "source": "Swordfish",
+      "value": "劍魚"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "劍魚誘餌"
+    },
+    {
+      "source": "Tench",
+      "value": "丁鰍"
+    },
+    {
+      "source": "The Abyss",
+      "value": "深淵"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "魚逃走了"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "潮汐礁"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "捕獲總數：{0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "魚總數：{0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "再試一次"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "鮪魚誘餌"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "暮光銀行"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "典型重量：{0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "水下運動"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "價值：{0}幣"
+    },
+    {
+      "source": "Vibration",
+      "value": "振動"
+    },
+    {
+      "source": "View Fish",
+      "value": "觀魚"
+    },
+    {
+      "source": "Wahoo",
+      "value": "瓦胡"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "等待魚兒咬鉤…"
+    },
+    {
+      "source": "Walleye",
+      "value": "斑眼魚"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "重量：{0}公斤"
+    },
+    {
+      "source": "White Sucker",
+      "value": "白吸鱼"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "柳灣"
+    },
+    {
+      "source": "Works for",
+      "value": "适用于"
+    },
+    {
+      "source": "World: {0}",
+      "value": "世界：{0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "世界"
+    },
+    {
+      "source": "Worm",
+      "value": "蠕蟲"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  改變世界"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "黃鰭鮪魚"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "你需要更多的硬幣來購買這根魚竿。"
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "您需要更多的硬幣來補充這個誘餌。"
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "您配備的誘餌已用完。"
+    },
+    {
+      "source": "Zander",
+      "value": "梭鱸"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0}/16种"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} 鱼"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} 馬林魚 釣深淵馬林魚的魚餌。"
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} 世界"
+    },
+    {
+      "source": "{0} coins",
+      "value": "{0} 枚金幣"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} 装备。"
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} 最大公斤 • 誘餌 {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} 釣魚 {2}。"
+    },
+    {
+      "source": "‹  Previous",
+      "value": "<  以前的"
+    }
+  ]
+}

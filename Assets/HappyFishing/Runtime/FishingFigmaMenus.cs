@@ -29,7 +29,7 @@ namespace HappyFishing
             {
                 FigmaArt("light-panel", new Rect(292, 220, 696, 269), figmaLive);
                 FigmaText(331, 252, 618, 182,
-                    screen == Screen.Credits ? "Happy Fishing\n\nConcept, visual design and artwork\nMaria Racila" :
+                    screen == Screen.Credits ? GameTitle + "\n\nConcept, visual design and artwork\nMaria Racila" :
                     "All 64 species discovered", 36, "Baloo2-Bold");
                 if (screen == Screen.Credits) back = () => Show(Screen.Title);
                 else
@@ -73,6 +73,7 @@ namespace HappyFishing
             AddFigmaSetting(new Rect(693, 215, 408, 36), d => draftEffects = Mathf.Clamp01(draftEffects + d * .05f));
             AddFigmaSetting(new Rect(697, 282, 298, 42), _ => draftVibration = !draftVibration);
             AddFigmaSetting(new Rect(699, 355, 298, 42), _ => draftEasy = !draftEasy);
+            AddFigmaSetting(new Rect(699, 427, 298, 42), d => draftLanguage = FishingLocalization.Cycle(draftLanguage, d));
             AddFigmaSetting(new Rect(699, 500, 298, 42), _ => draftHints = !draftHints);
             back = () => Show(settingsReturn);
             FigmaAction(new Rect(312, 576, 315, 69), "Back", back, "Figma/controller-b");
@@ -101,6 +102,8 @@ namespace HappyFishing
             profile.vibration = draftVibration;
             profile.hints = draftHints;
             profile.easy = draftEasy;
+            profile.language = FishingLocalization.Code(draftLanguage);
+            language.Select(profile.language);
             if (!profile.vibration) pad?.ResetHaptics();
             UpdateAudio();
             MarkDirty();
@@ -114,6 +117,12 @@ namespace HappyFishing
             Volume(693, 224, 1010, 202, draftEffects);
             Toggle(697, 282, draftVibration, "ON", "OFF");
             Toggle(699, 355, draftEasy, "Easy", "Normal");
+            Panel(new Rect(734, 431, 220, 33), new Color32(178, 214, 238, 255), figmaLive);
+            Text languageValue = FigmaText(734, 425, 220, 44, FishingLocalization.Name(draftLanguage), 24, "Nunito-ExtraBold");
+            languageValue.font = FishingLocalization.LoadFont(draftLanguage) ?? languageValue.font;
+            languageValue.resizeTextForBestFit = true;
+            languageValue.resizeTextMinSize = 14;
+            languageValue.resizeTextMaxSize = 24;
             Toggle(699, 500, draftHints, "ON", "OFF");
         }
 
@@ -350,7 +359,7 @@ namespace HappyFishing
                 if (figmaLive)
                     FigmaAction(bounds, name, apply, icon: filter == collectionFilter ? "Motion/check" : null, fontSize: 24);
                 else
-                    Button(bounds, filter == collectionFilter ? "✓ " + name : name, apply);
+                    Button(bounds, filter == collectionFilter ? "✓ " + Tr(name) : name, apply);
             }
         }
 

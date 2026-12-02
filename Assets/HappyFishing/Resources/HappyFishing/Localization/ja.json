@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (レベル + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ 現在の場所、34、"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ プロフィール.発見(次へ) +"
+    },
+    {
+      "source": " Fish",
+      "value": "魚"
+    },
+    {
+      "source": " New Species",
+      "value": "新種"
+    },
+    {
+      "source": " World   ›",
+      "value": "世界 ›"
+    },
+    {
+      "source": " coins",
+      "value": "コイン"
+    },
+    {
+      "source": " kg",
+      "value": "kg"
+    },
+    {
+      "source": " to unlock.",
+      "value": "ロックを解除します。"
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  一時停止"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": "、Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": "、進行状況.捕獲) +"
+    },
+    {
+      "source": ", back, ",
+      "value": "、戻る、"
+    },
+    {
+      "source": "-art",
+      "value": "-アート"
+    },
+    {
+      "source": "-chrome",
+      "value": "-クロム"
+    },
+    {
+      "source": "-controls",
+      "value": "-コントロール"
+    },
+    {
+      "source": "-empty",
+      "value": "-空"
+    },
+    {
+      "source": "-focus",
+      "value": "-フォーカス"
+    },
+    {
+      "source": "-lake",
+      "value": "-湖"
+    },
+    {
+      "source": "-location-",
+      "value": "-場所-"
+    },
+    {
+      "source": "-locked",
+      "value": "-ロックされた"
+    },
+    {
+      "source": "-logo",
+      "value": "-ロゴ"
+    },
+    {
+      "source": "-menu-",
+      "value": "-メニュー-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-メニュー-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-プレビュー-"
+    },
+    {
+      "source": "-reel",
+      "value": "-リール"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  確認する"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  フック    +  一時停止"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  選択"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  選択    B  戻る"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  選択    B  コレクション"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  選択    B  レベルセレクト"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  選択    B  レベルセレクト    +  一時停止"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  選択    B  世界"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  魚を見る    B  戻る"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "身近な魚が生息する穏やかな湖。初心者に最適！"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "身近な魚がたくさんいる穏やかな湖。初心者に最適！"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "魚種：アビサルカジキ"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "コレクションに追加"
+    },
+    {
+      "source": "Adjust",
+      "value": "調整する"
+    },
+    {
+      "source": "Albacore",
+      "value": "魚種：ビンナガ"
+    },
+    {
+      "source": "All",
+      "value": "すべて"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "全64種を発見"
+    },
+    {
+      "source": "Amberjack",
+      "value": "魚種：カンパチ"
+    },
+    {
+      "source": "Anchovy",
+      "value": "魚種：カタクチイワシ"
+    },
+    {
+      "source": "Apply",
+      "value": "申し込む"
+    },
+    {
+      "source": "Asp",
+      "value": "魚種：アスプ"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "魚種：アトランティックサーモン"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "選ばれた種を誘引します。"
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "マスターフィッシュを引き寄せます。"
+    },
+    {
+      "source": "Back",
+      "value": "戻る"
+    },
+    {
+      "source": "Bait",
+      "value": "餌"
+    },
+    {
+      "source": "Barbel",
+      "value": "魚種：バーベル"
+    },
+    {
+      "source": "Barracuda",
+      "value": "魚種：カマス"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "最高の釣果: {0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "魚種：メバチマグロ"
+    },
+    {
+      "source": "Black Bream",
+      "value": "魚種：黒鯛"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "魚種：クロカジキ"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "ブルーシェルフ"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "魚種：クロマグロ"
+    },
+    {
+      "source": "Bluegill",
+      "value": "魚種：ブルーギル"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "ブルーウォーター ベイ"
+    },
+    {
+      "source": "Bonito",
+      "value": "魚種：カツオ"
+    },
+    {
+      "source": "Bread",
+      "value": "パン"
+    },
+    {
+      "source": "Bream",
+      "value": "魚種：鯛"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "魚種：ブルックトラウト"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "魚種：ブラウンブルヘッド"
+    },
+    {
+      "source": "Burbot",
+      "value": "魚種：バーボット"
+    },
+    {
+      "source": "Buy",
+      "value": "購入する"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "{0}コインで購入"
+    },
+    {
+      "source": "Cast Line",
+      "value": "竿を投げる"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "海岸から沖に出て、サンゴ礁、入り江、潮汐を探索してください。"
+    },
+    {
+      "source": "Catch ",
+      "value": "キャッチ"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "魚を捕まえる"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "{0} kgを超える魚を釣る（ベスト {1} kg）"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "{0} の魚を釣る ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "ナマズの餌"
+    },
+    {
+      "source": "Change World",
+      "value": "世界を変える"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "魚種：チャネルナマズ"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "餌を選ぶ"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "別の餌を選択するか、ショップの在庫を補充してください。"
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "別の餌を選択するか、ストックを補充してください。"
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "その場所に適した餌と竿を選んでください。"
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "ゴキブリまたはスズキの餌を選択してください。"
+    },
+    {
+      "source": "Chub",
+      "value": "魚種：マサバ"
+    },
+    {
+      "source": "Cod",
+      "value": "魚種：タラ"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "コイン: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "コレクション"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "コレクションコンプリート！"
+    },
+    {
+      "source": "Common",
+      "value": "共通"
+    },
+    {
+      "source": "Common Carp",
+      "value": "魚種：コイ"
+    },
+    {
+      "source": "Complete",
+      "value": "完了"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "この場所のロックを解除するには、前のレベルを完了してください。"
+    },
+    {
+      "source": "Confirm",
+      "value": "確認する"
+    },
+    {
+      "source": "Continue",
+      "value": "続ける"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "コントロール：{0}/6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "コーラル コーブ"
+    },
+    {
+      "source": "Corn",
+      "value": "トウモロコシ"
+    },
+    {
+      "source": "Credits",
+      "value": "クレジット"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "魚種：フナ"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "ディープブルー"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "ディープチャンネル"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "深海の餌"
+    },
+    {
+      "source": "Difficulty",
+      "value": "難易度"
+    },
+    {
+      "source": "Discover ",
+      "value": "発見する"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "あらゆる種を発見してください"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "{0} のすべての種を発見してロックを解除しましょう。"
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "マスターフィッシュを発見する"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "{0} 新種 ({1}) を発見"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "発見された種:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "ヒントを表示する"
+    },
+    {
+      "source": "Drift Line",
+      "value": "ドリフトライン"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "耐久性：{0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "簡単"
+    },
+    {
+      "source": "Equip",
+      "value": "装備する"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "ロッドを装備する"
+    },
+    {
+      "source": "Equipped",
+      "value": "装備済み"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "速い水流、より強い魚、そして発見される新種。"
+    },
+    {
+      "source": "Fish Bait",
+      "value": "魚の餌"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "魚のコレクション"
+    },
+    {
+      "source": "Fish Details",
+      "value": "魚の詳細"
+    },
+    {
+      "source": "Fish On!",
+      "value": "魚がかかった！"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "魚の切り身"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "釣り竿"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "釣り竿"
+    },
+    {
+      "source": "Flounder",
+      "value": "魚種：ヒラメ"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "フライベイト"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "魚種：トビウオ"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "トビウオ ルアー"
+    },
+    {
+      "source": "Focus ring",
+      "value": "フォーカスリング"
+    },
+    {
+      "source": "Free",
+      "value": "無料"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "魚種：淡水ドラム"
+    },
+    {
+      "source": "Gar",
+      "value": "魚種：ガー"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "巨大ナマズの餌"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "魚種：金目鯛"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "魚種：ゴールデンパイク"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "魚種：ソウギョ"
+    },
+    {
+      "source": "Grayling",
+      "value": "魚種：グレイリング"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "地元の魚に最適です。"
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "小さな湖の魚に最適です。"
+    },
+    {
+      "source": "Grouper",
+      "value": "魚種：ハタ"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "生息地: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "魚種：オヒョウ"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "オヒョウの餌"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "ハッピーフィッシングキャンバス"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "港の口"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "最大の魚を求めてオープンウォーターへ向かいます。"
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "重い魚の餌"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "ヘビールアー"
+    },
+    {
+      "source": "Herring",
+      "value": "魚種：ニシン"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "長押しで巻き取る。"
+    },
+    {
+      "source": "Hook",
+      "value": "フック"
+    },
+    {
+      "source": "Ide",
+      "value": "魚種：イデ"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "虫餌"
+    },
+    {
+      "source": "Keep",
+      "value": "キープする"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "保持する • コレクションに追加"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "まだ押さないで。"
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "昆布園"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "魚種：キングサバ"
+    },
+    {
+      "source": "Lake",
+      "value": "湖"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "レイクプロロッド"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "魚種：レイクトラウト"
+    },
+    {
+      "source": "Language",
+      "value": "言語"
+    },
+    {
+      "source": "Left / Right",
+      "value": "左/右"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "左/右  調整する    A  選択    B  戻る"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "伝説のロッド"
+    },
+    {
+      "source": "Let go!",
+      "value": "ボタンを離して！"
+    },
+    {
+      "source": "Level ",
+      "value": "レベル"
+    },
+    {
+      "source": "Level Select",
+      "value": "レベルセレクト"
+    },
+    {
+      "source": "Level {0}",
+      "value": "レベル {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "リリー・ヘブン"
+    },
+    {
+      "source": "Live values",
+      "value": "生きた価値観"
+    },
+    {
+      "source": "Locked",
+      "value": "ロックされています"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "レベル"
+    },
+    {
+      "source": "Mackerel",
+      "value": "魚種：サバ"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "サバの餌"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "魚種：シイラ"
+    },
+    {
+      "source": "Map",
+      "value": "地図"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "カジキの餌"
+    },
+    {
+      "source": "Master Fish",
+      "value": "マスターフィッシュ"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "マスターフィッシュ"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "マスター魚が釣れました！"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "マスターフィッシュ発見"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "マスターフィッシュ {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "最大: {0} kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "音楽の音量"
+    },
+    {
+      "source": "Next Fish",
+      "value": "次の魚"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "次の魚 ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "ナイスキャッチ！"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "魚の保管禁止"
+    },
+    {
+      "source": "Normal",
+      "value": "ノーマル"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "魚種：ノーザンパイク"
+    },
+    {
+      "source": "Now!",
+      "value": "さあ！"
+    },
+    {
+      "source": "OFF",
+      "value": "オフ"
+    },
+    {
+      "source": "ON",
+      "value": "オン"
+    },
+    {
+      "source": "Ocean",
+      "value": "オーシャン"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "オーシャンプロロッド"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "オーシャンイカ"
+    },
+    {
+      "source": "Off",
+      "value": "オフ"
+    },
+    {
+      "source": "Oh No!",
+      "value": "ああ、いや！"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "古い橋"
+    },
+    {
+      "source": "On",
+      "value": "オン"
+    },
+    {
+      "source": "Open Water",
+      "value": "オープンウォーター"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "餌がなくなった"
+    },
+    {
+      "source": "Owned",
+      "value": "所有"
+    },
+    {
+      "source": "Pause",
+      "value": "一時停止"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "一時停止メニュー"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "ペブル ラン"
+    },
+    {
+      "source": "Perch",
+      "value": "ヨーロピアンパーチ"
+    },
+    {
+      "source": "Pine Point",
+      "value": "パインポイント"
+    },
+    {
+      "source": "Play",
+      "value": "遊ぶ"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "再生時間: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "プレーヤー"
+    },
+    {
+      "source": "Pollock",
+      "value": "魚種：スケトウダラ"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "パワー: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "赤い線が緑のゾーンに入ったらAを押します。"
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "赤い線が緑のゾーン内に入ったらAを押します。"
+    },
+    {
+      "source": "Previous Fish",
+      "value": "前の魚"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "さらに進んでこの餌のロックを解除します。"
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "さらに進むとこのロッドのロックが解除されます。"
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "魚種：パンプキンシード"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "静かな海岸"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "魚種：ニジマス"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "ラピッドリーチ"
+    },
+    {
+      "source": "Rare",
+      "value": "珍しい"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "魚種：アカボラ"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "魚種：リーフモナーク"
+    },
+    {
+      "source": "Refill",
+      "value": "リフィル"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "残り：{0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "必須:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "報酬: +{0}コイン"
+    },
+    {
+      "source": "River",
+      "value": "川"
+    },
+    {
+      "source": "River Dace",
+      "value": "魚種：ウグイ"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "リバーマスターロッド"
+    },
+    {
+      "source": "River Worm",
+      "value": "リバーワーム"
+    },
+    {
+      "source": "Roach",
+      "value": "ローチ"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "ロッキーコースト"
+    },
+    {
+      "source": "Rudd",
+      "value": "魚種：ラッド"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "効果音ボリューム"
+    },
+    {
+      "source": "Sailfish",
+      "value": "魚種：バショウカジキ"
+    },
+    {
+      "source": "Sardine",
+      "value": "魚種：イワシ"
+    },
+    {
+      "source": "Sea",
+      "value": "海"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "魚種：シーバス"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "シーエクスプローラーロッド"
+    },
+    {
+      "source": "Seamount",
+      "value": "海山"
+    },
+    {
+      "source": "Select",
+      "value": "選択"
+    },
+    {
+      "source": "Select Bait",
+      "value": "餌を選ぶ"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "釣り竿を選ぶ"
+    },
+    {
+      "source": "Select a Level",
+      "value": "レベルを選択してください"
+    },
+    {
+      "source": "Select a World",
+      "value": "ワールドを選択してください"
+    },
+    {
+      "source": "Sell",
+      "value": "売る"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "保管された魚を販売する"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "+{0}コインで売る"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "保管されている魚を +{0} コインで売る"
+    },
+    {
+      "source": "Settings",
+      "value": "設定"
+    },
+    {
+      "source": "Shop",
+      "value": "ショップ"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "魚種：銀鯛"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "シルバー フォールズ"
+    },
+    {
+      "source": "Skipjack",
+      "value": "魚種：カツオ"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "小エビ"
+    },
+    {
+      "source": "Snapper",
+      "value": "魚種：フエダイ"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "種族：{0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "スピナーベイト"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "イカの餌"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "スターターロッド"
+    },
+    {
+      "source": "Sterlet",
+      "value": "魚種：スターレット"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "保管魚：{0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "今すぐストライク"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "魚種：チョウザメキング"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "サニーピア"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "サンセットレイク"
+    },
+    {
+      "source": "Swordfish",
+      "value": "魚種：メカジキ"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "カジキのルアー"
+    },
+    {
+      "source": "Tench",
+      "value": "魚種：テンチ"
+    },
+    {
+      "source": "The Abyss",
+      "value": "アビス"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "魚が逃げた"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "タイダルリーフ"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "捕獲総数: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "合計魚数: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "もう一度試してください"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "マグロルアー"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "トワイライトバンク"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "一般的な重量: {0} ～ {1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "水中移動"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "価値: {0} コイン"
+    },
+    {
+      "source": "Vibration",
+      "value": "振動"
+    },
+    {
+      "source": "View Fish",
+      "value": "魚を見る"
+    },
+    {
+      "source": "Wahoo",
+      "value": "魚種：ワフー"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "アタリを待っています…"
+    },
+    {
+      "source": "Walleye",
+      "value": "魚種：スケトウダラ"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "重量: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "魚種：ホワイトサッカー"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "ウィローベンド"
+    },
+    {
+      "source": "Works for",
+      "value": "のために働く"
+    },
+    {
+      "source": "World: {0}",
+      "value": "ワールド: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "世界"
+    },
+    {
+      "source": "Worm",
+      "value": "ワーム"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  世界を変える"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "魚種：キハダ"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "このロッドにはもっとコインが必要です。"
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "この餌を補充するにはさらに多くのコインが必要です。"
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "装備している餌がなくなりました。"
+    },
+    {
+      "source": "Zander",
+      "value": "魚種：ザンダー"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16種"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} 魚"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} 深海カジキを釣るためのカジキ餌。"
+    },
+    {
+      "source": "{0} World",
+      "value": "{0}ワールド"
+    },
+    {
+      "source": "{0} coins",
+      "value": "{0}コイン"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0}搭載。"
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg max • ベイト {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} を {2} で釣ります。"
+    },
+    {
+      "source": "‹  Previous",
+      "value": "<  前の"
+    }
+  ]
+}

@@ -6,6 +6,8 @@ namespace HappyFishing
 {
     internal sealed partial class FishingGame
     {
+        private const string GameTitle = "Fishy Pop";
+
         // Inner edge of the track in the Figma reel frame.
         private const float ReelFillWidth = 902f;
         private const float ReelFillHeight = 83f;
@@ -27,8 +29,7 @@ namespace HappyFishing
         {
             Background(dim: false);
             Panel(new Rect(55, 42, 411, 611), new Color32(6, 40, 65, 225));
-            Art(new Rect(79, 58, 362, 110), "logo");
-            Label(new Rect(63, 147, 395, 87), "Happy Fishing", 55, Gold, title: true);
+            Art(new Rect(69, 53, 382, 196), "Figma/screen1-logo");
             (string name, Action action)[] items =
             {
                 ("Play", () => { fromMap = false; OpenWorlds(); }),
@@ -55,7 +56,7 @@ namespace HappyFishing
                     {
                         if (!profile.WorldOpen(index))
                         {
-                            Show(Screen.Worlds, "Discover every species in " + FishingContent.Worlds[index - 1] + " to unlock.");
+                            Show(Screen.Worlds, Tr("Discover every species in {0} to unlock.", Tr(FishingContent.Worlds[index - 1])));
                             return;
                         }
                         inspectedWorld = index;
@@ -63,7 +64,7 @@ namespace HappyFishing
                         Show(Screen.Levels);
                     }, available ? Blue : Ink, preview: () => PreviewWorld(index));
                 WorldIcon(new Rect(11, 5, 244, 201), i, card.transform);
-                Label(new Rect(4, 204, 258, 38), available ? profile.Discovered(i) + " / 16 species" : "Locked", 24,
+                Label(new Rect(4, 204, 258, 38), available ? Tr("{0} / 16 species", profile.Discovered(i)) : "Locked", 24,
                     available ? White : Muted, parent: card.transform, title: true);
             }
             Panel(new Rect(117, 455, 1046, 129), Ink);
@@ -84,14 +85,14 @@ namespace HappyFishing
         private void PreviewWorld(int index)
         {
             inspectedWorld = index;
-            detailTitle.text = FishingContent.Worlds[index];
-            detailBody.text = FishingContent.WorldDescriptions[index];
+            LocalizeLabel(detailTitle, FishingContent.Worlds[index]);
+            LocalizeLabel(detailBody, FishingContent.WorldDescriptions[index]);
         }
 
         private void DrawLevels()
         {
             Background();
-            Header("Select a Level", FishingContent.Worlds[inspectedWorld] + " World");
+            Header("Select a Level", Tr("{0} World", Tr(FishingContent.Worlds[inspectedWorld])));
             for (int i = 0; i < 6; i++)
             {
                 int index = i;
@@ -104,7 +105,7 @@ namespace HappyFishing
                     }, available ? Blue : Ink, preview: () => PreviewLevel(index));
                 Rect thumbnail = new Rect(5, 5, 171, 100);
                 LocationArt(thumbnail, inspectedWorld, i, card.transform, preview: true);
-                Label(new Rect(4, 105, 173, 34), available ? "Level " + (i + 1) : "Locked", 22, available ? Gold : Muted,
+                Label(new Rect(4, 105, 173, 34), available ? Tr("Level {0}", i + 1) : "Locked", 22, available ? Gold : Muted,
                     parent: card.transform, title: true);
                 Label(new Rect(4, 138, 173, 33), FishingContent.Locations[inspectedWorld][i], 17, White, parent: card.transform);
             }
@@ -121,12 +122,13 @@ namespace HappyFishing
             inspectedLevel = index;
             LevelRecord record = profile.levels[inspectedWorld * 6 + index];
             string discovery = index == 5 ? (record.masterKept ? "Master Fish discovered" : "Discover the Master Fish") :
-                "Discover " + FishingContent.DiscoveryGoal(index) + " new species (" + record.newSpecies + ")";
-            detailTitle.text = FishingContent.Locations[inspectedWorld][index] + (record.complete ? "  •  Complete" : "");
-            detailBody.text = "Catch " + FishingContent.CatchGoal(index) + " fish (" + record.caught + ")     •     " + discovery
-                + "\nCatch a fish over " + FishingContent.WeightGoal(inspectedWorld, index).ToString("0.0") + " kg"
-                + " (best " + record.best.ToString("0.0") + " kg)"
-                + "\nReward  +" + FishingContent.Reward(inspectedWorld, index) + " coins";
+                Tr("Discover {0} new species ({1})", FishingContent.DiscoveryGoal(index), record.newSpecies);
+            LocalizeLabel(detailTitle, Tr(FishingContent.Locations[inspectedWorld][index]) + (record.complete ? "  •  " + Tr("Complete") : ""));
+            LocalizeLabel(detailBody, Tr("Catch {0} fish ({1})", FishingContent.CatchGoal(index), record.caught)
+                + "  •  " + Tr(discovery)
+                + "\n" + Tr("Catch a fish over {0} kg (best {1} kg)",
+                    FishingContent.WeightGoal(inspectedWorld, index).ToString("0.0"), record.best.ToString("0.0"))
+                + "\n" + Tr("Reward: +{0} coins", FishingContent.Reward(inspectedWorld, index)));
         }
 
         private void DrawFishing()
@@ -139,7 +141,7 @@ namespace HappyFishing
                 Button(new Rect(926, 423, 282, 61), "Cast Line", Cast, fontSize: 30);
                 Button(new Rect(926, 502, 282, 53), "Choose Bait", () => OpenBait(Screen.Cast));
                 Button(new Rect(926, 352, 282, 53), "Fishing Rod", () => OpenRods(Screen.Cast));
-                Footer("A  Select    B  Level Select    +  Pause", Progress.caught + " / " + FishingContent.CatchGoal(level) + " fish",
+                Footer("A  Select    B  Level Select    +  Pause", Tr("{0} / {1} fish", Progress.caught, FishingContent.CatchGoal(level)),
                     ReturnToLevels);
                 return;
             }
@@ -159,7 +161,7 @@ namespace HappyFishing
             }
 
             Panel(new Rect(224, 227, 832, 342), Ink);
-            string title = IsMaster ? "Master Fish  •  " + (phase + 1) + " / 3" : "Fish On!";
+            string title = IsMaster ? Tr("Master Fish {0} / 3", phase + 1) : "Fish On!";
             Label(new Rect(248, 244, 784, 85), title, 57, Gold, title: true);
             track = Panel(new Rect(324, 364, 632, 48), Blue).rectTransform;
             zone = Panel(new Rect(0, 3, 0, 42), Green, track).rectTransform;
@@ -179,11 +181,12 @@ namespace HappyFishing
             if (!designed)
                 Panel(new Rect(180, 360, 950, 115), Ink, parent);
             if (IsMaster)
-                FigmaText(39, 110, 310, 44, "Master Fish  3 / 3", 30, "LilitaOne-Regular",
+                FigmaText(39, 110, 310, 44, Tr("Master Fish {0} / 3", 3), 30, "LilitaOne-Regular",
                     FigmaGold, TextAnchor.MiddleLeft, parent, outline: true);
             reelLine = Panel(new Rect(640, 278, 2, 40), FigmaWhite, parent);
             reelingFish = Art(new Rect(640, 290, 120, 68), "Swimming/fish" + world,
                 GridUv(species, 4, 4), parent, false);
+            reelingFish.color = new Color(0f, 0f, 0f, .65f);
             reelFill = DrawReelFill(parent, "Figma/reel-fill-green", ref reelSafeSprite).rectTransform;
             reelYellowFill = DrawReelFill(parent, "Figma/reel-fill-yellow", ref reelYellowSprite);
             reelRedFill = DrawReelFill(parent, "Figma/reel-fill-red", ref reelRedSprite);
@@ -237,7 +240,7 @@ namespace HappyFishing
         {
             bool needsRelease = ReelNeedsRelease;
             reelInputGlyph.gameObject.SetActive(!needsRelease || reeling);
-            reelInstruction.text = needsRelease ? (reeling ? "Let go!" : "Keep it released.") : "Hold to reel.";
+            reelInstruction.text = Tr(needsRelease ? (reeling ? "Let go!" : "Keep it released.") : "Hold to reel.");
             reelInstruction.color = needsRelease && reeling ? FigmaGold : FigmaWhite;
             const float yellowTension = .38f;
             float yellowAmount = Mathf.InverseLerp(ReelSafeTension, yellowTension, lineTension);
@@ -300,10 +303,10 @@ namespace HappyFishing
             CatchIllustration(fishBounds, world, species);
             Label(new Rect(637, 231, 400, 82), FishingContent.Species[world][species], 38, White, title: true);
             Label(new Rect(637, 321, 400, 108),
-                "Weight   " + weight.ToString("0.0") + " kg\nValue   " + value + " coins\n" + (IsMaster ? "Master Fish" : species >= 9 ? "Rare" : "Common"),
+                Tr("Weight: {0} kg", weight.ToString("0.0")) + "\n" + Tr("Value: {0} coins", value) + "\n" + Tr(IsMaster ? "Master Fish" : species >= 9 ? "Rare" : "Common"),
                 24, White);
             Button(new Rect(278, 498, 346, 67), "Keep  •  Add to Collection", () => ResolveCatch(true));
-            Button(new Rect(656, 498, 346, 67), "Sell  •  +" + value + " coins", () => ResolveCatch(false));
+            Button(new Rect(656, 498, 346, 67), Tr("Sell for +{0} coins", value), () => ResolveCatch(false));
             Footer("A  Confirm");
         }
 
@@ -327,7 +330,7 @@ namespace HappyFishing
         private void DrawPause()
         {
             Background(fishing: true);
-            Header("Pause Menu", CurrentWorld + "  •  " + CurrentLocation);
+            Header("Pause Menu", Tr(CurrentWorld) + "  •  " + Tr(CurrentLocation));
             (string name, Action action)[] items =
             {
                 ("Continue", () => Show(pausedScreen)),
@@ -343,9 +346,9 @@ namespace HappyFishing
             int discovered = 0;
             for (int i = 0; i < 4; i++) discovered += profile.Discovered(i);
             int seconds = profile.playSeconds + Mathf.FloorToInt(totalPlayTime);
-            Label(new Rect(592, 258, 510, 292), "Coins:  " + profile.coins.ToString("N0") + "\n\nTotal Fish:  " + profile.totalFish
-                + "\n\nSpecies:  " + discovered + " / 64\n\nWorld:  " + CurrentWorld
-                + "\n\nPlay Time:  " + TimeSpan.FromSeconds(seconds).ToString(@"hh\:mm\:ss"), 24, White, TextAnchor.MiddleLeft);
+            Label(new Rect(592, 258, 510, 292), Tr("Coins: {0}", profile.coins.ToString("N0")) + "\n\n" + Tr("Total fish: {0}", profile.totalFish)
+                + "\n\n" + Tr("Species: {0} / 64", discovered) + "\n\n" + Tr("World: {0}", Tr(CurrentWorld))
+                + "\n\n" + Tr("Play time: {0}", TimeSpan.FromSeconds(seconds).ToString(@"hh\:mm\:ss")), 24, White, TextAnchor.MiddleLeft);
             Footer("A  Select    B / +  Resume", leave: () => Show(pausedScreen));
         }
 
@@ -355,8 +358,8 @@ namespace HappyFishing
             Header("Level Complete!", CurrentLocation);
             Panel(new Rect(348, 164, 584, 384), Ink);
             Label(new Rect(383, 182, 514, 276),
-                "Fish Caught        " + Progress.caught + "\n\nNew Species        " + Progress.newSpecies
-                + "\n\nBest Catch        " + Progress.best.ToString("0.0") + " kg\n\nCoins Earned        " + Progress.coins,
+                Tr("Fish caught: {0}", Progress.caught) + "\n\n" + Tr("New species: {0}", Progress.newSpecies)
+                + "\n\n" + Tr("Best catch: {0} kg", Progress.best.ToString("0.0")) + "\n\n" + Tr("Coins earned: {0}", Progress.coins),
                 25, White);
             DrawResultUnlockIcon(new Rect(399, 464, 68, 62), page);
             Label(new Rect(456, 468, 378, 52), level < 5 ? "New bait unlocked" : "Master Fish collected", 28, Gold, title: true);
@@ -401,8 +404,8 @@ namespace HappyFishing
             Background();
             Header("Credits");
             Panel(new Rect(311, 172, 658, 382), Ink);
-            Label(new Rect(335, 202, 610, 88), "Happy Fishing", 55, Gold, title: true);
-            Label(new Rect(335, 319, 610, 153), "Concept, visual design and artwork\nMaria Racila\n\nMade with Unity", 26, White);
+            Label(new Rect(335, 202, 610, 88), GameTitle, 55, Gold, title: true);
+            Label(new Rect(335, 319, 610, 153), Tr("Concept, visual design and artwork") + "\nMaria Racila\n\n" + Tr("Made with Unity"), 26, White);
             Button(new Rect(499, 572, 282, 58), "Back", () => Show(Screen.Title));
             Footer("B  Back", leave: () => Show(Screen.Title));
         }

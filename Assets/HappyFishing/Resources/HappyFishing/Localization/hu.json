@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (+1 szint) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ Jelenlegi hely, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ profil.Felfedezve(következő) +"
+    },
+    {
+      "source": " Fish",
+      "value": "Hal"
+    },
+    {
+      "source": " New Species",
+      "value": "Új fajok"
+    },
+    {
+      "source": " World   ›",
+      "value": "világ ›"
+    },
+    {
+      "source": " coins",
+      "value": "érméket"
+    },
+    {
+      "source": " kg",
+      "value": "kg"
+    },
+    {
+      "source": " to unlock.",
+      "value": "feloldásához."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Szünet"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Haladás.fogott) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", vissza,"
+    },
+    {
+      "source": "-art",
+      "value": "-art"
+    },
+    {
+      "source": "-chrome",
+      "value": "- króm"
+    },
+    {
+      "source": "-controls",
+      "value": "-vezérlők"
+    },
+    {
+      "source": "-empty",
+      "value": "-üres"
+    },
+    {
+      "source": "-focus",
+      "value": "- fókusz"
+    },
+    {
+      "source": "-lake",
+      "value": "- tó"
+    },
+    {
+      "source": "-location-",
+      "value": "-helyszín-"
+    },
+    {
+      "source": "-locked",
+      "value": "-zárva"
+    },
+    {
+      "source": "-logo",
+      "value": "-logó"
+    },
+    {
+      "source": "-menu-",
+      "value": "-menü-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-menü-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-előnézet-"
+    },
+    {
+      "source": "-reel",
+      "value": "-tekercs"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Erősítse meg"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Horog    +  Szünet"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Válassza ki"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Válassza ki    B  Vissza"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Válassza ki    B  Gyűjtemény"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Válassza ki    B  Szint kiválasztása"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Válassza ki    B  Szint kiválasztása    +  Szünet"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Válassza ki    B  Világok"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  View Fish    B  Vissza"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Békés tó ismerős halakkal. Kezdőknek tökéletes!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Békés tó sok ismerős hallal. Kezdőknek tökéletes!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Abyssal Marlin"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Hozzáadás a gyűjteményhez"
+    },
+    {
+      "source": "Adjust",
+      "value": "Állítsa be"
+    },
+    {
+      "source": "Albacore",
+      "value": "germon"
+    },
+    {
+      "source": "All",
+      "value": "Mind"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Mind a 64 fajt felfedezték"
+    },
+    {
+      "source": "Amberjack",
+      "value": "Amberjack"
+    },
+    {
+      "source": "Anchovy",
+      "value": "Szardella"
+    },
+    {
+      "source": "Apply",
+      "value": "Alkalmazni"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "Atlanti-óceáni lazac"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Vonzza a kiválasztott fajokat."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Vonzza a Mesterhalat."
+    },
+    {
+      "source": "Back",
+      "value": "Vissza"
+    },
+    {
+      "source": "Bait",
+      "value": "Csali"
+    },
+    {
+      "source": "Barbel",
+      "value": "Márna"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barracuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Legjobb fogás: {0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "Nagyszemű tonhal"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Fekete keszeg"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Fekete Marlin"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Kék polc"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "kékúszójú tonhal"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Bluegill"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Bluewater Bay"
+    },
+    {
+      "source": "Bonito",
+      "value": "Bonito"
+    },
+    {
+      "source": "Bread",
+      "value": "Kenyér"
+    },
+    {
+      "source": "Bream",
+      "value": "Keszeg"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Pataki pisztráng"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Barna Bullhead"
+    },
+    {
+      "source": "Burbot",
+      "value": "Burbot"
+    },
+    {
+      "source": "Buy",
+      "value": "Vásároljon"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Vásároljon {0} érméket"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Dobd be a zsinórt"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Szálljon le a partról, és fedezze fel a zátonyokat, öblöket és dagályokat."
+    },
+    {
+      "source": "Catch ",
+      "value": "Elkapni"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Fogj egy halat"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Fogj egy halat {0} kg felett (legjobb {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "{0} halfogás ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Harcsacsali"
+    },
+    {
+      "source": "Change World",
+      "value": "Változtasd meg a Világot"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Csatornaharcsa"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Válassza a Csali lehetőséget"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Válasszon másik csalit, vagy töltse fel készletét az üzletben."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Válasszon másik csalit, vagy töltse fel a készletet."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Válasszunk ehhez a helyhez illő csalit és botot."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Válasszon csalit csótány vagy sügér számára."
+    },
+    {
+      "source": "Chub",
+      "value": "Chub"
+    },
+    {
+      "source": "Cod",
+      "value": "tőkehal"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Érmék: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Gyűjtemény"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Gyűjtemény kész!"
+    },
+    {
+      "source": "Common",
+      "value": "Gyakori"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Közönséges ponty"
+    },
+    {
+      "source": "Complete",
+      "value": "Teljes"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Töltse ki az előző szintet a hely feloldásához."
+    },
+    {
+      "source": "Confirm",
+      "value": "Erősítse meg"
+    },
+    {
+      "source": "Continue",
+      "value": "Folytatás"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Vezérlés: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Coral Cove"
+    },
+    {
+      "source": "Corn",
+      "value": "Kukorica"
+    },
+    {
+      "source": "Credits",
+      "value": "Kredit"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "kárász"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Mélykék"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Deep Channel"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Mélytengeri csali"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Nehézség"
+    },
+    {
+      "source": "Discover ",
+      "value": "Fedezze fel"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Fedezze fel az összes fajt"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Fedezze fel a {0} minden faját a feloldáshoz."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Fedezze fel a Mesterhalat"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Fedezze fel a {0} új fajokat ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Felfedezett fajok:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Tippek megjelenítése"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Drift Line"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Tartósság: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "Könnyű"
+    },
+    {
+      "source": "Equip",
+      "value": "Felszerelni"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Felszerelni Rod"
+    },
+    {
+      "source": "Equipped",
+      "value": "Felszerelve"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Gyors víz, erősebb halak és új felfedezésre váró fajok."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Halcsali"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Fish Collection"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Hal Részletek"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Kapás van!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Haldarabok"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Horgászbot"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Horgászbotok"
+    },
+    {
+      "source": "Flounder",
+      "value": "lepényhal"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Fly Bait"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Repülőhal"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Flying Fish Lure"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Fókusz gyűrű"
+    },
+    {
+      "source": "Free",
+      "value": "Ingyenes"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "édesvízi dob"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Óriás harcsacsali"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Aranyfejű keszeg"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Aranycsuka"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "amur"
+    },
+    {
+      "source": "Grayling",
+      "value": "Szürke"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Kiváló helyi halakhoz."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Kis tavi halakhoz kiváló."
+    },
+    {
+      "source": "Grouper",
+      "value": "halfajták"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Élőhely: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "Laposhal"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Laposhal csali"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Boldog horgászvászon"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Harbour Mouth"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Menjen a nyílt vízbe, hogy megkeresse a legnagyobb halat."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Nehéz halcsali"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Nehéz csali"
+    },
+    {
+      "source": "Herring",
+      "value": "Hering"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Tartsd lenyomva a tekeréshez."
+    },
+    {
+      "source": "Hook",
+      "value": "Horog"
+    },
+    {
+      "source": "Ide",
+      "value": "Ide"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Rovarcsali"
+    },
+    {
+      "source": "Keep",
+      "value": "Tartsa"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Megtartás • Hozzáadás a gyűjteményhez"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Még ne nyomd meg."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Kelp Garden"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "Királymakréla"
+    },
+    {
+      "source": "Lake",
+      "value": "tó"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Lake Pro Rod"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "tavi pisztráng"
+    },
+    {
+      "source": "Language",
+      "value": "Nyelv"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Bal / Jobb"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Bal / Jobb  Állítsa be    A  Válassza ki    B  Vissza"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Legendás Rod"
+    },
+    {
+      "source": "Let go!",
+      "value": "Engedd el!"
+    },
+    {
+      "source": "Level ",
+      "value": "Szint"
+    },
+    {
+      "source": "Level Select",
+      "value": "Szint kiválasztása"
+    },
+    {
+      "source": "Level {0}",
+      "value": "{0} szint"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Lily Haven"
+    },
+    {
+      "source": "Live values",
+      "value": "Élő értékek"
+    },
+    {
+      "source": "Locked",
+      "value": "Lezárva"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Lvl."
+    },
+    {
+      "source": "Mackerel",
+      "value": "Makréla"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Makréla csali"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "Térkép"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Marlin Bait"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Hal mester"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Hal mester"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Mester hal fogott!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Fish mester felfedezte"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Mesterhal {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Maximum: {0} kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Zene hangereje"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Következő hal"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Következő hal ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Szép fogás!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Nincs tárolt hal"
+    },
+    {
+      "source": "Normal",
+      "value": "Normális"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "északi csuka"
+    },
+    {
+      "source": "Now!",
+      "value": "Most!"
+    },
+    {
+      "source": "OFF",
+      "value": "KI"
+    },
+    {
+      "source": "ON",
+      "value": "BE"
+    },
+    {
+      "source": "Ocean",
+      "value": "Óceán"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Ocean Pro Rod"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "óceáni tintahal"
+    },
+    {
+      "source": "Off",
+      "value": "Ki"
+    },
+    {
+      "source": "Oh No!",
+      "value": "Ó, nem!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Régi híd"
+    },
+    {
+      "source": "On",
+      "value": "Be"
+    },
+    {
+      "source": "Open Water",
+      "value": "Nyílt víz"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Kifogyott a csaliból"
+    },
+    {
+      "source": "Owned",
+      "value": "Tulajdonos"
+    },
+    {
+      "source": "Pause",
+      "value": "Szünet"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Szünet menü"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Pebble Run"
+    },
+    {
+      "source": "Perch",
+      "value": "Sügér"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Pine Point"
+    },
+    {
+      "source": "Play",
+      "value": "Játssz"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Játékidő: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Játékos"
+    },
+    {
+      "source": "Pollock",
+      "value": "Pollock"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Teljesítmény: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Nyomja meg az A gombot, amikor a piros vonal a zöld zónában van."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Nyomja meg az A gombot, amikor a piros vonal a zöld zónán belül van."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Előző halak"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Haladjon tovább a csali feloldásához."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Haladjon tovább a rúd feloldásához."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Tökmag"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Csendes part"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "szivárványos pisztráng"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Rapid Reach"
+    },
+    {
+      "source": "Rare",
+      "value": "Ritka"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "Vörös márna"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Reef Monarch"
+    },
+    {
+      "source": "Refill",
+      "value": "Utántöltés"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Maradt: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Kötelező:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Jutalom: +{0} érme"
+    },
+    {
+      "source": "River",
+      "value": "Folyó"
+    },
+    {
+      "source": "River Dace",
+      "value": "Dace folyó"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "River Master Rod"
+    },
+    {
+      "source": "River Worm",
+      "value": "Worm folyó"
+    },
+    {
+      "source": "Roach",
+      "value": "Bodorka"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Sziklás part"
+    },
+    {
+      "source": "Rudd",
+      "value": "Rudd"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "SFX kötet"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Vitorláshal"
+    },
+    {
+      "source": "Sardine",
+      "value": "Szardínia"
+    },
+    {
+      "source": "Sea",
+      "value": "tenger"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "Tengeri sügér"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Sea Explorer rúd"
+    },
+    {
+      "source": "Seamount",
+      "value": "Seamount"
+    },
+    {
+      "source": "Select",
+      "value": "Válassza ki"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Válassza a Csali lehetőséget"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Válassza a Horgászbot lehetőséget"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Válasszon ki egy szintet"
+    },
+    {
+      "source": "Select a World",
+      "value": "Válassz egy világot"
+    },
+    {
+      "source": "Sell",
+      "value": "Eladni"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Tárolt halak eladók"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "+{0} érmékért eladó"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Tárolt halak +{0} érmékért eladók"
+    },
+    {
+      "source": "Settings",
+      "value": "Beállítások elemre"
+    },
+    {
+      "source": "Shop",
+      "value": "Bolt"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "ezüstkeszeg"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Silver Falls"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Skipjack"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Kis garnélarák"
+    },
+    {
+      "source": "Snapper",
+      "value": "Snapper"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Faj: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Spinner csali"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Tintahal csali"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Indítórúd"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Sterlet"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Tárolt hal: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Sztrájk most"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Sturgeon King"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Sunny Pier"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Sunset Lake"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Kardhal"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Swordfish Lure"
+    },
+    {
+      "source": "Tench",
+      "value": "Cicák"
+    },
+    {
+      "source": "The Abyss",
+      "value": "A mélység"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "A hal megszökött"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Tidal Reef"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Összesen fogott: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Összes hal: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Próbáld újra"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Tonhal csali"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Twilight Bank"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Jellemző súly: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Víz alatti mozgás"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Értéke: {0} érmék"
+    },
+    {
+      "source": "Vibration",
+      "value": "Rezgés"
+    },
+    {
+      "source": "View Fish",
+      "value": "View Fish"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Várakozás kapásra…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Walleye"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Súly: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "White Sucker"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Willow Bend"
+    },
+    {
+      "source": "Works for",
+      "value": "Működik"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Világ: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "Világok"
+    },
+    {
+      "source": "Worm",
+      "value": "Féreg"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Változtasd meg a Világot"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "Sárgaúszójú"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Ehhez a rúdhoz több érmére van szüksége."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Több érmére van szüksége ennek a csalinak az újratöltéséhez."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "A felszerelt csali elfogyott."
+    },
+    {
+      "source": "Zander",
+      "value": "Zander"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 faj"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} hal"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlin Csali az Abyssal Marlin horgászatához."
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} világ"
+    },
+    {
+      "source": "{0} coins",
+      "value": "{0} érmék"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} felszerelt."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg max • Csali {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} a {1} a {2} horgászathoz."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "‹ Előző"
+    }
+  ]
+}

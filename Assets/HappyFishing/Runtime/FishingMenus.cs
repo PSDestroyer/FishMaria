@@ -28,7 +28,7 @@ namespace HappyFishing
             Background(fishing: IsShopInGame);
             int baitWorld = inspectedBait / 6;
             Header(rods ? "Select Fishing Rod" : "Select Bait",
-                profile.coins.ToString("N0") + " coins" + (rods ? "" : "   •   " + FishingContent.Worlds[baitWorld]));
+                Tr("{0} coins", profile.coins.ToString("N0")) + (rods ? "" : "   •   " + Tr(FishingContent.Worlds[baitWorld])));
             for (int i = 0; i < 6; i++)
             {
                 int index = i;
@@ -39,7 +39,7 @@ namespace HappyFishing
                 else Art(slot, "bait" + baitWorld, GridUv(i, 3, 2), card.transform);
                 string name = rods ? FishingContent.Rods[i] : FishingContent.Baits[baitWorld][i];
                 bool equipped = rods ? profile.rod == i : profile.bait == baitWorld * 6 + i;
-                Label(new Rect(4, 111, 161, 42), equipped ? name + "\nEquipped" : name, 17,
+                Label(new Rect(4, 111, 161, 42), equipped ? Tr(name) + "\n" + Tr("Equipped") : name, 17,
                     equipped ? Gold : White, parent: card.transform, title: true);
             }
             Panel(new Rect(646, 172, 549, 346), Ink);
@@ -68,19 +68,20 @@ namespace HappyFishing
             if (rods)
             {
                 inspectedRod = index;
-                detailTitle.text = FishingContent.Rods[index];
+                LocalizeLabel(detailTitle, FishingContent.Rods[index]);
                 SetArt(detailArtwork, new Rect(687, 249, 167, 198), "rod" + index, ArtFull);
-                detailBody.text = "Maximum   " + FishingContent.Capacity[index] + " kg\n\nPower   " + (index + 1)
-                    + " / 6\nControl   " + (index + 1) + " / 6\nDurability   " + (index + 1) + " / 6";
-                confirmLabel.text = profile.ownedRods[index] ? "Equip Rod" :
-                    FishingContent.RodAvailable(profile, index) ? "Buy  •  " + FishingContent.RodPrices[index] + " coins" : "Locked";
+                LocalizeLabel(detailBody, Tr("Maximum: {0} kg", FishingContent.Capacity[index]) + "\n\n"
+                    + Tr("Power: {0} / 6", index + 1) + "\n" + Tr("Control: {0} / 6", index + 1)
+                    + "\n" + Tr("Durability: {0} / 6", index + 1));
+                LocalizeLabel(confirmLabel, profile.ownedRods[index] ? "Equip Rod" :
+                    FishingContent.RodAvailable(profile, index) ? Tr("Buy for {0} coins", FishingContent.RodPrices[index]) : "Locked");
             }
             else
             {
                 inspectedBait = index;
                 int baitWorld = index / 6;
                 int kind = index % 6;
-                detailTitle.text = FishingContent.Baits[baitWorld][kind];
+                LocalizeLabel(detailTitle, FishingContent.Baits[baitWorld][kind]);
                 SetArt(detailArtwork, new Rect(674, 260, 187, 174), "bait" + baitWorld, GridUv(kind, 3, 2));
                 if (baitPreview)
                 {
@@ -92,10 +93,10 @@ namespace HappyFishing
                 Label(new Rect(0, 0, 328, 48), "Works for", 23, White, parent: baitPreview);
                 Label(new Rect(0, 122, 328, 34), BaitPageHint(), 19, White, parent: baitPreview);
                 detailBody.text = "";
-                Label(new Rect(0, 158, 328, 32), "Remaining   " + profile.baitStock[index] + "/10",
+                Label(new Rect(0, 158, 328, 32), Tr("Remaining: {0}/10", profile.baitStock[index]),
                     20, White, parent: baitPreview);
 
-                confirmLabel.text = "A  " + BaitActionLabel(index);
+                LocalizeLabel(confirmLabel, "A  " + Tr(BaitActionLabel(index)));
             }
         }
 
@@ -152,23 +153,23 @@ namespace HappyFishing
                 if (profile.ownedRods[rod] && profile.rod == rod) { Show(rodReturn); return; }
                 if (!profile.ownedRods[rod])
                 {
-                    if (!FishingContent.RodAvailable(profile, rod)) { shopStatus.text = "Progress further to unlock this rod."; return; }
+                    if (!FishingContent.RodAvailable(profile, rod)) { LocalizeLabel(shopStatus, "Progress further to unlock this rod."); return; }
                     int cost = FishingContent.RodPrices[rod];
-                    if (profile.coins < cost) { shopStatus.text = "You need more coins for this rod."; return; }
+                    if (profile.coins < cost) { LocalizeLabel(shopStatus, "You need more coins for this rod."); return; }
                     profile.coins -= cost;
                     profile.ownedRods[rod] = true;
                 }
                 profile.rod = rod;
                 MarkDirty();
-                Show(Screen.Rods, FishingContent.Rods[rod] + " equipped.");
+                Show(Screen.Rods, Tr("{0} equipped.", Tr(FishingContent.Rods[rod])));
                 return;
             }
             int bait = inspectedBait;
-            if (!FishingContent.BaitAvailable(profile, bait)) { shopStatus.text = "Progress further to unlock this bait."; return; }
+            if (!FishingContent.BaitAvailable(profile, bait)) { LocalizeLabel(shopStatus, "Progress further to unlock this bait."); return; }
             if (profile.baitStock[bait] == 0)
             {
                 int cost = CanEmergencyRefill(bait) ? 0 : FishingContent.BaitPrice(bait);
-                if (profile.coins < cost) { shopStatus.text = "You need more coins to refill this bait."; return; }
+                if (profile.coins < cost) { LocalizeLabel(shopStatus, "You need more coins to refill this bait."); return; }
                 profile.coins -= cost;
                 profile.baitStock[bait] = cost == 0 ? 3 : 10;
                 MarkDirty();
@@ -178,14 +179,14 @@ namespace HappyFishing
             if (profile.bait == bait) { CloseBait(); return; }
             profile.bait = bait;
             MarkDirty();
-            Show(Screen.Bait, FishingContent.Baits[bait / 6][bait % 6] + " equipped.");
+            Show(Screen.Bait, Tr("{0} equipped.", Tr(FishingContent.Baits[bait / 6][bait % 6])));
             if (figmaLive) Accent("check", new Rect(863, 534, 36, 36), Vector2.up * 4, .48f);
         }
 
         private void DrawCollection()
         {
             Background(fishing: collectionReturn == Screen.Pause);
-            Header("Fish Collection", CollectionFilterName + "   •   " + CollectionCount);
+            Header("Fish Collection", Tr(CollectionFilterName) + "   •   " + CollectionCount);
             int start = collectionPage * CollectionPageSize;
             int end = Mathf.Min(start + CollectionPageSize, CollectionSize);
             for (int i = start; i < end; i++)
@@ -222,13 +223,13 @@ namespace HappyFishing
             Panel(new Rect(605, 158, 597, 423), Ink);
             int sale = FishingContent.FishValue(inspectedWorld, inspectedFish, FishingContent.MinWeight(inspectedWorld, inspectedFish));
             Label(new Rect(640, 182, 527, 279),
-                "Habitat        " + FishingContent.Worlds[inspectedWorld] +
-                "\n\nTypical Weight        " + FishingContent.MinWeight(inspectedWorld, inspectedFish).ToString("0.0") +
-                "–" + FishingContent.MaxWeight(inspectedWorld, inspectedFish).ToString("0.0") + " kg" +
-                "\n\nBest Catch        " + record.best.ToString("0.0") + " kg\n\nTotal Caught        " + record.caught +
-                "\n\nStored Fish        " + record.stored,
+                Tr("Habitat: {0}", Tr(FishingContent.Worlds[inspectedWorld])) + "\n\n"
+                + Tr("Typical weight: {0}–{1} kg", FishingContent.MinWeight(inspectedWorld, inspectedFish).ToString("0.0"),
+                    FishingContent.MaxWeight(inspectedWorld, inspectedFish).ToString("0.0")) + "\n\n"
+                + Tr("Best catch: {0} kg", record.best.ToString("0.0")) + "\n\n"
+                + Tr("Total caught: {0}", record.caught) + "\n\n" + Tr("Stored fish: {0}", record.stored),
                 23, White, TextAnchor.MiddleLeft);
-            Button(new Rect(655, 480, 500, 58), record.stored > 0 ? "Sell Stored Fish  •  +" + sale + " coins" : "No Stored Fish",
+            Button(new Rect(655, 480, 500, 58), record.stored > 0 ? Tr("Sell stored fish for +{0} coins", sale) : "No Stored Fish",
                 () =>
                 {
                     record.stored--;
@@ -260,6 +261,7 @@ namespace HappyFishing
             draftVibration = profile.vibration;
             draftHints = profile.hints;
             draftEasy = profile.easy;
+            draftLanguage = FishingLocalization.Index(profile.language);
             Show(Screen.Settings);
         }
 
@@ -272,26 +274,17 @@ namespace HappyFishing
             Setting(1, "SFX Volume", () => Mathf.RoundToInt(draftEffects * 100) + "%", steps => draftEffects = Mathf.Clamp01(draftEffects + steps * .05f));
             Setting(2, "Vibration", () => draftVibration ? "On" : "Off", _ => draftVibration = !draftVibration);
             Setting(3, "Difficulty", () => draftEasy ? "Easy" : "Normal", _ => draftEasy = !draftEasy);
-            Setting(4, "Language", () => "English", null);
+            Setting(4, "Language", () => FishingLocalization.Name(draftLanguage),
+                delta => draftLanguage = FishingLocalization.Cycle(draftLanguage, delta),
+                fontOverride: () => FishingLocalization.LoadFont(draftLanguage));
             Setting(5, "Display Hints", () => draftHints ? "On" : "Off", _ => draftHints = !draftHints);
 
             Button(new Rect(358, 575, 259, 63), "Back", () => Show(settingsReturn));
-            Button(new Rect(663, 575, 259, 63), "Apply", () =>
-            {
-                profile.music = draftMusic;
-                profile.effects = draftEffects;
-                profile.vibration = draftVibration;
-                profile.hints = draftHints;
-                profile.easy = draftEasy;
-                if (!profile.vibration) pad?.ResetHaptics();
-                UpdateAudio();
-                MarkDirty();
-                Show(settingsReturn);
-            });
+            Button(new Rect(663, 575, 259, 63), "Apply", ApplySettings);
             Footer("Left / Right  Adjust    A  Select    B  Back", leave: () => Show(settingsReturn));
         }
 
-        private void Setting(int index, string name, Func<string> value, Action<int> adjust)
+        private void Setting(int index, string name, Func<string> value, Action<int> adjust, Func<Font> fontOverride = null)
         {
             float y = 174 + 62 * index;
             Label(new Rect(333, y, 295, 50), name, 24, White, TextAnchor.MiddleLeft, title: true);
@@ -300,10 +293,17 @@ namespace HappyFishing
                 Label(new Rect(686, y, 250, 50), value(), 22, Muted);
                 return;
             }
-            string Format() => "‹     " + value() + "     ›";
+            string Format() => "‹     " + (fontOverride == null ? Tr(value()) : value()) + "     ›";
             Choice choice = Button(new Rect(686, y, 250, 50), "", null);
             var label = Label(new Rect(3, 1, 244, 48), Format(), 22, White, parent: choice.transform);
-            choice.adjust = delta => { adjust(delta); label.text = Format(); PlayCue(1); };
+            Font defaultFont = label.font;
+            void Refresh()
+            {
+                label.font = fontOverride?.Invoke() ?? defaultFont;
+                label.text = Format();
+            }
+            Refresh();
+            choice.adjust = delta => { adjust(delta); Refresh(); PlayCue(1); };
             choice.pick = () => choice.adjust(1);
         }
     }

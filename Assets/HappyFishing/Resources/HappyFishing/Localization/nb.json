@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (nivå + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ CurrentLocation, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ profil.Oppdaget(neste) +"
+    },
+    {
+      "source": " Fish",
+      "value": "Fisk"
+    },
+    {
+      "source": " New Species",
+      "value": "Nye arter"
+    },
+    {
+      "source": " World   ›",
+      "value": "verden ›"
+    },
+    {
+      "source": " coins",
+      "value": "mynter"
+    },
+    {
+      "source": " kg",
+      "value": "kg"
+    },
+    {
+      "source": " to unlock.",
+      "value": "å låse opp."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Pause"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Progress.caught) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", tilbake,"
+    },
+    {
+      "source": "-art",
+      "value": "-kunst"
+    },
+    {
+      "source": "-chrome",
+      "value": "-krom"
+    },
+    {
+      "source": "-controls",
+      "value": "-kontroller"
+    },
+    {
+      "source": "-empty",
+      "value": "-tomt"
+    },
+    {
+      "source": "-focus",
+      "value": "-fokus"
+    },
+    {
+      "source": "-lake",
+      "value": "-innsjø"
+    },
+    {
+      "source": "-location-",
+      "value": "-sted-"
+    },
+    {
+      "source": "-locked",
+      "value": "-låst"
+    },
+    {
+      "source": "-logo",
+      "value": "-logo"
+    },
+    {
+      "source": "-menu-",
+      "value": "-meny-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-meny-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-forhåndsvisning-"
+    },
+    {
+      "source": "-reel",
+      "value": "-rulle"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Bekreft"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Krok    +  Pause"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Velg"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Velg    B  Tilbake"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Velg    B  Samling"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Velg    B  Nivåvelg"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Velg    B  Nivåvelg    +  Pause"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Velg    B  Verdener"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Se fisk    B  Tilbake"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "En fredelig innsjø med kjent fisk. Perfekt for nybegynnere!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "En fredelig innsjø med mange kjente fisker. Perfekt for nybegynnere!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Abyssal Marlin"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Legg til samling"
+    },
+    {
+      "source": "Adjust",
+      "value": "Juster"
+    },
+    {
+      "source": "Albacore",
+      "value": "Albacore"
+    },
+    {
+      "source": "All",
+      "value": "Alle"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Alle 64 arter oppdaget"
+    },
+    {
+      "source": "Amberjack",
+      "value": "Amberjack"
+    },
+    {
+      "source": "Anchovy",
+      "value": "Ansjos"
+    },
+    {
+      "source": "Apply",
+      "value": "Søk"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "Atlantisk laks"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Tiltrekker utvalgte arter."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Tiltrekker mesterfisken."
+    },
+    {
+      "source": "Back",
+      "value": "Tilbake"
+    },
+    {
+      "source": "Bait",
+      "value": "Agn"
+    },
+    {
+      "source": "Barbel",
+      "value": "Barbel"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barracuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Beste fangst: {0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "Storøyet tunfisk"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Svart brasmer"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Black Marlin"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Blå hylle"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "Blåfinnet tunfisk"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Blågjell"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Bluewater Bay"
+    },
+    {
+      "source": "Bonito",
+      "value": "Bonito"
+    },
+    {
+      "source": "Bread",
+      "value": "Brød"
+    },
+    {
+      "source": "Bream",
+      "value": "Brasme"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Bekkeørret"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Brun Bullhead"
+    },
+    {
+      "source": "Burbot",
+      "value": "lake"
+    },
+    {
+      "source": "Buy",
+      "value": "Kjøp"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Kjøp for {0} mynter"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Kast ut snøret"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Kast av kysten og utforsk skjær, bukter og tidevann."
+    },
+    {
+      "source": "Catch ",
+      "value": "Fangst"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Fang en fisk over"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Fang en fisk over {0} kg (beste {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Fang {0} fisk ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Steinbit agn"
+    },
+    {
+      "source": "Change World",
+      "value": "Endre verden"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Kanalsteinbit"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Velg agn"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Velg et annet agn eller fyll på lager i butikken."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Velg et annet agn eller fyll på lageret."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Velg agn og en stang som passer til dette stedet."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Velg agn til mort eller abbor."
+    },
+    {
+      "source": "Chub",
+      "value": "Chub"
+    },
+    {
+      "source": "Cod",
+      "value": "Torsk"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Mynter: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Samling"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Samlingen er ferdig!"
+    },
+    {
+      "source": "Common",
+      "value": "Vanlig"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Vanlig karpe"
+    },
+    {
+      "source": "Complete",
+      "value": "Komplett"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Fullfør forrige nivå for å låse opp denne plasseringen."
+    },
+    {
+      "source": "Confirm",
+      "value": "Bekreft"
+    },
+    {
+      "source": "Continue",
+      "value": "Fortsett"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Kontroll: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Coral Cove"
+    },
+    {
+      "source": "Corn",
+      "value": "Mais"
+    },
+    {
+      "source": "Credits",
+      "value": "Studiepoeng"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "Karpe"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Deep Blue"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Deep Channel"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Deep Sea agn"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Vanskelighetsgrad"
+    },
+    {
+      "source": "Discover ",
+      "value": "Oppdag"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Oppdag alle arter i"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Oppdag alle arter i {0} for å låse opp."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Oppdag mesterfisken"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Oppdag {0} nye arter ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Oppdagede arter:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Vis hint"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Driftslinje"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Holdbarhet: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "Enkelt"
+    },
+    {
+      "source": "Equip",
+      "value": "Utstyr"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Utstyr stang"
+    },
+    {
+      "source": "Equipped",
+      "value": "Utstyrt"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Raskt vann, sterkere fisk og nye arter å oppdage."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Fiske agn"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Fiskesamling"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Fiskedetaljer"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Det biter!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Fiskestykker"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Fiskestang"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Fiskestenger"
+    },
+    {
+      "source": "Flounder",
+      "value": "Flyndre"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Fly agn"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Flyvefisk"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Flyvefisk lokke"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Fokusring"
+    },
+    {
+      "source": "Free",
+      "value": "Gratis"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "Ferskvannstrommel"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Gigantisk steinbit agn"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Gyltebrasmer"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Golden Pike"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "Gresskarpe"
+    },
+    {
+      "source": "Grayling",
+      "value": "Harr"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Flott for lokal fisk."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Flott for små innsjøfisk."
+    },
+    {
+      "source": "Grouper",
+      "value": "havabbor"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Habitat: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "Kveite"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Kveite agn"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Happy Fishing Canvas"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Havnemunn"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Gå ut i åpent vann på leting etter den største fisken."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Agn for tung fisk"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Tung lokke"
+    },
+    {
+      "source": "Herring",
+      "value": "Sild"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Hold inne for å sveive inn."
+    },
+    {
+      "source": "Hook",
+      "value": "Krok"
+    },
+    {
+      "source": "Ide",
+      "value": "Ide"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Insekt agn"
+    },
+    {
+      "source": "Keep",
+      "value": "Behold"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Behold • Legg til i samling"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Ikke trykk ennå."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Tarehagen"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "Kongmakrell"
+    },
+    {
+      "source": "Lake",
+      "value": "Lake"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Lake Pro Rod"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "Ørret"
+    },
+    {
+      "source": "Language",
+      "value": "Språk"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Venstre / Høyre"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Venstre / Høyre  Juster    A  Velg    B  Tilbake"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Legendarisk stang"
+    },
+    {
+      "source": "Let go!",
+      "value": "Slipp!"
+    },
+    {
+      "source": "Level ",
+      "value": "Nivå"
+    },
+    {
+      "source": "Level Select",
+      "value": "Nivåvelg"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Nivå {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Lily Haven"
+    },
+    {
+      "source": "Live values",
+      "value": "Leve verdier"
+    },
+    {
+      "source": "Locked",
+      "value": "Låst"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Lvl."
+    },
+    {
+      "source": "Mackerel",
+      "value": "Makrell"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Makrell agn"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "Kart"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Marlin agn"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Mester fisk"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Mester fisk"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Mesterfisk fanget!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Master Fish oppdaget"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Master Fish {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Maksimum: {0} kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Musikkvolum"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Neste fisk"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Neste fisk ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Flott fangst!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Ingen lagret fisk"
+    },
+    {
+      "source": "Normal",
+      "value": "Normal"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Nordgjedde"
+    },
+    {
+      "source": "Now!",
+      "value": "Nå!"
+    },
+    {
+      "source": "OFF",
+      "value": "AV"
+    },
+    {
+      "source": "ON",
+      "value": "PÅ"
+    },
+    {
+      "source": "Ocean",
+      "value": "Ocean"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Ocean Pro Rod"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Havblekksprut"
+    },
+    {
+      "source": "Off",
+      "value": "Av"
+    },
+    {
+      "source": "Oh No!",
+      "value": "Å nei!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Gammel bro"
+    },
+    {
+      "source": "On",
+      "value": "På"
+    },
+    {
+      "source": "Open Water",
+      "value": "Åpent vann"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Ut av agn"
+    },
+    {
+      "source": "Owned",
+      "value": "Eid"
+    },
+    {
+      "source": "Pause",
+      "value": "Pause"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Pausemeny"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Pebble Run"
+    },
+    {
+      "source": "Perch",
+      "value": "Abbor"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Pine Point"
+    },
+    {
+      "source": "Play",
+      "value": "Spill"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Spilletid: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Spiller"
+    },
+    {
+      "source": "Pollock",
+      "value": "Sei"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Strøm: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Trykk A når den røde linjen er i den grønne sonen."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Trykk A når den røde linjen er innenfor den grønne sonen."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Forrige Fish"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Gå videre for å låse opp dette agnet."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Gå videre for å låse opp denne stangen."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Gresskarfrø"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Stille kysten"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "Regnbueørret"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Rask rekkevidde"
+    },
+    {
+      "source": "Rare",
+      "value": "Sjelden"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "Rød multe"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Revmonark"
+    },
+    {
+      "source": "Refill",
+      "value": "Påfyll"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Gjenværende: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Påkrevd:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Belønning: +{0} mynter"
+    },
+    {
+      "source": "River",
+      "value": "River"
+    },
+    {
+      "source": "River Dace",
+      "value": "River Dace"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "River Master Rod"
+    },
+    {
+      "source": "River Worm",
+      "value": "River Worm"
+    },
+    {
+      "source": "Roach",
+      "value": "Mort"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Steinete kyst"
+    },
+    {
+      "source": "Rudd",
+      "value": "Rudd"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "SFX-volum"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Seilfisk"
+    },
+    {
+      "source": "Sardine",
+      "value": "Sardin"
+    },
+    {
+      "source": "Sea",
+      "value": "Sjø"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "Havabbor"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Sea Explorer Rod"
+    },
+    {
+      "source": "Seamount",
+      "value": "Seamount"
+    },
+    {
+      "source": "Select",
+      "value": "Velg"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Velg agn"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Velg fiskestang"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Velg et nivå"
+    },
+    {
+      "source": "Select a World",
+      "value": "Velg en verden"
+    },
+    {
+      "source": "Sell",
+      "value": "Selg"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Selg lagret fisk"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Selg for +{0} mynter"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Selg lagret fisk for +{0} mynter"
+    },
+    {
+      "source": "Settings",
+      "value": "Innstillinger"
+    },
+    {
+      "source": "Shop",
+      "value": "Handle"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Sølvbrasmer"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Silver Falls"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Skipjack"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Små reker"
+    },
+    {
+      "source": "Snapper",
+      "value": "Snapper"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Arter: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Spinner agn"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Blekksprut agn"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Startstang"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Sterlet"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Lagret fisk: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Slå til nå"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Sturgeon King"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Sunny Pier"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Sunset Lake"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Sverdfisk"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Sverdfisk lokke"
+    },
+    {
+      "source": "Tench",
+      "value": "Suter"
+    },
+    {
+      "source": "The Abyss",
+      "value": "Avgrunnen"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "Fisken rømte"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Tidevannsrev"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Totalt fanget: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Total fisk: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Prøv igjen"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Tunfisk lokke"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Twilight Bank"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Typisk vekt: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Undervannsbevegelse"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Verdi: {0} mynter"
+    },
+    {
+      "source": "Vibration",
+      "value": "Vibrasjon"
+    },
+    {
+      "source": "View Fish",
+      "value": "Se fisk"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Venter på napp…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Walleye"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Vekt: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "White Sucker"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Willow Bend"
+    },
+    {
+      "source": "Works for",
+      "value": "Jobber for"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Verden: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "Verdener"
+    },
+    {
+      "source": "Worm",
+      "value": "Orm"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Endre verden"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "Gulfinnet"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Du trenger flere mynter til denne stangen."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Du trenger flere mynter for å fylle på dette agnet."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Ditt utstyrte agn har gått tom."
+    },
+    {
+      "source": "Zander",
+      "value": "Zander"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 arter"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} fisk"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlin agn for å fiske etter Abyssal Marlin."
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} verden"
+    },
+    {
+      "source": "{0} coins",
+      "value": "{0} mynter"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} utstyrt."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg maks • Agn {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} for å fiske på {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "‹ Forrige"
+    }
+  ]
+}

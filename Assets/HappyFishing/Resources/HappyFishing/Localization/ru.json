@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (уровень +1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ ТекущееМестоположение, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Тр("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ профиль.Обнаружено(следующий) +"
+    },
+    {
+      "source": " Fish",
+      "value": "Рыба"
+    },
+    {
+      "source": " New Species",
+      "value": "Новые виды"
+    },
+    {
+      "source": " World   ›",
+      "value": "Мир ›"
+    },
+    {
+      "source": " coins",
+      "value": "монеты"
+    },
+    {
+      "source": " kg",
+      "value": "кг"
+    },
+    {
+      "source": " to unlock.",
+      "value": "чтобы разблокировать."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Пауза"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Прогресс.поймал) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", назад,"
+    },
+    {
+      "source": "-art",
+      "value": "-искусство"
+    },
+    {
+      "source": "-chrome",
+      "value": "-хром"
+    },
+    {
+      "source": "-controls",
+      "value": "-контроль"
+    },
+    {
+      "source": "-empty",
+      "value": "-пустой"
+    },
+    {
+      "source": "-focus",
+      "value": "-фокус"
+    },
+    {
+      "source": "-lake",
+      "value": "-озеро"
+    },
+    {
+      "source": "-location-",
+      "value": "-местоположение-"
+    },
+    {
+      "source": "-locked",
+      "value": "-заблокировано"
+    },
+    {
+      "source": "-logo",
+      "value": "-логотип"
+    },
+    {
+      "source": "-menu-",
+      "value": "-меню-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-меню-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-предварительный просмотр-"
+    },
+    {
+      "source": "-reel",
+      "value": "-катушка"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Подтвердить"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Крюк    +  Пауза"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Выбрать"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Выбрать    B  Назад"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Выбрать    B  Коллекция"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Выбрать    B  Выбор уровня"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Выбрать    B  Выбор уровня    +  Пауза"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Выбрать    B  Миры"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Посмотреть рыбу    B  Назад"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Тихое озеро со знакомой рыбой. Идеально подходит для новичков!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Тихое озеро со множеством знакомых рыб. Идеально подходит для новичков!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Абиссальный марлин"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Добавить в коллекцию"
+    },
+    {
+      "source": "Adjust",
+      "value": "Отрегулировать"
+    },
+    {
+      "source": "Albacore",
+      "value": "Альбакор"
+    },
+    {
+      "source": "All",
+      "value": "Все"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Открыты все 64 вида."
+    },
+    {
+      "source": "Amberjack",
+      "value": "Янтарный джек"
+    },
+    {
+      "source": "Anchovy",
+      "value": "Анчоус"
+    },
+    {
+      "source": "Apply",
+      "value": "Применить"
+    },
+    {
+      "source": "Asp",
+      "value": "жерех"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "Атлантический лосось"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Привлекает избранные виды."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Привлекает рыбу-хозяина."
+    },
+    {
+      "source": "Back",
+      "value": "Назад"
+    },
+    {
+      "source": "Bait",
+      "value": "Наживка"
+    },
+    {
+      "source": "Barbel",
+      "value": "усач"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Барракуда"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Лучший улов: {0} кг."
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "Большеглазый тунец"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Черный лещ"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Черный марлин"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Синяя полка"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "Голубой тунец"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Синежаберные"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Блууотер Бэй"
+    },
+    {
+      "source": "Bonito",
+      "value": "Бонито"
+    },
+    {
+      "source": "Bread",
+      "value": "Хлеб"
+    },
+    {
+      "source": "Bream",
+      "value": "Лещ"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Ручьевая форель"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Бурый бычок"
+    },
+    {
+      "source": "Burbot",
+      "value": "Налим"
+    },
+    {
+      "source": "Buy",
+      "value": "Купить"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Купить за монеты {0}"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Забросить удочку"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Отправляйтесь от берега и исследуйте рифы, бухты и приливы."
+    },
+    {
+      "source": "Catch ",
+      "value": "Поймать"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Поймай рыбу"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Поймать рыбу свыше {0} кг (лучше всего {1} кг)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Поймайте рыбу {0} ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Наживка для сома"
+    },
+    {
+      "source": "Change World",
+      "value": "Изменить мир"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Канальный сом"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Выберите наживку"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Выберите другую наживку или пополните запасы в магазине."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Выберите другую наживку или пополните запас."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Выберите наживку и удочку, подходящую для данного места."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Выберите наживку для плотвы или окуня."
+    },
+    {
+      "source": "Chub",
+      "value": "Голавль"
+    },
+    {
+      "source": "Cod",
+      "value": "Треска"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Монеты: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Коллекция"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Коллекция завершена!"
+    },
+    {
+      "source": "Common",
+      "value": "Общий"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Карп"
+    },
+    {
+      "source": "Complete",
+      "value": "Завершить"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Завершите предыдущий уровень, чтобы разблокировать это место."
+    },
+    {
+      "source": "Confirm",
+      "value": "Подтвердить"
+    },
+    {
+      "source": "Continue",
+      "value": "Продолжить"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Управление: {0}/6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Коралловая бухта"
+    },
+    {
+      "source": "Corn",
+      "value": "Кукуруза"
+    },
+    {
+      "source": "Credits",
+      "value": "Кредиты"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "Карась"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Темно-синий"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Глубокий канал"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Глубоководная приманка"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Сложность"
+    },
+    {
+      "source": "Discover ",
+      "value": "Откройте для себя"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Откройте для себя каждый вид в"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Откройте для себя все виды в {0}, чтобы разблокировать их."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Откройте для себя рыбу-хозяина"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Откройте для себя новый вид {0} ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Обнаруженные виды:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Отображение подсказок"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Линия дрейфа"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Прочность: {0}/6"
+    },
+    {
+      "source": "Easy",
+      "value": "Легко"
+    },
+    {
+      "source": "Equip",
+      "value": "Оборудовать"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Экипировать жезл"
+    },
+    {
+      "source": "Equipped",
+      "value": "Оборудовано"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Быстрая вода, более сильная рыба и новые виды, которые можно открыть."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Рыбная наживка"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Рыбная коллекция"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Подробности о рыбе"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Клюёт!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Кусочки рыбы"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Удочка"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Удочки"
+    },
+    {
+      "source": "Flounder",
+      "value": "Камбала"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Наживка для мух"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Летучая рыба"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Приманка для летучей рыбы"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Кольцо фокусировки"
+    },
+    {
+      "source": "Free",
+      "value": "Бесплатно"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "Пресноводный барабан"
+    },
+    {
+      "source": "Gar",
+      "value": "Гарь"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Наживка для гигантского сома"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Золотоголовый лещ."
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Золотая щука"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "Белый амур"
+    },
+    {
+      "source": "Grayling",
+      "value": "Хариус"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Отлично подходит для местной рыбы."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Отлично подходит для мелкой озерной рыбы."
+    },
+    {
+      "source": "Grouper",
+      "value": "морской окунь"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Место обитания: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "Палтус"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Наживка для палтуса"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Счастливая рыбалка"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Гавань Рот"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Отправляйтесь в открытую воду в поисках самой крупной рыбы."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Тяжелая наживка для рыбы"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Тяжелая приманка"
+    },
+    {
+      "source": "Herring",
+      "value": "Сельдь"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Удерживай, чтобы подмотать."
+    },
+    {
+      "source": "Hook",
+      "value": "Крюк"
+    },
+    {
+      "source": "Ide",
+      "value": "Язь"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Приманка для насекомых"
+    },
+    {
+      "source": "Keep",
+      "value": "Держите"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Сохранить • Добавить в коллекцию"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Пока не нажимай."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Келп Гарден"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "Королевская скумбрия"
+    },
+    {
+      "source": "Lake",
+      "value": "Озеро"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Озеро Про Род"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "озерная форель."
+    },
+    {
+      "source": "Language",
+      "value": "Язык"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Левый/Правый"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Левый/Правый  Отрегулировать    A  Выбрать    B  Назад"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Легендарный жезл"
+    },
+    {
+      "source": "Let go!",
+      "value": "Отпусти кнопку!"
+    },
+    {
+      "source": "Level ",
+      "value": "Уровень"
+    },
+    {
+      "source": "Level Select",
+      "value": "Выбор уровня"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Уровень {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Лили Хейвен"
+    },
+    {
+      "source": "Live values",
+      "value": "Живые ценности"
+    },
+    {
+      "source": "Locked",
+      "value": "Заблокировано"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Ур."
+    },
+    {
+      "source": "Mackerel",
+      "value": "Скумбрия"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Наживка для скумбрии"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Махи-Махи"
+    },
+    {
+      "source": "Map",
+      "value": "Карта"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Марлин наживка"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Мастер Рыба"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Мастер Рыба"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Мастер-рыба поймана!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Мастер Рыба обнаружил"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Мастер-рыба {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Максимум: {0} кг"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Громкость музыки"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Следующая рыба"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Следующая рыба ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Отличный улов!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Нет сохраненной рыбы"
+    },
+    {
+      "source": "Normal",
+      "value": "Нормальный"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Северная щука."
+    },
+    {
+      "source": "Now!",
+      "value": "Сейчас!"
+    },
+    {
+      "source": "OFF",
+      "value": "ВЫКЛ."
+    },
+    {
+      "source": "ON",
+      "value": "ВКЛ."
+    },
+    {
+      "source": "Ocean",
+      "value": "Океан"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Океанская удочка Pro"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Океанский кальмар"
+    },
+    {
+      "source": "Off",
+      "value": "Выкл."
+    },
+    {
+      "source": "Oh No!",
+      "value": "О нет!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Старый мост"
+    },
+    {
+      "source": "On",
+      "value": "Вкл."
+    },
+    {
+      "source": "Open Water",
+      "value": "Открытая вода"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Из наживки"
+    },
+    {
+      "source": "Owned",
+      "value": "В собственности"
+    },
+    {
+      "source": "Pause",
+      "value": "Пауза"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Меню паузы"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Галечный бег"
+    },
+    {
+      "source": "Perch",
+      "value": "Окунь"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Пайн-Пойнт"
+    },
+    {
+      "source": "Play",
+      "value": "Играть"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Время игры: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Игрок"
+    },
+    {
+      "source": "Pollock",
+      "value": "Минтай"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Мощность: {0}/6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Нажмите A, когда красная линия окажется в зеленой зоне."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Нажмите A, когда красная линия окажется внутри зеленой зоны."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Предыдущая рыба"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Продвигайтесь дальше, чтобы разблокировать эту наживку."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Продвигайтесь дальше, чтобы разблокировать этот стержень."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Тыквенные"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Тихий берег"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "Радужная форель"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Быстрый доступ"
+    },
+    {
+      "source": "Rare",
+      "value": "Редкий"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "Барабулька"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Рифовый Монарх"
+    },
+    {
+      "source": "Refill",
+      "value": "Пополнить"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Осталось: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Требуется:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Награда: +{0} монет."
+    },
+    {
+      "source": "River",
+      "value": "Река"
+    },
+    {
+      "source": "River Dace",
+      "value": "Речная Елец."
+    },
+    {
+      "source": "River Master Rod",
+      "value": "Речной Мастер Род"
+    },
+    {
+      "source": "River Worm",
+      "value": "Речной червь"
+    },
+    {
+      "source": "Roach",
+      "value": "Плотва"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Скалистый берег"
+    },
+    {
+      "source": "Rudd",
+      "value": "Красноперка"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "Объем звуковых эффектов"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Парусник"
+    },
+    {
+      "source": "Sardine",
+      "value": "Сардина"
+    },
+    {
+      "source": "Sea",
+      "value": "Море"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "Морской окунь"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Удочка морского исследователя"
+    },
+    {
+      "source": "Seamount",
+      "value": "Подводная гора"
+    },
+    {
+      "source": "Select",
+      "value": "Выбрать"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Выберите наживку"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Выберите удочку"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Выберите уровень"
+    },
+    {
+      "source": "Select a World",
+      "value": "Выберите мир"
+    },
+    {
+      "source": "Sell",
+      "value": "Продать"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Продать сохраненную рыбу"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Продать за монеты +{0}"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Продавайте сохраненную рыбу за монеты +{0}."
+    },
+    {
+      "source": "Settings",
+      "value": "Настройки"
+    },
+    {
+      "source": "Shop",
+      "value": "Магазин"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Серебряный лещ"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Серебряный водопад"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Скипджек"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Маленькие креветки"
+    },
+    {
+      "source": "Snapper",
+      "value": "луциан"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Виды: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Спиннер-приманка"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Наживка для кальмаров"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Стартовый стержень"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Стерлядь"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Хранящаяся рыба: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Ударь сейчас"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Осетровый король"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Солнечный пирс"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Закатное озеро"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Рыба-меч"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Приманка-меч-рыба"
+    },
+    {
+      "source": "Tench",
+      "value": "Линь"
+    },
+    {
+      "source": "The Abyss",
+      "value": "Бездна"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "Рыба сбежала"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Приливный риф"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Всего поймано: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Всего рыбы: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Попробуйте еще раз"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Тунцовая приманка"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Сумеречный банк"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Типовой вес: {0}–{1} кг."
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Подводное движение"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Стоимость: монеты {0}"
+    },
+    {
+      "source": "Vibration",
+      "value": "Вибрация"
+    },
+    {
+      "source": "View Fish",
+      "value": "Посмотреть рыбу"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Ваху"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Ждём поклёвки…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Судак"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Вес: {0} кг"
+    },
+    {
+      "source": "White Sucker",
+      "value": "Белая присоска"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Уиллоу Бенд"
+    },
+    {
+      "source": "Works for",
+      "value": "Работает для"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Мир: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "Миры"
+    },
+    {
+      "source": "Worm",
+      "value": "Червь"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Изменить мир"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "Желтоперый"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Вам нужно больше монет для этого стержня."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Вам нужно больше монет, чтобы пополнить эту приманку."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Ваша снаряженная приманка закончилась."
+    },
+    {
+      "source": "Zander",
+      "value": "Судак"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 видов"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} рыба"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Наживка для марлина для ловли абиссального марлина."
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} Мир"
+    },
+    {
+      "source": "{0} coins",
+      "value": "Монеты {0}"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} оборудован."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} макс. кг • Наживка {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} ловит рыбу в {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "<  Предыдущий"
+    }
+  ]
+}

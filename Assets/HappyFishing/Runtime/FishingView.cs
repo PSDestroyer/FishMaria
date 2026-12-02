@@ -59,6 +59,7 @@ namespace HappyFishing
         private bool draftVibration;
         private bool draftHints;
         private bool draftEasy;
+        private int draftLanguage;
         private bool fromMap;
 
         private void CreateView()
@@ -306,8 +307,20 @@ namespace HappyFishing
             Shadow shadow = label.gameObject.AddComponent<Shadow>();
             shadow.effectColor = new Color32(0, 14, 33, 210);
             shadow.effectDistance = new Vector2(1, -2);
-            label.text = text;
+            LocalizeLabel(label, text);
             return label;
+        }
+
+        private void LocalizeLabel(Text label, string text)
+        {
+            label.text = Tr(text);
+            if (language.IsEnglish) return;
+            if (language.Font) label.font = language.Font;
+            if (language.IsRightToLeft && label.alignment == TextAnchor.MiddleLeft)
+                label.alignment = TextAnchor.MiddleRight;
+            label.resizeTextForBestFit = true;
+            label.resizeTextMinSize = Mathf.Max(12, label.fontSize / 2);
+            label.resizeTextMaxSize = label.fontSize;
         }
 
         private Choice Button(Rect rect, string text, Action pick, Color? color = null, int fontSize = 23,
@@ -438,12 +451,11 @@ namespace HappyFishing
         {
             Panel(new Rect(35, 24, 275, 63), Ink);
             WorldIcon(new Rect(40, 24, 87, 62), world);
-            Label(new Rect(126, 26, 175, 59), CurrentLocation + "\nLevel " + (level + 1), 18, White, TextAnchor.MiddleLeft);
+            Label(new Rect(126, 26, 175, 59), Tr(CurrentLocation) + "\n" + Tr("Level {0}", level + 1), 18, White, TextAnchor.MiddleLeft);
             Panel(new Rect(930, 24, 315, 83), Ink);
             Art(new Rect(945, 29, 45, 31), "hud-icons", GridUv(3, 5, 1));
-            Label(new Rect(996, 26, 234, 35), profile.coins.ToString("N0") + " coins", 25, Gold, TextAnchor.MiddleRight, title: true);
-            Label(new Rect(944, 62, 286, 34), FishingContent.Capacity[profile.rod] + " kg max  •  Bait " +
-                profile.baitStock[profile.bait] + "/10", 20, White, TextAnchor.MiddleRight);
+            Label(new Rect(996, 26, 234, 35), Tr("{0} coins", profile.coins.ToString("N0")), 25, Gold, TextAnchor.MiddleRight, title: true);
+            Label(new Rect(944, 62, 286, 34), Tr("{0} kg max  •  Bait {1}/10", FishingContent.Capacity[profile.rod], profile.baitStock[profile.bait]), 20, White, TextAnchor.MiddleRight);
         }
     }
 }

@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (taso + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ Nykyinen sijainti, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ profile.Discovered(next) +"
+    },
+    {
+      "source": " Fish",
+      "value": "Kala"
+    },
+    {
+      "source": " New Species",
+      "value": "Uusi laji"
+    },
+    {
+      "source": " World   ›",
+      "value": "Maailma ›"
+    },
+    {
+      "source": " coins",
+      "value": "kolikoita"
+    },
+    {
+      "source": " kg",
+      "value": "kg"
+    },
+    {
+      "source": " to unlock.",
+      "value": "avataksesi lukituksen."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Tauko"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", edistyminen.kiinni) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", takaisin,"
+    },
+    {
+      "source": "-art",
+      "value": "-taide"
+    },
+    {
+      "source": "-chrome",
+      "value": "- kromi"
+    },
+    {
+      "source": "-controls",
+      "value": "- säätimet"
+    },
+    {
+      "source": "-empty",
+      "value": "-tyhjä"
+    },
+    {
+      "source": "-focus",
+      "value": "- keskittyä"
+    },
+    {
+      "source": "-lake",
+      "value": "-järvi"
+    },
+    {
+      "source": "-location-",
+      "value": "-sijainti-"
+    },
+    {
+      "source": "-locked",
+      "value": "- lukittu"
+    },
+    {
+      "source": "-logo",
+      "value": "-logo"
+    },
+    {
+      "source": "-menu-",
+      "value": "-valikko-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-valikko-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-esikatselu-"
+    },
+    {
+      "source": "-reel",
+      "value": "-kela"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Vahvista"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Koukku    +  Tauko"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Valitse"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Valitse    B  Takaisin"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Valitse    B  Kokoelma"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Valitse    B  Tason valinta"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Valitse    B  Tason valinta    +  Tauko"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Valitse    B  Maailmat"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Katso Kala    B  Takaisin"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "A peaceful lake with familiar fish. Täydellinen aloittelijoille!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Rauhallinen järvi, jossa on paljon tuttuja kaloja. Täydellinen aloittelijoille!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Abyssal Marlin"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Lisää kokoelmaan"
+    },
+    {
+      "source": "Adjust",
+      "value": "Säädä"
+    },
+    {
+      "source": "Albacore",
+      "value": "valkotonnikala"
+    },
+    {
+      "source": "All",
+      "value": "Kaikki"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Kaikki 64 lajia löydetty"
+    },
+    {
+      "source": "Amberjack",
+      "value": "Amberjack"
+    },
+    {
+      "source": "Anchovy",
+      "value": "Anjovis"
+    },
+    {
+      "source": "Apply",
+      "value": "Käytä"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "Atlantin lohi"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Houkuttelee valikoituja lajeja."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Houkuttelee Mestarikalaa."
+    },
+    {
+      "source": "Back",
+      "value": "Takaisin"
+    },
+    {
+      "source": "Bait",
+      "value": "syötti"
+    },
+    {
+      "source": "Barbel",
+      "value": "Barbel"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barracuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Paras saalis: {0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "Isosilmätonnikala"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Mustalahna"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Black Marlin"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Sininen hylly"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "Tonnikala"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Bluegill"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Bluewater Bay"
+    },
+    {
+      "source": "Bonito",
+      "value": "Bonito"
+    },
+    {
+      "source": "Bread",
+      "value": "leipää"
+    },
+    {
+      "source": "Bream",
+      "value": "Lahna"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Purotaimen"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Brown Bullhead"
+    },
+    {
+      "source": "Burbot",
+      "value": "Mateen"
+    },
+    {
+      "source": "Buy",
+      "value": "Osta"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Osta {0}-kolikoilla"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Heitä siima"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Poistu rannikolta ja tutki riuttoja, lahtia ja vuorovesi."
+    },
+    {
+      "source": "Catch ",
+      "value": "Ota kiinni"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Ota kala kiinni"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Pyydä kalaa yli {0} kg (paras {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Pyydä kalaa {0} ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Monni syötti"
+    },
+    {
+      "source": "Change World",
+      "value": "Muuta maailmaa"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Channel Catfish"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Valitse syötti"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Valitse toinen syötti tai täytä varastosi myymälässä."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Valitse toinen syötti tai täytä varastosi."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Valitse tähän paikkaan sopiva syötti ja sauva."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Valitse syötti särkille tai ahvenelle."
+    },
+    {
+      "source": "Chub",
+      "value": "Chub"
+    },
+    {
+      "source": "Cod",
+      "value": "Turska"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Kolikot: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Kokoelma"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Kokoelma valmis!"
+    },
+    {
+      "source": "Common",
+      "value": "Yleistä"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Karppi"
+    },
+    {
+      "source": "Complete",
+      "value": "Täydellinen"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Suorita edellinen taso avataksesi tämän sijainnin."
+    },
+    {
+      "source": "Confirm",
+      "value": "Vahvista"
+    },
+    {
+      "source": "Continue",
+      "value": "Jatka"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Ohjaus: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Coral Cove"
+    },
+    {
+      "source": "Corn",
+      "value": "Maissi"
+    },
+    {
+      "source": "Credits",
+      "value": "Krediitit"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "Crucian Carp"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Syvä sininen"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Deep Channel"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Syvänmeren syötti"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Vaikeus"
+    },
+    {
+      "source": "Discover ",
+      "value": "Tutustu"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Tutustu kaikkiin lajeihin"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Tutustu kaikkiin {0}-lajeihin avataksesi lukituksen."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Tutustu Mestarikalaan"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Tutustu {0} uusiin lajeihin ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Löydetyt lajit:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Näytön vinkit"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Drift Line"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Kestävyys: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "Helppoa"
+    },
+    {
+      "source": "Equip",
+      "value": "Varusta"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Varusta sauva"
+    },
+    {
+      "source": "Equipped",
+      "value": "Varustettu"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Nopea vesi, vahvempia kaloja ja uusia lajeja löydettäväksi."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Kalasyötti"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Kalakokoelma"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Kalan tiedot"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Nyt nappasi!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Kalapalat"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Onkivapa"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Vavat"
+    },
+    {
+      "source": "Flounder",
+      "value": "Kampela"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Fly Bait"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Flying Fish"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Flying Fish Viehe"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Tarkennusrengas"
+    },
+    {
+      "source": "Free",
+      "value": "Ilmainen"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "Makean veden rumpu"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Jättiläismonni syötti"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Kultapäälahna"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Kultainen hauki"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "Ruohokarppi"
+    },
+    {
+      "source": "Grayling",
+      "value": "Harjus"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Erinomainen paikalliselle kalalle."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Sopii pienille järvikaloille."
+    },
+    {
+      "source": "Grouper",
+      "value": "ryypylväs"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Kasvupaikka: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "Pallas"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Pallaksen syötti"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Happy Fishing Canvas"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Harbour Mouth"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Suuntaa avoveteen etsimään suurimpia kaloja."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Raskas kalasyötti"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Raskas viehe"
+    },
+    {
+      "source": "Herring",
+      "value": "Silli"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Kelaa pitämällä painiketta pohjassa."
+    },
+    {
+      "source": "Hook",
+      "value": "Koukku"
+    },
+    {
+      "source": "Ide",
+      "value": "Ide"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Hyönteissyötti"
+    },
+    {
+      "source": "Keep",
+      "value": "Pidä"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Säilytä • Lisää kokoelmaan"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Älä vielä paina."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Kelp puutarha"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "kuningasmakrilli"
+    },
+    {
+      "source": "Lake",
+      "value": "Järvi"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Lake Pro Rod"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "Lake Trout"
+    },
+    {
+      "source": "Language",
+      "value": "Kieli"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Vasen / Oikea"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Vasen / Oikea  Säädä    A  Valitse    B  Takaisin"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Legendaarinen Rod"
+    },
+    {
+      "source": "Let go!",
+      "value": "Vapauta!"
+    },
+    {
+      "source": "Level ",
+      "value": "Taso"
+    },
+    {
+      "source": "Level Select",
+      "value": "Tason valinta"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Taso {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Lily Haven"
+    },
+    {
+      "source": "Live values",
+      "value": "Eläviä arvoja"
+    },
+    {
+      "source": "Locked",
+      "value": "Lukittu"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Lvl."
+    },
+    {
+      "source": "Mackerel",
+      "value": "Makrilli"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Makrilli syötti"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "Kartta"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Marlin Bait"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Mestari Kala"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Mestari Kala"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Mestari kala kiinni!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Mestari Fish löydetty"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Mestarikala {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Enimmäismäärä: {0} kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Musiikin äänenvoimakkuus"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Seuraava kala"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Seuraava kala ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Hieno saalis!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Ei varastoitua kalaa"
+    },
+    {
+      "source": "Normal",
+      "value": "Normaali"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Pohjoinen hauki"
+    },
+    {
+      "source": "Now!",
+      "value": "nyt!"
+    },
+    {
+      "source": "OFF",
+      "value": "POIS PÄÄLTÄ"
+    },
+    {
+      "source": "ON",
+      "value": "PÄÄLLÄ"
+    },
+    {
+      "source": "Ocean",
+      "value": "Ocean"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Ocean Pro Rod"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Ocean Squid"
+    },
+    {
+      "source": "Off",
+      "value": "Pois päältä"
+    },
+    {
+      "source": "Oh No!",
+      "value": "Voi ei!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Vanha silta"
+    },
+    {
+      "source": "On",
+      "value": "Päällä"
+    },
+    {
+      "source": "Open Water",
+      "value": "Avoin vesi"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Syöttistä loppu"
+    },
+    {
+      "source": "Owned",
+      "value": "Omistettu"
+    },
+    {
+      "source": "Pause",
+      "value": "Tauko"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Keskeytä valikko"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Pebble Run"
+    },
+    {
+      "source": "Perch",
+      "value": "Ahven"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Pine Point"
+    },
+    {
+      "source": "Play",
+      "value": "Pelaa"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Peliaika: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Pelaaja"
+    },
+    {
+      "source": "Pollock",
+      "value": "Pollock"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Teho: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Paina A, kun punainen viiva on vihreällä alueella."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Paina A, kun punainen viiva on vihreän alueen sisällä."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Edellinen kala"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Siirry eteenpäin tämän syötin avaamiseksi."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Siirry eteenpäin tämän tangon avaamiseksi."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Kurpitsansiemen"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Hiljainen Ranta"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "Kirjolohi"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Rapid Reach"
+    },
+    {
+      "source": "Rare",
+      "value": "Harvinainen"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "Red Mullet"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Reef Monarch"
+    },
+    {
+      "source": "Refill",
+      "value": "Täytä uudelleen"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Jäljellä: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Pakollinen:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Palkinto: +{0} kolikoita"
+    },
+    {
+      "source": "River",
+      "value": "joki"
+    },
+    {
+      "source": "River Dace",
+      "value": "Dace-joki"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "River Master Rod"
+    },
+    {
+      "source": "River Worm",
+      "value": "Joki Worm"
+    },
+    {
+      "source": "Roach",
+      "value": "Särki"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Rocky Coast"
+    },
+    {
+      "source": "Rudd",
+      "value": "Rudd"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "SFX Volume"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Purjekala"
+    },
+    {
+      "source": "Sardine",
+      "value": "Sardiini"
+    },
+    {
+      "source": "Sea",
+      "value": "Meri"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "Meribassi"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Sea Explorer Rod"
+    },
+    {
+      "source": "Seamount",
+      "value": "Seamount"
+    },
+    {
+      "source": "Select",
+      "value": "Valitse"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Valitse syötti"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Valitse Onkivapa"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Valitse taso"
+    },
+    {
+      "source": "Select a World",
+      "value": "Valitse maailma"
+    },
+    {
+      "source": "Sell",
+      "value": "Myy"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Myy varastoitua kalaa"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Myydään +{0} kolikoilla"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Myy varastoitua kalaa +{0} kolikoilla"
+    },
+    {
+      "source": "Settings",
+      "value": "Asetukset"
+    },
+    {
+      "source": "Shop",
+      "value": "Kauppa"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Hopealahna"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Silver Falls"
+    },
+    {
+      "source": "Skipjack",
+      "value": "boniitti"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Pieni katkarapu"
+    },
+    {
+      "source": "Snapper",
+      "value": "Snapper"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Laji: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Spinner-syötti"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Kalmari syötti"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Käynnistystanko"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Sterlet"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Varastoitu kala: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Lyö nyt"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Sturgeon King"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Aurinkoinen laituri"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Sunset Lake"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Miekkakala"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Miekkakalan viehe"
+    },
+    {
+      "source": "Tench",
+      "value": "Suutari"
+    },
+    {
+      "source": "The Abyss",
+      "value": "Abyss"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "Kala pakeni"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Vuorovesiriutta"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Yhteensä pyydetty: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Kalojen kokonaismäärä: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Yritä uudelleen"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Tonnikala Viehe"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Twilight Pankki"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Tyypillinen paino: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Vedenalainen liike"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Arvo: {0} kolikot"
+    },
+    {
+      "source": "Vibration",
+      "value": "Tärinä"
+    },
+    {
+      "source": "View Fish",
+      "value": "Katso Kala"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Odotetaan, että kala nappaa…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Kullakuha"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Paino: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "White Sucker"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Willow Bend"
+    },
+    {
+      "source": "Works for",
+      "value": "Toimii"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Maailma: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "Maailmat"
+    },
+    {
+      "source": "Worm",
+      "value": "mato"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Muuta maailmaa"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "Keltaevät"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Tarvitset lisää kolikoita tähän sauvaan."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Tarvitset lisää kolikoita täyttääksesi tämän syötin."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Varustettu syöttisi on loppunut."
+    },
+    {
+      "source": "Zander",
+      "value": "Kuha"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 lajia"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} kalat"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlin Syötti Abyssal Marlinin kalastukseen."
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} maailma"
+    },
+    {
+      "source": "{0} coins",
+      "value": "{0} kolikot"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} varustettu."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg max • Syötti {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} kalastaa paikassa {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "‹ Edellinen"
+    }
+  ]
+}

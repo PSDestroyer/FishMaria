@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (poziom + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ Obecna lokalizacja, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ profil.Odkryty(następny) +"
+    },
+    {
+      "source": " Fish",
+      "value": "Ryba"
+    },
+    {
+      "source": " New Species",
+      "value": "Nowy gatunek"
+    },
+    {
+      "source": " World   ›",
+      "value": "Świat ›"
+    },
+    {
+      "source": " coins",
+      "value": "monety"
+    },
+    {
+      "source": " kg",
+      "value": "kg"
+    },
+    {
+      "source": " to unlock.",
+      "value": "odblokować."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Pauza"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Postęp.złapany) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", z powrotem,"
+    },
+    {
+      "source": "-art",
+      "value": "-sztuka"
+    },
+    {
+      "source": "-chrome",
+      "value": "-chrom"
+    },
+    {
+      "source": "-controls",
+      "value": "-kontrole"
+    },
+    {
+      "source": "-empty",
+      "value": "-pusty"
+    },
+    {
+      "source": "-focus",
+      "value": "-skup się"
+    },
+    {
+      "source": "-lake",
+      "value": "-jezioro"
+    },
+    {
+      "source": "-location-",
+      "value": "-lokalizacja-"
+    },
+    {
+      "source": "-locked",
+      "value": "-zablokowany"
+    },
+    {
+      "source": "-logo",
+      "value": "-logo"
+    },
+    {
+      "source": "-menu-",
+      "value": "-menu-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-menu-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-podgląd-"
+    },
+    {
+      "source": "-reel",
+      "value": "-rolka"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Potwierdź"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Hak    +  Pauza"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Wybierz"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Wybierz    B  Powrót"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Wybierz    B  Kolekcja"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Wybierz    B  Poziom Wybierz"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Wybierz    B  Poziom Wybierz    +  Pauza"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Wybierz    B  Światy"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Zobacz Rybę    B  Powrót"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Spokojne jezioro ze znanymi rybami. Idealny dla początkujących!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Spokojne jezioro z wieloma znanymi rybami. Idealny dla początkujących!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Marlin głębinowy"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Dodaj do kolekcji"
+    },
+    {
+      "source": "Adjust",
+      "value": "Dostosuj"
+    },
+    {
+      "source": "Albacore",
+      "value": "Albacore"
+    },
+    {
+      "source": "All",
+      "value": "Wszystko"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Odkryto wszystkie 64 gatunki"
+    },
+    {
+      "source": "Amberjack",
+      "value": "Bursztyn"
+    },
+    {
+      "source": "Anchovy",
+      "value": "Anchois"
+    },
+    {
+      "source": "Apply",
+      "value": "Zastosuj"
+    },
+    {
+      "source": "Asp",
+      "value": "Boleń"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "łosoś atlantycki"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Przyciąga wybrane gatunki."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Przyciąga Rybę Mistrza."
+    },
+    {
+      "source": "Back",
+      "value": "Powrót"
+    },
+    {
+      "source": "Bait",
+      "value": "Przynęta"
+    },
+    {
+      "source": "Barbel",
+      "value": "Brzana"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barakuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Najlepszy połów: {0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "Opastun, tuńczyk"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Leszcz czarny"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Marlin czarny"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Niebieska półka"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "Tuńczyk błękitnopłetwy"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Bluegill"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Zatoka Bluewater"
+    },
+    {
+      "source": "Bonito",
+      "value": "Bonito"
+    },
+    {
+      "source": "Bread",
+      "value": "Chleb"
+    },
+    {
+      "source": "Bream",
+      "value": "Leszcz"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Pstrąg potokowy"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Głowa brunatna"
+    },
+    {
+      "source": "Burbot",
+      "value": "Miętus"
+    },
+    {
+      "source": "Buy",
+      "value": "Kup"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Kup za monety {0}"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Zarzuć żyłkę"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Opuść wybrzeże i eksploruj rafy, zatoczki i pływy."
+    },
+    {
+      "source": "Catch ",
+      "value": "Złap"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Złap rybę"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Złów rybę powyżej {0} kg (najlepiej {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Złów rybę {0} ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Przynęta na sumy"
+    },
+    {
+      "source": "Change World",
+      "value": "Zmień świat"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Sum kanałowy"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Wybierz Przynętę"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Wybierz inną przynętę lub uzupełnij zapasy w sklepie."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Wybierz inną przynętę lub uzupełnij zapasy."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Wybierz przynętę i wędkę odpowiednią do tego miejsca."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Wybierz przynętę na płoć lub okonia."
+    },
+    {
+      "source": "Chub",
+      "value": "Kleń"
+    },
+    {
+      "source": "Cod",
+      "value": "Dorsz"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Monety: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Kolekcja"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Kolekcja ukończona!"
+    },
+    {
+      "source": "Common",
+      "value": "Powszechne"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Karp pospolity"
+    },
+    {
+      "source": "Complete",
+      "value": "Kompletny"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Ukończ poprzedni poziom, aby odblokować tę lokację."
+    },
+    {
+      "source": "Confirm",
+      "value": "Potwierdź"
+    },
+    {
+      "source": "Continue",
+      "value": "Kontynuuj"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Sterowanie: {0}/6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Zatoka Koralowa"
+    },
+    {
+      "source": "Corn",
+      "value": "Kukurydza"
+    },
+    {
+      "source": "Credits",
+      "value": "Kredyty"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "karaś"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Głęboki błękit"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Głęboki kanał"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Przynęta głębinowa"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Trudność"
+    },
+    {
+      "source": "Discover ",
+      "value": "Odkryj"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Odkryj każdy gatunek w"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Odkryj każdy gatunek w {0}, aby odblokować."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Odkryj Mistrza Ryby"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Odkryj nowy gatunek {0} ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Odkryte gatunki:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Wyświetl wskazówki"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Linia dryfu"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Trwałość: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "Łatwe"
+    },
+    {
+      "source": "Equip",
+      "value": "Wyposaż"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Wyposaż pręt"
+    },
+    {
+      "source": "Equipped",
+      "value": "Wyposażony"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Szybka woda, silniejsze ryby i nowe gatunki do odkrycia."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Przynęta na ryby"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Kolekcja ryb"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Szczegóły ryb"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Ryba bierze!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Kawałki Ryby"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Wędka"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Wędki"
+    },
+    {
+      "source": "Flounder",
+      "value": "Flądra"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Przynęta na muchy"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Ryby latające"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Przynęta na latające ryby"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Pierścień ostrości"
+    },
+    {
+      "source": "Free",
+      "value": "Bezpłatny"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "Bęben słodkowodny"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Przynęta na gigantyczne sumy"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Dorada leszcz"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Złoty Szczupak"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "Karp trawiasty"
+    },
+    {
+      "source": "Grayling",
+      "value": "lipień"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Idealne do lokalnych ryb."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Świetnie nadaje się do połowu małych ryb jeziornych."
+    },
+    {
+      "source": "Grouper",
+      "value": "Grouper"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Siedlisko: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "Halibut"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Przynęta na halibuta"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Szczęśliwe płótno wędkarskie"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Usta Portowe"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Wypłyń na otwartą wodę w poszukiwaniu największej ryby."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Ciężka przynęta na ryby"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Ciężka przynęta"
+    },
+    {
+      "source": "Herring",
+      "value": "Śledź"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Przytrzymaj, żeby zwijać."
+    },
+    {
+      "source": "Hook",
+      "value": "Hak"
+    },
+    {
+      "source": "Ide",
+      "value": "Ide"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Przynęta na owady"
+    },
+    {
+      "source": "Keep",
+      "value": "Zachowaj"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Zachowaj • Dodaj do kolekcji"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Jeszcze nie naciskaj."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Ogród Kelpów"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "Makrela królewska"
+    },
+    {
+      "source": "Lake",
+      "value": "Jezioro"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Wędka Lake Pro"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "Pstrąg jeziorny"
+    },
+    {
+      "source": "Language",
+      "value": "Język"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Lewo/Prawo"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Lewo/Prawo  Dostosuj    A  Wybierz    B  Powrót"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Legendarny pręt"
+    },
+    {
+      "source": "Let go!",
+      "value": "Puść przycisk!"
+    },
+    {
+      "source": "Level ",
+      "value": "Poziom"
+    },
+    {
+      "source": "Level Select",
+      "value": "Poziom Wybierz"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Poziom {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Lily Haven"
+    },
+    {
+      "source": "Live values",
+      "value": "Żywe wartości"
+    },
+    {
+      "source": "Locked",
+      "value": "Zablokowane"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Poziom"
+    },
+    {
+      "source": "Mackerel",
+      "value": "Makrela"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Przynęta na makrele"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "Mapa"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Marlin Bait"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Mistrz Ryba"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Mistrz Ryba"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Mistrzowska ryba złapana!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Odkryto Mistrza Rybę"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Mistrz Ryby {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Maksymalnie: {0} kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Głośność muzyki"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Następna ryba"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Następna Ryba ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Ładny połów!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Żadnych przechowywanych ryb"
+    },
+    {
+      "source": "Normal",
+      "value": "Normalne"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Szczupak północny"
+    },
+    {
+      "source": "Now!",
+      "value": "Teraz!"
+    },
+    {
+      "source": "OFF",
+      "value": "WYŁ"
+    },
+    {
+      "source": "ON",
+      "value": "WŁ"
+    },
+    {
+      "source": "Ocean",
+      "value": "Ocean"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Wędka Ocean Pro"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Kałamarnica Oceaniczna"
+    },
+    {
+      "source": "Off",
+      "value": "Wyłączone"
+    },
+    {
+      "source": "Oh No!",
+      "value": "O nie!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Stary Most"
+    },
+    {
+      "source": "On",
+      "value": "Włączone"
+    },
+    {
+      "source": "Open Water",
+      "value": "Otwarta Woda"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Poza przynętą"
+    },
+    {
+      "source": "Owned",
+      "value": "Posiadany"
+    },
+    {
+      "source": "Pause",
+      "value": "Pauza"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Menu pauzy"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Bieg po kamieniach"
+    },
+    {
+      "source": "Perch",
+      "value": "Okoń"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Sosnowy Punkt"
+    },
+    {
+      "source": "Play",
+      "value": "Zagraj"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Czas gry: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Gracz"
+    },
+    {
+      "source": "Pollock",
+      "value": "mintaj"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Moc: {0}/6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Naciśnij A, gdy czerwona linia znajdzie się w zielonej strefie."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Naciśnij A, gdy czerwona linia znajdzie się w zielonej strefie."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Poprzednia ryba"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Postępuj dalej, aby odblokować tę przynętę."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Przejdź dalej, aby odblokować tę wędkę."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Nasiona dyni"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Cichy Brzeg"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "Pstrąg tęczowy"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Szybki zasięg"
+    },
+    {
+      "source": "Rare",
+      "value": "Rzadkie"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "barwena czerwona"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Reef Monarch"
+    },
+    {
+      "source": "Refill",
+      "value": "Uzupełnij"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Pozostałe: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Wymagane:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Nagroda: +{0} monety"
+    },
+    {
+      "source": "River",
+      "value": "Rzeka"
+    },
+    {
+      "source": "River Dace",
+      "value": "Rzeka Dace"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "Rod Mistrza Rzeki"
+    },
+    {
+      "source": "River Worm",
+      "value": "Rzeczny robak"
+    },
+    {
+      "source": "Roach",
+      "value": "Płoć"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Skaliste Wybrzeże"
+    },
+    {
+      "source": "Rudd",
+      "value": "Wzdręga"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "Głośność SFX"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Żaglica"
+    },
+    {
+      "source": "Sardine",
+      "value": "Sardynka"
+    },
+    {
+      "source": "Sea",
+      "value": "Morze"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "Okoń morski"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Wędka badacza morza"
+    },
+    {
+      "source": "Seamount",
+      "value": "Góra Podmorska"
+    },
+    {
+      "source": "Select",
+      "value": "Wybierz"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Wybierz Przynętę"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Wybierz Wędkę"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Wybierz poziom"
+    },
+    {
+      "source": "Select a World",
+      "value": "Wybierz świat"
+    },
+    {
+      "source": "Sell",
+      "value": "Sprzedaj"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Sprzedaj przechowywane ryby"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Sprzedaj za monety +{0}"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Sprzedaj przechowywane ryby za monety +{0}"
+    },
+    {
+      "source": "Settings",
+      "value": "Ustawienia"
+    },
+    {
+      "source": "Shop",
+      "value": "Sklep"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Leszcz srebrny"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Srebrne Wodospady"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Bonito"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Mała krewetka"
+    },
+    {
+      "source": "Snapper",
+      "value": "Snapper"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Gatunek: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Przynęta Spinner"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Przynęta na kalmary"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Pręt rozrusznika"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Sterlet"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Przechowywane ryby: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Uderz teraz"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "król jesiotr"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Słoneczne molo"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Jezioro Zachodzącego Słońca"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Miecznik"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Przynęta na miecznika"
+    },
+    {
+      "source": "Tench",
+      "value": "Lin"
+    },
+    {
+      "source": "The Abyss",
+      "value": "Otchłań"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "Ryba uciekła"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Rafa pływowa"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Łącznie złowionych ryb: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Razem ryby: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Spróbuj ponownie"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Przynęta na tuńczyka"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Bank Zmierzchu"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Typowa waga: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Ruch podwodny"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Wartość: monety {0}"
+    },
+    {
+      "source": "Vibration",
+      "value": "Wibracje"
+    },
+    {
+      "source": "View Fish",
+      "value": "Zobacz Rybę"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Czekamy na branie…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Walleye"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Waga: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "Biały frajer"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Zakręt Wierzby"
+    },
+    {
+      "source": "Works for",
+      "value": "Pracuje dla"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Świat: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "Światy"
+    },
+    {
+      "source": "Worm",
+      "value": "Robak"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Zmień świat"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "żółtopłetwy"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Potrzebujesz więcej monet do tej wędki."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Potrzebujesz więcej monet, aby uzupełnić tę przynętę."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Twoja przynęta się skończyła."
+    },
+    {
+      "source": "Zander",
+      "value": "Sandacz"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 gatunków"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "Ryba {0} / {1}"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlin Przynęta do połowu marlina głębinowego."
+    },
+    {
+      "source": "{0} World",
+      "value": "Świat {0}"
+    },
+    {
+      "source": "{0} coins",
+      "value": "Monety {0}"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "Wyposażony w {0}."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg max • Przynęta {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} do łowienia w {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "<  Poprzedni"
+    }
+  ]
+}

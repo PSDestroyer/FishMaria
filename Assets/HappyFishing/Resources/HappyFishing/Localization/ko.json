@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (레벨 + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ 현재 위치, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ TR("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ 프로필.발견됨(다음) +"
+    },
+    {
+      "source": " Fish",
+      "value": "물고기"
+    },
+    {
+      "source": " New Species",
+      "value": "새로운 종"
+    },
+    {
+      "source": " World   ›",
+      "value": "세계 ›"
+    },
+    {
+      "source": " coins",
+      "value": "동전"
+    },
+    {
+      "source": " kg",
+      "value": "kg"
+    },
+    {
+      "source": " to unlock.",
+      "value": "잠금을 해제합니다."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  일시중지"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", 진행.잡음) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", 뒤로,"
+    },
+    {
+      "source": "-art",
+      "value": "-예술"
+    },
+    {
+      "source": "-chrome",
+      "value": "-크롬"
+    },
+    {
+      "source": "-controls",
+      "value": "-컨트롤"
+    },
+    {
+      "source": "-empty",
+      "value": "-비어 있음"
+    },
+    {
+      "source": "-focus",
+      "value": "-초점"
+    },
+    {
+      "source": "-lake",
+      "value": "-호수"
+    },
+    {
+      "source": "-location-",
+      "value": "-위치-"
+    },
+    {
+      "source": "-locked",
+      "value": "-잠김"
+    },
+    {
+      "source": "-logo",
+      "value": "-로고"
+    },
+    {
+      "source": "-menu-",
+      "value": "-메뉴-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-메뉴-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-미리보기-"
+    },
+    {
+      "source": "-reel",
+      "value": "-릴"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  확인"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  후크    +  일시중지"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  선택"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  선택    B  뒤로"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  선택    B  컬렉션"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  선택    B  레벨 선택"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  선택    B  레벨 선택    +  일시중지"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  선택    B  세계"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  물고기 보기    B  뒤로"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "익숙한 물고기가 있는 평화로운 호수. 초보자에게 딱 맞습니다!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "친숙한 물고기가 많이 있는 평화로운 호수. 초보자에게 딱 맞습니다!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "심연 청새치"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "컬렉션에 추가"
+    },
+    {
+      "source": "Adjust",
+      "value": "조정하다"
+    },
+    {
+      "source": "Albacore",
+      "value": "날개다랑어"
+    },
+    {
+      "source": "All",
+      "value": "모두"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "총 64종 발견"
+    },
+    {
+      "source": "Amberjack",
+      "value": "앰버잭"
+    },
+    {
+      "source": "Anchovy",
+      "value": "멸치"
+    },
+    {
+      "source": "Apply",
+      "value": "적용"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "대서양 연어"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "특정 종을 유인합니다."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "마스터 피쉬를 유인합니다."
+    },
+    {
+      "source": "Back",
+      "value": "뒤로"
+    },
+    {
+      "source": "Bait",
+      "value": "미끼"
+    },
+    {
+      "source": "Barbel",
+      "value": "바벨"
+    },
+    {
+      "source": "Barracuda",
+      "value": "바라쿠다"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "베스트캐치 : {0}kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "눈다랑어"
+    },
+    {
+      "source": "Black Bream",
+      "value": "검은 도미"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "블랙 말린"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "파란색 선반"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "참다랑어"
+    },
+    {
+      "source": "Bluegill",
+      "value": "블루길"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "블루워터 베이"
+    },
+    {
+      "source": "Bonito",
+      "value": "가다랭이"
+    },
+    {
+      "source": "Bread",
+      "value": "빵"
+    },
+    {
+      "source": "Bream",
+      "value": "도미"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "브룩 송어"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "브라운 불헤드"
+    },
+    {
+      "source": "Burbot",
+      "value": "버봇"
+    },
+    {
+      "source": "Buy",
+      "value": "구매"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "{0} 코인으로 구매"
+    },
+    {
+      "source": "Cast Line",
+      "value": "낚싯줄 던지기"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "해안을 벗어나 산호초, 작은 만, 조수를 탐험해 보세요."
+    },
+    {
+      "source": "Catch ",
+      "value": "캐치"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "물고기를 잡아라"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "{0}kg(최고 {1}kg) 이상의 물고기를 잡으세요"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "{0} 물고기 잡기 ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "메기 미끼"
+    },
+    {
+      "source": "Change World",
+      "value": "세상을 바꾸다"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "채널 메기"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "미끼를 선택하세요"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "다른 미끼를 선택하거나 상점에서 재고를 보충하세요."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "다른 미끼를 선택하거나 재고를 다시 채우십시오."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "이 위치에 적합한 미끼와 낚싯대를 선택하세요."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "바퀴벌레나 농어를 위한 미끼를 선택하세요."
+    },
+    {
+      "source": "Chub",
+      "value": "Chub"
+    },
+    {
+      "source": "Cod",
+      "value": "대구"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "동전: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "컬렉션"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "컬렉션 완성!"
+    },
+    {
+      "source": "Common",
+      "value": "공통"
+    },
+    {
+      "source": "Common Carp",
+      "value": "일반 잉어"
+    },
+    {
+      "source": "Complete",
+      "value": "완료"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "이 위치를 잠금 해제하려면 이전 레벨을 완료하세요."
+    },
+    {
+      "source": "Confirm",
+      "value": "확인"
+    },
+    {
+      "source": "Continue",
+      "value": "계속"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "제어: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "코럴 코브"
+    },
+    {
+      "source": "Corn",
+      "value": "옥수수"
+    },
+    {
+      "source": "Credits",
+      "value": "크레딧"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "붕어"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "딥블루"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "딥 채널"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "심해 미끼"
+    },
+    {
+      "source": "Difficulty",
+      "value": "난이도"
+    },
+    {
+      "source": "Discover ",
+      "value": "발견하다"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "모든 종을 발견하세요"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "잠금을 해제하려면 {0}의 모든 종을 발견하세요."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "마스터 피시를 찾아보세요"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "{0} 새로운 종({1})을 발견하세요"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "발견된 종:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "힌트 표시"
+    },
+    {
+      "source": "Drift Line",
+      "value": "드리프트 라인"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "내구성 : {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "쉬움"
+    },
+    {
+      "source": "Equip",
+      "value": "장비하다"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "로드 장착"
+    },
+    {
+      "source": "Equipped",
+      "value": "갖추고 있음"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "빠른 물살, 더 강한 물고기, 그리고 새로운 종을 발견해보세요."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "물고기 미끼"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "물고기 컬렉션"
+    },
+    {
+      "source": "Fish Details",
+      "value": "물고기 세부 사항"
+    },
+    {
+      "source": "Fish On!",
+      "value": "물고기가 걸렸어요!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "생선 조각"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "낚싯대"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "낚싯대"
+    },
+    {
+      "source": "Flounder",
+      "value": "가자미"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "플라이 미끼"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "날치"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "날치 미끼"
+    },
+    {
+      "source": "Focus ring",
+      "value": "초점 링"
+    },
+    {
+      "source": "Free",
+      "value": "무료"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "민물 드럼"
+    },
+    {
+      "source": "Gar",
+      "value": "가르"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "거대 메기 미끼"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "금머리 도미"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "골든 파이크"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "잔디 잉어"
+    },
+    {
+      "source": "Grayling",
+      "value": "Grayling"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "현지 생선에 좋습니다."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "작은 호수 물고기에게 좋습니다."
+    },
+    {
+      "source": "Grouper",
+      "value": "그루퍼"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "서식지: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "갈비"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "넙치 미끼"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "행복한 낚시 캔버스"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "하버 마우스"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "가장 큰 물고기를 찾아 바다로 향하세요."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "무거운 물고기 미끼"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "헤비 루어"
+    },
+    {
+      "source": "Herring",
+      "value": "청어"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "길게 눌러 감아요."
+    },
+    {
+      "source": "Hook",
+      "value": "후크"
+    },
+    {
+      "source": "Ide",
+      "value": "이데"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "곤충 미끼"
+    },
+    {
+      "source": "Keep",
+      "value": "유지하다"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "유지 • 컬렉션에 추가"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "아직 누르지 마세요."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "다시마 정원"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "왕고등어"
+    },
+    {
+      "source": "Lake",
+      "value": "호수"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "레이크 프로로드"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "호수 송어"
+    },
+    {
+      "source": "Language",
+      "value": "언어"
+    },
+    {
+      "source": "Left / Right",
+      "value": "왼쪽 / 오른쪽"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "왼쪽 / 오른쪽  조정하다    A  선택    B  뒤로"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "전설의 막대"
+    },
+    {
+      "source": "Let go!",
+      "value": "버튼을 놓아요!"
+    },
+    {
+      "source": "Level ",
+      "value": "레벨"
+    },
+    {
+      "source": "Level Select",
+      "value": "레벨 선택"
+    },
+    {
+      "source": "Level {0}",
+      "value": "레벨 {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "릴리 헤이븐"
+    },
+    {
+      "source": "Live values",
+      "value": "실시간 가치"
+    },
+    {
+      "source": "Locked",
+      "value": "잠김"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "레벨"
+    },
+    {
+      "source": "Mackerel",
+      "value": "고등어"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "고등어 미끼"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "마히마히"
+    },
+    {
+      "source": "Map",
+      "value": "지도"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "말린 미끼"
+    },
+    {
+      "source": "Master Fish",
+      "value": "마스터 피쉬"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "마스터 피쉬"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "마스터 물고기가 잡혔어요!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "마스터 피시 발견"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "마스터 피쉬 {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "최대: {0}kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "음악 볼륨"
+    },
+    {
+      "source": "Next Fish",
+      "value": "다음 물고기"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "다음 물고기 ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "멋진 한 마리!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "저장된 생선 없음"
+    },
+    {
+      "source": "Normal",
+      "value": "보통"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "노던 파이크"
+    },
+    {
+      "source": "Now!",
+      "value": "지금!"
+    },
+    {
+      "source": "OFF",
+      "value": "꺼짐"
+    },
+    {
+      "source": "ON",
+      "value": "켜짐"
+    },
+    {
+      "source": "Ocean",
+      "value": "바다"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "오션 프로 로드"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "바다 오징어"
+    },
+    {
+      "source": "Off",
+      "value": "끄기"
+    },
+    {
+      "source": "Oh No!",
+      "value": "아 안돼!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "올드 브리지"
+    },
+    {
+      "source": "On",
+      "value": "켜짐"
+    },
+    {
+      "source": "Open Water",
+      "value": "오픈워터"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "미끼가 없어"
+    },
+    {
+      "source": "Owned",
+      "value": "소유"
+    },
+    {
+      "source": "Pause",
+      "value": "일시중지"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "일시정지 메뉴"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "페블 런"
+    },
+    {
+      "source": "Perch",
+      "value": "유럽농어"
+    },
+    {
+      "source": "Pine Point",
+      "value": "파인포인트"
+    },
+    {
+      "source": "Play",
+      "value": "플레이"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "플레이 시간: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "플레이어"
+    },
+    {
+      "source": "Pollock",
+      "value": "명태"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "힘: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "빨간색 선이 녹색 영역에 있을 때 A를 누르세요."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "빨간색 선이 녹색 영역 안에 있을 때 A를 누릅니다."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "이전 물고기"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "이 미끼를 잠금 해제하려면 더 진행하세요."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "이 막대를 잠금 해제하려면 더 진행하세요."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "호박씨"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "조용한 해안"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "무지개송어"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "신속한 도달"
+    },
+    {
+      "source": "Rare",
+      "value": "희귀"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "붉은숭어"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "리프 모나크"
+    },
+    {
+      "source": "Refill",
+      "value": "리필"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "남은 수: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "필수:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "보상: +{0} 코인"
+    },
+    {
+      "source": "River",
+      "value": "강"
+    },
+    {
+      "source": "River Dace",
+      "value": "리버 데이스(River Dace)"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "리버 마스터 로드"
+    },
+    {
+      "source": "River Worm",
+      "value": "강 벌레"
+    },
+    {
+      "source": "Roach",
+      "value": "로치"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "록키 코스트"
+    },
+    {
+      "source": "Rudd",
+      "value": "러드"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "SFX 볼륨"
+    },
+    {
+      "source": "Sailfish",
+      "value": "돛새치"
+    },
+    {
+      "source": "Sardine",
+      "value": "정어리"
+    },
+    {
+      "source": "Sea",
+      "value": "바다"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "농어"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "바다탐험대"
+    },
+    {
+      "source": "Seamount",
+      "value": "해산"
+    },
+    {
+      "source": "Select",
+      "value": "선택"
+    },
+    {
+      "source": "Select Bait",
+      "value": "미끼 선택"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "낚싯대 선택"
+    },
+    {
+      "source": "Select a Level",
+      "value": "레벨 선택"
+    },
+    {
+      "source": "Select a World",
+      "value": "세계를 선택하세요"
+    },
+    {
+      "source": "Sell",
+      "value": "매도"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "저장된 생선 판매"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "+{0} 코인에 판매"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "저장된 생선을 +{0} 코인으로 판매하세요"
+    },
+    {
+      "source": "Settings",
+      "value": "설정"
+    },
+    {
+      "source": "Shop",
+      "value": "쇼핑"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "실버 도미"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "실버 폭포"
+    },
+    {
+      "source": "Skipjack",
+      "value": "가다랑어"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "작은 새우"
+    },
+    {
+      "source": "Snapper",
+      "value": "도미"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "종 : {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "스피너 미끼"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "오징어 미끼"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "스타터 로드"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Sterlet"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "저장된 물고기: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "지금 파업하세요"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "철갑상어 왕"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "써니 피어"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "선셋 레이크"
+    },
+    {
+      "source": "Swordfish",
+      "value": "황새치"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "황새치 미끼"
+    },
+    {
+      "source": "Tench",
+      "value": "텐치"
+    },
+    {
+      "source": "The Abyss",
+      "value": "심연"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "물고기가 탈출했다"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "타이들 리프"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "총 어획량: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "총 물고기 수: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "다시 시도"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "참치 루어"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "황혼의 은행"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "일반적인 무게: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "수중 운동"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "값: {0} 코인"
+    },
+    {
+      "source": "Vibration",
+      "value": "진동"
+    },
+    {
+      "source": "View Fish",
+      "value": "물고기 보기"
+    },
+    {
+      "source": "Wahoo",
+      "value": "와후"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "물고기가 물기를 기다리는 중…"
+    },
+    {
+      "source": "Walleye",
+      "value": "월아이"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "무게: {0}kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "흰 빨판"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "윌로우 벤드"
+    },
+    {
+      "source": "Works for",
+      "value": "작동 대상"
+    },
+    {
+      "source": "World: {0}",
+      "value": "세계: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "세계"
+    },
+    {
+      "source": "Worm",
+      "value": "벌레"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  세상을 바꾸다"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "황다랑어"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "이 막대를 사용하려면 동전이 더 필요합니다."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "이 미끼를 다시 채우려면 더 많은 동전이 필요합니다."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "장착한 미끼가 다 떨어졌습니다."
+    },
+    {
+      "source": "Zander",
+      "value": "잰더"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16종"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} 물고기"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} 청새치 미끼로 심연 청새치를 낚습니다."
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} 세계"
+    },
+    {
+      "source": "{0} coins",
+      "value": "{0} 코인"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} 장착."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} 최대 kg • 미끼 {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1}는 {2}에서 낚시를 합니다."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "<  이전의"
+    }
+  ]
+}

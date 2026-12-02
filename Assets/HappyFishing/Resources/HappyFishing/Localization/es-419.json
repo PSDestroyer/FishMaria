@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (nivel + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ Ubicación actual, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ perfil.Descubierto(siguiente) +"
+    },
+    {
+      "source": " Fish",
+      "value": "pescado"
+    },
+    {
+      "source": " New Species",
+      "value": "Nuevas especies"
+    },
+    {
+      "source": " World   ›",
+      "value": "Mundo ›"
+    },
+    {
+      "source": " coins",
+      "value": "monedas"
+    },
+    {
+      "source": " kg",
+      "value": "kilos"
+    },
+    {
+      "source": " to unlock.",
+      "value": "para desbloquear."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Pausa"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progreso.mejor.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Progreso.atrapado) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", espalda,"
+    },
+    {
+      "source": "-art",
+      "value": "-arte"
+    },
+    {
+      "source": "-chrome",
+      "value": "-cromo"
+    },
+    {
+      "source": "-controls",
+      "value": "-controles"
+    },
+    {
+      "source": "-empty",
+      "value": "-vacío"
+    },
+    {
+      "source": "-focus",
+      "value": "-enfoque"
+    },
+    {
+      "source": "-lake",
+      "value": "-lago"
+    },
+    {
+      "source": "-location-",
+      "value": "-ubicación-"
+    },
+    {
+      "source": "-locked",
+      "value": "-bloqueado"
+    },
+    {
+      "source": "-logo",
+      "value": "-logotipo"
+    },
+    {
+      "source": "-menu-",
+      "value": "-menú-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-menú-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-vista previa-"
+    },
+    {
+      "source": "-reel",
+      "value": "-carrete"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Confirmar"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Gancho    +  Pausa"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Seleccionar"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Seleccionar    B  Atrás"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Seleccionar    B  Colección"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Seleccionar    B  Seleccionar nivel"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Seleccionar    B  Seleccionar nivel    +  Pausa"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Seleccionar    B  Mundos"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Ver pescado    B  Atrás"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Un lago tranquilo con peces familiares. ¡Perfecto para principiantes!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Un lago tranquilo con muchos peces familiares. ¡Perfecto para principiantes!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Marlin abisal"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Añadir a la colección"
+    },
+    {
+      "source": "Adjust",
+      "value": "Ajustar"
+    },
+    {
+      "source": "Albacore",
+      "value": "atún blanco"
+    },
+    {
+      "source": "All",
+      "value": "Todos"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Las 64 especies descubiertas."
+    },
+    {
+      "source": "Amberjack",
+      "value": "Amberjack"
+    },
+    {
+      "source": "Anchovy",
+      "value": "Anchoa"
+    },
+    {
+      "source": "Apply",
+      "value": "Aplicar"
+    },
+    {
+      "source": "Asp",
+      "value": "áspid"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "Salmón del Atlántico"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Atrae especies selectas."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Atrae al pez maestro."
+    },
+    {
+      "source": "Back",
+      "value": "Atrás"
+    },
+    {
+      "source": "Bait",
+      "value": "cebo"
+    },
+    {
+      "source": "Barbel",
+      "value": "Barbo"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barracuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Mejor captura: {0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "Atún patudo"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Dorada negra"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Marlin negro"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Estante azul"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "Atún rojo"
+    },
+    {
+      "source": "Bluegill",
+      "value": "agallas azules"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Bahía de aguas azules"
+    },
+    {
+      "source": "Bonito",
+      "value": "Bonito"
+    },
+    {
+      "source": "Bread",
+      "value": "pan"
+    },
+    {
+      "source": "Bream",
+      "value": "dorada"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "trucha de arroyo"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Bullhead marrón"
+    },
+    {
+      "source": "Burbot",
+      "value": "lota"
+    },
+    {
+      "source": "Buy",
+      "value": "comprar"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Comprar por monedas {0}"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Lanzar la línea"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Zarpe de la costa y explore arrecifes, calas y mareas."
+    },
+    {
+      "source": "Catch ",
+      "value": "atrapar"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "pescar un pez"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Pescar un pez de más de {0} kg (mejor {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Captura de peces {0} ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Cebo para bagre"
+    },
+    {
+      "source": "Change World",
+      "value": "Cambiar mundo"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "bagre de canal"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Elige cebo"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Elige otro cebo o recarga tu stock en la tienda."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Elija otro cebo o reponga su stock."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Elija cebo y una caña adecuada para este lugar."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Elija cebo para cucarachas o percas."
+    },
+    {
+      "source": "Chub",
+      "value": "Cacho"
+    },
+    {
+      "source": "Cod",
+      "value": "bacalao"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Monedas: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Colección"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "¡Colección completa!"
+    },
+    {
+      "source": "Common",
+      "value": "común"
+    },
+    {
+      "source": "Common Carp",
+      "value": "carpa común"
+    },
+    {
+      "source": "Complete",
+      "value": "completo"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Completa el nivel anterior para desbloquear esta ubicación."
+    },
+    {
+      "source": "Confirm",
+      "value": "Confirmar"
+    },
+    {
+      "source": "Continue",
+      "value": "Continuar"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Controlar: {0}/6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Cala Coral"
+    },
+    {
+      "source": "Corn",
+      "value": "maíz"
+    },
+    {
+      "source": "Credits",
+      "value": "Créditos"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "carpa cruciana"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "azul profundo"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Canal profundo"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Cebo de aguas profundas"
+    },
+    {
+      "source": "Difficulty",
+      "value": "dificultad"
+    },
+    {
+      "source": "Discover ",
+      "value": "Descubrir"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Descubre todas las especies en"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Descubre todas las especies en {0} para desbloquear."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Descubre el Pez Maestro"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Descubre la nueva especie {0} ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Especies descubiertas:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Mostrar sugerencias"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Línea de deriva"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Durabilidad: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "fácil"
+    },
+    {
+      "source": "Equip",
+      "value": "Equipar"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Equipar varilla"
+    },
+    {
+      "source": "Equipped",
+      "value": "Equipado"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Agua rápida, peces más fuertes y nuevas especies por descubrir."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "cebo para peces"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Colección de peces"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Detalles del pescado"
+    },
+    {
+      "source": "Fish On!",
+      "value": "¡Picó un pez!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Trozos de pescado"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "caña de pescar"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "cañas de pescar"
+    },
+    {
+      "source": "Flounder",
+      "value": "platija"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "cebo para moscas"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "pez volador"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Señuelo de pez volador"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Anillo de enfoque"
+    },
+    {
+      "source": "Free",
+      "value": "Gratis"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "tambor de agua dulce"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Cebo de bagre gigante"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Dorada"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Lucio dorado"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "carpa herbívora"
+    },
+    {
+      "source": "Grayling",
+      "value": "tímalo"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Ideal para pescado local."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Ideal para peces pequeños de lago."
+    },
+    {
+      "source": "Grouper",
+      "value": "Mero"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Hábitat: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "fletán"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Cebo de fletán"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Lienzo de pesca feliz"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Boca del puerto"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Dirígete a aguas abiertas en busca del pez más grande."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Cebo para peces pesados"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Señuelo pesado"
+    },
+    {
+      "source": "Herring",
+      "value": "arenque"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Mantén presionado para recoger."
+    },
+    {
+      "source": "Hook",
+      "value": "Gancho"
+    },
+    {
+      "source": "Ide",
+      "value": "ideo"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Cebo para insectos"
+    },
+    {
+      "source": "Keep",
+      "value": "mantener"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Mantener • Agregar a la colección"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "No presiones todavía."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Jardín de algas"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "caballa real"
+    },
+    {
+      "source": "Lake",
+      "value": "lago"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Caña profesional del lago"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "trucha de lago"
+    },
+    {
+      "source": "Language",
+      "value": "Idioma"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Izquierda / Derecha"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Izquierda / Derecha  Ajustar    A  Seleccionar    B  Atrás"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Vara legendaria"
+    },
+    {
+      "source": "Let go!",
+      "value": "¡Suelta!"
+    },
+    {
+      "source": "Level ",
+      "value": "Nivel"
+    },
+    {
+      "source": "Level Select",
+      "value": "Seleccionar nivel"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Nivel {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "refugio de lirio"
+    },
+    {
+      "source": "Live values",
+      "value": "Valores vivos"
+    },
+    {
+      "source": "Locked",
+      "value": "bloqueado"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Nivel"
+    },
+    {
+      "source": "Mackerel",
+      "value": "Caballa"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Cebo de caballa"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "Mapa"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Cebo para marlín"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Pez maestro"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Pez maestro"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "¡Pez maestro atrapado!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Maestro Pez descubierto"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Pez maestro {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Máximo: {0} kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Volumen de música"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Próximo pez"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Siguiente Pescado ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "¡Buena pesca!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Sin pescado almacenado"
+    },
+    {
+      "source": "Normal",
+      "value": "normales"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "lucio del norte"
+    },
+    {
+      "source": "Now!",
+      "value": "¡Ahora!"
+    },
+    {
+      "source": "OFF",
+      "value": "APAGADO"
+    },
+    {
+      "source": "ON",
+      "value": "ENCENDIDO"
+    },
+    {
+      "source": "Ocean",
+      "value": "océano"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Caña Ocean Pro"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Calamar del océano"
+    },
+    {
+      "source": "Off",
+      "value": "Apagado"
+    },
+    {
+      "source": "Oh No!",
+      "value": "¡Oh no!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Puente Viejo"
+    },
+    {
+      "source": "On",
+      "value": "encendido"
+    },
+    {
+      "source": "Open Water",
+      "value": "Aguas Abiertas"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Sin cebo"
+    },
+    {
+      "source": "Owned",
+      "value": "Propiedad"
+    },
+    {
+      "source": "Pause",
+      "value": "Pausa"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Menú de pausa"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Carrera de guijarros"
+    },
+    {
+      "source": "Perch",
+      "value": "Perca"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Punto de pino"
+    },
+    {
+      "source": "Play",
+      "value": "Jugar"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Tiempo de reproducción: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Jugador"
+    },
+    {
+      "source": "Pollock",
+      "value": "Abadejo"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Potencia: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Presione A cuando la línea roja esté en la zona verde."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Presione A cuando la línea roja esté dentro de la zona verde."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Pescado anterior"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Progresa más para desbloquear este cebo."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Avanza más para desbloquear esta barra."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "semilla de calabaza"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Costa tranquila"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "trucha arcoíris"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Alcance rápido"
+    },
+    {
+      "source": "Rare",
+      "value": "raro"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "salmonete"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "monarca de arrecife"
+    },
+    {
+      "source": "Refill",
+      "value": "Recarga"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Restante: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Requerido:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Recompensa: +{0} monedas"
+    },
+    {
+      "source": "River",
+      "value": "río"
+    },
+    {
+      "source": "River Dace",
+      "value": "Río Dace"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "Vara maestra del río"
+    },
+    {
+      "source": "River Worm",
+      "value": "gusano de río"
+    },
+    {
+      "source": "Roach",
+      "value": "Rutilo"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Costa rocosa"
+    },
+    {
+      "source": "Rudd",
+      "value": "Rudd"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "Volumen de efectos especiales"
+    },
+    {
+      "source": "Sailfish",
+      "value": "pez vela"
+    },
+    {
+      "source": "Sardine",
+      "value": "Sardina"
+    },
+    {
+      "source": "Sea",
+      "value": "mar"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "lubina"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Caña Exploradora del Mar"
+    },
+    {
+      "source": "Seamount",
+      "value": "monte submarino"
+    },
+    {
+      "source": "Select",
+      "value": "Seleccionar"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Seleccionar cebo"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Seleccionar caña de pescar"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Seleccione un nivel"
+    },
+    {
+      "source": "Select a World",
+      "value": "Seleccione un mundo"
+    },
+    {
+      "source": "Sell",
+      "value": "Vender"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Vender pescado almacenado"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Vender por monedas +{0}"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Vender pescado almacenado por monedas +{0}"
+    },
+    {
+      "source": "Settings",
+      "value": "Configuración"
+    },
+    {
+      "source": "Shop",
+      "value": "Tienda"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Dorada"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Cataratas de plata"
+    },
+    {
+      "source": "Skipjack",
+      "value": "listado"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Camarones Pequeños"
+    },
+    {
+      "source": "Snapper",
+      "value": "pargo"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Especie: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Cebo giratorio"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Cebo de calamar"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Varilla de arranque"
+    },
+    {
+      "source": "Sterlet",
+      "value": "esterlina"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Pescado almacenado: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Huelga ahora"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "rey esturión"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Muelle soleado"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Lago al atardecer"
+    },
+    {
+      "source": "Swordfish",
+      "value": "pez espada"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Señuelo de pez espada"
+    },
+    {
+      "source": "Tench",
+      "value": "Tenca"
+    },
+    {
+      "source": "The Abyss",
+      "value": "El abismo"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "El pez escapó"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Arrecife de marea"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Total capturado: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Pescado total: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Inténtalo de nuevo"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Señuelo de atún"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Banco Crepuscular"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Peso típico: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Movimiento submarino"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Valor: monedas {0}"
+    },
+    {
+      "source": "Vibration",
+      "value": "Vibración"
+    },
+    {
+      "source": "View Fish",
+      "value": "Ver pescado"
+    },
+    {
+      "source": "Wahoo",
+      "value": "peto"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Esperando a que pique…"
+    },
+    {
+      "source": "Walleye",
+      "value": "lucioperca"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Peso: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "Lechón blanco"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Curva del sauce"
+    },
+    {
+      "source": "Works for",
+      "value": "Trabaja para"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Mundo: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "Mundos"
+    },
+    {
+      "source": "Worm",
+      "value": "gusano"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Cambiar mundo"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "aleta amarilla"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Necesitas más monedas para esta caña."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Necesitas más monedas para rellenar este cebo."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Se te acabó el cebo equipado."
+    },
+    {
+      "source": "Zander",
+      "value": "lucioperca"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 especies"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} pez"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlin Cebo para pescar el Marlin Abisal."
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} Mundo"
+    },
+    {
+      "source": "{0} coins",
+      "value": "monedas {0}"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} equipado."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg máx • Cebo {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} el {1} para pescar en {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "<  Anterior"
+    }
+  ]
+}

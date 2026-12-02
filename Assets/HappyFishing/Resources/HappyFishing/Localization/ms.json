@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (tahap + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+Lokasi Semasa, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ profil. Ditemui(seterusnya) +"
+    },
+    {
+      "source": " Fish",
+      "value": "ikan"
+    },
+    {
+      "source": " New Species",
+      "value": "Spesies Baru"
+    },
+    {
+      "source": " World   ›",
+      "value": "dunia ›"
+    },
+    {
+      "source": " coins",
+      "value": "syiling"
+    },
+    {
+      "source": " kg",
+      "value": "kg"
+    },
+    {
+      "source": " to unlock.",
+      "value": "untuk membuka kunci."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  jeda"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Kemajuan.terperangkap) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", belakang,"
+    },
+    {
+      "source": "-art",
+      "value": "-seni"
+    },
+    {
+      "source": "-chrome",
+      "value": "-krom"
+    },
+    {
+      "source": "-controls",
+      "value": "-kawalan"
+    },
+    {
+      "source": "-empty",
+      "value": "-kosong"
+    },
+    {
+      "source": "-focus",
+      "value": "-fokus"
+    },
+    {
+      "source": "-lake",
+      "value": "-tasik"
+    },
+    {
+      "source": "-location-",
+      "value": "-lokasi-"
+    },
+    {
+      "source": "-locked",
+      "value": "-dikunci"
+    },
+    {
+      "source": "-logo",
+      "value": "-logo"
+    },
+    {
+      "source": "-menu-",
+      "value": "-menu-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-menu-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-pratonton-"
+    },
+    {
+      "source": "-reel",
+      "value": "-kekili"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  sahkan"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  cangkuk    +  jeda"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Pilih"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Pilih    B  belakang"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Pilih    B  Koleksi"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Pilih    B  Pilih Tahap"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Pilih    B  Pilih Tahap    +  jeda"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Pilih    B  dunia"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Lihat Ikan    B  belakang"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Tasik yang damai dengan ikan biasa. Sesuai untuk pemula!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Tasik yang damai dengan banyak ikan biasa. Sesuai untuk pemula!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Abyssal Marlin"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Tambahkan pada Koleksi"
+    },
+    {
+      "source": "Adjust",
+      "value": "Laraskan"
+    },
+    {
+      "source": "Albacore",
+      "value": "Albacore"
+    },
+    {
+      "source": "All",
+      "value": "Semua"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Kesemua 64 spesies ditemui"
+    },
+    {
+      "source": "Amberjack",
+      "value": "Amberjack"
+    },
+    {
+      "source": "Anchovy",
+      "value": "Ikan bilis"
+    },
+    {
+      "source": "Apply",
+      "value": "Mohon"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "Salmon Atlantik"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Menarik spesies terpilih."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Menarik Master Ikan."
+    },
+    {
+      "source": "Back",
+      "value": "belakang"
+    },
+    {
+      "source": "Bait",
+      "value": "umpan"
+    },
+    {
+      "source": "Barbel",
+      "value": "Barbel"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barracuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Tangkapan terbaik: {0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "Tuna Mata Besar"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Black Bream"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Black Marlin"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Rak Biru"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "Tuna Sirip Biru"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Bluegill"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Teluk Bluewater"
+    },
+    {
+      "source": "Bonito",
+      "value": "Bonito"
+    },
+    {
+      "source": "Bread",
+      "value": "roti"
+    },
+    {
+      "source": "Bream",
+      "value": "Bream"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Brook Trout"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Brown Bullhead"
+    },
+    {
+      "source": "Burbot",
+      "value": "Burbot"
+    },
+    {
+      "source": "Buy",
+      "value": "Beli"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Beli untuk syiling {0}"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Lontar kail"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Keluar dari pantai dan terokai terumbu, teluk dan pasang surut."
+    },
+    {
+      "source": "Catch ",
+      "value": "Tangkap"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Tangkap Ikan"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Tangkap ikan melebihi {0} kg ({1} kg terbaik)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Tangkap ikan {0} ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Umpan Ikan Keli"
+    },
+    {
+      "source": "Change World",
+      "value": "Ubah Dunia"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Ikan Patin Saluran"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Pilih Umpan"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Pilih umpan lain atau isi semula stok anda di kedai."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Pilih umpan lain atau isi semula stok anda."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Pilih umpan dan joran yang sesuai dengan lokasi ini."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Pilih umpan untuk Roach atau Perch."
+    },
+    {
+      "source": "Chub",
+      "value": "Chub"
+    },
+    {
+      "source": "Cod",
+      "value": "Cod"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Syiling: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Koleksi"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Koleksi Lengkap!"
+    },
+    {
+      "source": "Common",
+      "value": "Biasa"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Ikan Mas Biasa"
+    },
+    {
+      "source": "Complete",
+      "value": "lengkap"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Lengkapkan tahap sebelumnya untuk membuka kunci lokasi ini."
+    },
+    {
+      "source": "Confirm",
+      "value": "sahkan"
+    },
+    {
+      "source": "Continue",
+      "value": "teruskan"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Kawalan: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Coral Cove"
+    },
+    {
+      "source": "Corn",
+      "value": "jagung"
+    },
+    {
+      "source": "Credits",
+      "value": "Kredit"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "Crucian Carp"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Biru pekat"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Saluran Dalam"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Umpan Laut Dalam"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Kesukaran"
+    },
+    {
+      "source": "Discover ",
+      "value": "Temui"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Temui setiap spesies di"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Temui setiap spesies dalam {0} untuk membuka kunci."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Temui Ikan Master"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Temui spesies baharu {0} ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Spesies yang ditemui:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Petua Paparan"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Garisan Drift"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Ketahanan: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "Mudah"
+    },
+    {
+      "source": "Equip",
+      "value": "Melengkapkan"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Lengkapkan Rod"
+    },
+    {
+      "source": "Equipped",
+      "value": "Dilengkapi"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Air cepat, ikan yang lebih kuat dan spesies baharu untuk ditemui."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Umpan Ikan"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Koleksi Ikan"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Butiran Ikan"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Ikan dah sangkut!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Kepingan Ikan"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Pancing"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Pancing"
+    },
+    {
+      "source": "Flounder",
+      "value": "Flounder"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Umpan Terbang"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Ikan Terbang"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Gewang Ikan Terbang"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Cincin fokus"
+    },
+    {
+      "source": "Free",
+      "value": "Percuma"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "Drum Air Tawar"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Umpan Ikan Keli Gergasi"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Gilt-head Bream"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Golden Pike"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "Rumput Carp"
+    },
+    {
+      "source": "Grayling",
+      "value": "Berkelabu"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Bagus untuk ikan tempatan."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Bagus untuk ikan tasik kecil."
+    },
+    {
+      "source": "Grouper",
+      "value": "Kerapu"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Habitat: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "Halibut"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Umpan Halibut"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Selamat Memancing Kanvas"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Mulut Pelabuhan"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Pergi ke perairan terbuka untuk mencari ikan terbesar."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Umpan Ikan Berat"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Gewang Berat"
+    },
+    {
+      "source": "Herring",
+      "value": "Herring"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Tahan untuk menarik ikan."
+    },
+    {
+      "source": "Hook",
+      "value": "cangkuk"
+    },
+    {
+      "source": "Ide",
+      "value": "Ide"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Umpan Serangga"
+    },
+    {
+      "source": "Keep",
+      "value": "Simpan"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Simpan • Tambahkan pada Koleksi"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Jangan tekan lagi."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Taman Kelp"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "King Mackerel"
+    },
+    {
+      "source": "Lake",
+      "value": "Tasik"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Tasik Pro Rod"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "Tasik Trout"
+    },
+    {
+      "source": "Language",
+      "value": "Bahasa"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Kiri / Kanan"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Kiri / Kanan  Laraskan    A  Pilih    B  belakang"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Batang Lagenda"
+    },
+    {
+      "source": "Let go!",
+      "value": "Lepaskan!"
+    },
+    {
+      "source": "Level ",
+      "value": "Tahap"
+    },
+    {
+      "source": "Level Select",
+      "value": "Pilih Tahap"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Tahap {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Lily Haven"
+    },
+    {
+      "source": "Live values",
+      "value": "Nilai hidup"
+    },
+    {
+      "source": "Locked",
+      "value": "Terkunci"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Lvl."
+    },
+    {
+      "source": "Mackerel",
+      "value": "Mackerel"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Umpan Tenggiri"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "Peta"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Umpan Marlin"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Tuan Ikan"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Tuan Ikan"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Master Ikan Ditangkap!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Master Fish ditemui"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Master Ikan {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Maksimum: {0} kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Kelantangan Muzik"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Ikan Seterusnya"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Ikan Seterusnya ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Tangkapan hebat!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Tiada Ikan Tersimpan"
+    },
+    {
+      "source": "Normal",
+      "value": "Biasalah"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Pike Utara"
+    },
+    {
+      "source": "Now!",
+      "value": "Sekarang!"
+    },
+    {
+      "source": "OFF",
+      "value": "DIMATIKAN"
+    },
+    {
+      "source": "ON",
+      "value": "HIDUP"
+    },
+    {
+      "source": "Ocean",
+      "value": "Lautan"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Rod Ocean Pro"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Sotong Laut"
+    },
+    {
+      "source": "Off",
+      "value": "Mati"
+    },
+    {
+      "source": "Oh No!",
+      "value": "Oh Tidak!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Jambatan Lama"
+    },
+    {
+      "source": "On",
+      "value": "hidup"
+    },
+    {
+      "source": "Open Water",
+      "value": "Air Terbuka"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Keluar dari Umpan"
+    },
+    {
+      "source": "Owned",
+      "value": "Dimiliki"
+    },
+    {
+      "source": "Pause",
+      "value": "jeda"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Menu Jeda"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Larian Pebble"
+    },
+    {
+      "source": "Perch",
+      "value": "Ikan perch"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Pine Point"
+    },
+    {
+      "source": "Play",
+      "value": "Main"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Masa main: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Pemain"
+    },
+    {
+      "source": "Pollock",
+      "value": "Pollock"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Kuasa: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Tekan A apabila garis merah berada di zon hijau."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Tekan A apabila garis merah berada di dalam zon hijau."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Ikan Sebelumnya"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Maju lebih jauh untuk membuka kunci umpan ini."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Maju lebih jauh untuk membuka kunci rod ini."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Biji labu"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Pantai Tenang"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "Rainbow Trout"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Capaian Pantas"
+    },
+    {
+      "source": "Rare",
+      "value": "Jarang"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "Red Mullet"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Reef Monarch"
+    },
+    {
+      "source": "Refill",
+      "value": "Isi semula"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Baki: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Diperlukan:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Ganjaran: +{0} syiling"
+    },
+    {
+      "source": "River",
+      "value": "Sungai"
+    },
+    {
+      "source": "River Dace",
+      "value": "River Dace"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "Batang Induk Sungai"
+    },
+    {
+      "source": "River Worm",
+      "value": "Cacing Sungai"
+    },
+    {
+      "source": "Roach",
+      "value": "Ikan roach"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Pantai Berbatu"
+    },
+    {
+      "source": "Rudd",
+      "value": "Rudd"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "Kelantangan SFX"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Sailfish"
+    },
+    {
+      "source": "Sardine",
+      "value": "Sardin"
+    },
+    {
+      "source": "Sea",
+      "value": "Laut"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "Siakap"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Batang Penjelajah Laut"
+    },
+    {
+      "source": "Seamount",
+      "value": "Gunung laut"
+    },
+    {
+      "source": "Select",
+      "value": "Pilih"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Pilih Umpan"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Pilih Pancing"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Pilih Tahap"
+    },
+    {
+      "source": "Select a World",
+      "value": "Pilih Dunia"
+    },
+    {
+      "source": "Sell",
+      "value": "jual"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Jual Ikan Simpanan"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Jual untuk syiling +{0}"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Jual ikan yang disimpan untuk syiling +{0}"
+    },
+    {
+      "source": "Settings",
+      "value": "tetapan"
+    },
+    {
+      "source": "Shop",
+      "value": "Kedai"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Silver Bream"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Air Terjun Perak"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Skipjack"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Udang Kecil"
+    },
+    {
+      "source": "Snapper",
+      "value": "Ikan kakap"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Spesies: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Umpan Spinner"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Umpan Sotong"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Batang Pemula"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Sterlet"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Ikan yang disimpan: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Serang sekarang"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Sturgeon King"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Jeti Cerah"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Tasik Matahari Terbenam"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Ikan Todak"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Pikat Ikan Todak"
+    },
+    {
+      "source": "Tench",
+      "value": "Tench"
+    },
+    {
+      "source": "The Abyss",
+      "value": "Abyss"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "Ikan Melarikan Diri"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Karang pasang surut"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Jumlah tangkapan: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Jumlah ikan: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Cuba Lagi"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Pikat Tuna"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Bank Senja"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Berat biasa: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Pergerakan bawah air"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Nilai: syiling {0}"
+    },
+    {
+      "source": "Vibration",
+      "value": "Getaran"
+    },
+    {
+      "source": "View Fish",
+      "value": "Lihat Ikan"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Menunggu ikan menyambar…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Walleye"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Berat: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "Sulur Putih"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Bend Willow"
+    },
+    {
+      "source": "Works for",
+      "value": "Berfungsi untuk"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Dunia: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "dunia"
+    },
+    {
+      "source": "Worm",
+      "value": "cacing"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Ubah Dunia"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "Sirip kuning"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Anda memerlukan lebih banyak syiling untuk joran ini."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Anda memerlukan lebih banyak syiling untuk mengisi semula umpan ini."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Umpan yang anda sediakan telah kehabisan."
+    },
+    {
+      "source": "Zander",
+      "value": "Zander"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 spesies"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} ikan"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Umpan Marlin untuk memancing Abyssal Marlin."
+    },
+    {
+      "source": "{0} World",
+      "value": "Dunia {0}"
+    },
+    {
+      "source": "{0} coins",
+      "value": "Syiling {0}"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} dilengkapi."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg maks • Umpan {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} untuk memancing di {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "‹ Sebelumnya"
+    }
+  ]
+}

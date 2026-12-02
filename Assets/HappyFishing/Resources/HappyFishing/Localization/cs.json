@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (úroveň + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ Aktuální poloha, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ profil.Objeveno(další) +"
+    },
+    {
+      "source": " Fish",
+      "value": "Ryby"
+    },
+    {
+      "source": " New Species",
+      "value": "Nové druhy"
+    },
+    {
+      "source": " World   ›",
+      "value": "Svět ›"
+    },
+    {
+      "source": " coins",
+      "value": "mince"
+    },
+    {
+      "source": " kg",
+      "value": "kg"
+    },
+    {
+      "source": " to unlock.",
+      "value": "odemknout."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Pauza"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Pokrok.chycen) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", zpět,"
+    },
+    {
+      "source": "-art",
+      "value": "-umění"
+    },
+    {
+      "source": "-chrome",
+      "value": "-chrom"
+    },
+    {
+      "source": "-controls",
+      "value": "-ovládání"
+    },
+    {
+      "source": "-empty",
+      "value": "-prázdný"
+    },
+    {
+      "source": "-focus",
+      "value": "- zaměřit se"
+    },
+    {
+      "source": "-lake",
+      "value": "-jezero"
+    },
+    {
+      "source": "-location-",
+      "value": "-umístění-"
+    },
+    {
+      "source": "-locked",
+      "value": "-zamčeno"
+    },
+    {
+      "source": "-logo",
+      "value": "-logo"
+    },
+    {
+      "source": "-menu-",
+      "value": "-menu-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-menu-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-náhled-"
+    },
+    {
+      "source": "-reel",
+      "value": "- cívka"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Potvrďte"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Háček    +  Pauza"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Vyberte"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Vyberte    B  Zpět"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Vyberte    B  Kolekce"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Vyberte    B  Výběr úrovně"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Vyberte    B  Výběr úrovně    +  Pauza"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Vyberte    B  světy"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Zobrazit ryby    B  Zpět"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Klidné jezero se známými rybami. Ideální pro začátečníky!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Klidné jezero s mnoha známými rybami. Ideální pro začátečníky!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Abyssal Marlin"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Přidat do sbírky"
+    },
+    {
+      "source": "Adjust",
+      "value": "Upravte"
+    },
+    {
+      "source": "Albacore",
+      "value": "křídlatka"
+    },
+    {
+      "source": "All",
+      "value": "všechny"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Všech 64 objevených druhů"
+    },
+    {
+      "source": "Amberjack",
+      "value": "Amberjack"
+    },
+    {
+      "source": "Anchovy",
+      "value": "Sardel"
+    },
+    {
+      "source": "Apply",
+      "value": "Použít"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "losos atlantický"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Přitahuje vybrané druhy."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Přitahuje Mistra Rybu."
+    },
+    {
+      "source": "Back",
+      "value": "Zpět"
+    },
+    {
+      "source": "Bait",
+      "value": "Návnada"
+    },
+    {
+      "source": "Barbel",
+      "value": "Barbel"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barracuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Nejlepší úlovek: {0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "tuňák velkooký"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Cejn černý"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Marlin černý"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Modrá police"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "Tuňák obecný"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Bluegill"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Bluewater Bay"
+    },
+    {
+      "source": "Bonito",
+      "value": "Bonito"
+    },
+    {
+      "source": "Bread",
+      "value": "Chléb"
+    },
+    {
+      "source": "Bream",
+      "value": "Cejn"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Pstruh potoční"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Hnědý vlčí hlava"
+    },
+    {
+      "source": "Burbot",
+      "value": "Burbot"
+    },
+    {
+      "source": "Buy",
+      "value": "Koupit"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Koupit za {0} coiny"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Nahoď udici"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Odhoďte pobřeží a prozkoumejte útesy, zátoky a přílivy a odlivy."
+    },
+    {
+      "source": "Catch ",
+      "value": "Chytit"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Chyťte rybu"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Chyťte rybu nad {0} kg (nejlépe {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Chytejte ryby {0} ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Návnada na sumce"
+    },
+    {
+      "source": "Change World",
+      "value": "Změnit svět"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Kanálský sumec"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Vyberte Návnadu"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Vyberte si jinou návnadu nebo si doplňte zásoby v obchodě."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Vyberte si jinou návnadu nebo doplňte zásoby."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Vyberte si návnadu a prut vhodný pro toto místo."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Vyberte návnadu na plotice nebo okouna."
+    },
+    {
+      "source": "Chub",
+      "value": "Chub"
+    },
+    {
+      "source": "Cod",
+      "value": "Treska"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Mince: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Kolekce"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Sbírka dokončena!"
+    },
+    {
+      "source": "Common",
+      "value": "Společný"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Kapr obecný"
+    },
+    {
+      "source": "Complete",
+      "value": "Dokončeno"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Dokončete předchozí úroveň a odemkněte toto místo."
+    },
+    {
+      "source": "Confirm",
+      "value": "Potvrďte"
+    },
+    {
+      "source": "Continue",
+      "value": "Pokračujte"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Ovládání: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Coral Cove"
+    },
+    {
+      "source": "Corn",
+      "value": "Kukuřice"
+    },
+    {
+      "source": "Credits",
+      "value": "Kredity"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "Karas obecný"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Tmavě modrá"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Deep Channel"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Hlubinná návnada"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Obtížnost"
+    },
+    {
+      "source": "Discover ",
+      "value": "Objevte"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Objevte každý druh v"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Odemkněte všechny druhy v {0}."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Objevte Mistrovskou rybu"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Objevte nové druhy {0} ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Objevené druhy:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Zobrazit tipy"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Drift Line"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Odolnost: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "Snadno"
+    },
+    {
+      "source": "Equip",
+      "value": "Vybavit"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Vybavit Rod"
+    },
+    {
+      "source": "Equipped",
+      "value": "Vybaveno"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Rychlá voda, silnější ryby a nové druhy k objevování."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Rybí návnada"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Sbírka ryb"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Podrobnosti o rybách"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Ryba zabrala!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Kousky ryb"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Rybářský prut"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Rybářské pruty"
+    },
+    {
+      "source": "Flounder",
+      "value": "Platýs"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Muškařská návnada"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Létající ryba"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Návnada na létající ryby"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Zaostřovací kroužek"
+    },
+    {
+      "source": "Free",
+      "value": "Zdarma"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "sladkovodní buben"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Návnada na obří sumce"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Cejn pozlacený"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Zlatá štika"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "Amur"
+    },
+    {
+      "source": "Grayling",
+      "value": "Lipan podhorní"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Skvělé pro místní ryby."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Skvělé pro malé jezerní ryby."
+    },
+    {
+      "source": "Grouper",
+      "value": "Grouper"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Stanoviště: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "Halibut"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Návnada na halibuta"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Veselé rybářské plátno"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Harbour Mouth"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Vydejte se do otevřené vody a hledejte největší ryby."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Návnada na těžké ryby"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Heavy Lure"
+    },
+    {
+      "source": "Herring",
+      "value": "Sleď obecný"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Drž tlačítko pro navíjení."
+    },
+    {
+      "source": "Hook",
+      "value": "Háček"
+    },
+    {
+      "source": "Ide",
+      "value": "Ide"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Návnada na hmyz"
+    },
+    {
+      "source": "Keep",
+      "value": "Nechat"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Ponechat • Přidat do sbírky"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Ještě nemačkej."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Zahrada řas"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "Makrela královská"
+    },
+    {
+      "source": "Lake",
+      "value": "jezero"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Rod Lake Pro"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "Jezerní pstruh"
+    },
+    {
+      "source": "Language",
+      "value": "Jazyk"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Vlevo / Vpravo"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Vlevo / Vpravo  Upravte    A  Vyberte    B  Zpět"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Legendární Rod"
+    },
+    {
+      "source": "Let go!",
+      "value": "Pusť tlačítko!"
+    },
+    {
+      "source": "Level ",
+      "value": "úroveň"
+    },
+    {
+      "source": "Level Select",
+      "value": "Výběr úrovně"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Úroveň {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Lily Haven"
+    },
+    {
+      "source": "Live values",
+      "value": "Živé hodnoty"
+    },
+    {
+      "source": "Locked",
+      "value": "Zamčeno"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Lvl."
+    },
+    {
+      "source": "Mackerel",
+      "value": "Makrela"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Návnada na makrely"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "Mapa"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Marlin Bait"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Mistr Ryba"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Mistr Ryba"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Mistr Ryba chycena!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Mistr Fish objeven"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Mistrovská ryba {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Maximum: {0} kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Hlasitost hudby"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Další Ryba"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Další ryba ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Pěkný úlovek!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Žádné uložené ryby"
+    },
+    {
+      "source": "Normal",
+      "value": "Normální"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Štika severní"
+    },
+    {
+      "source": "Now!",
+      "value": "Teď!"
+    },
+    {
+      "source": "OFF",
+      "value": "VYPNUTO"
+    },
+    {
+      "source": "ON",
+      "value": "ON"
+    },
+    {
+      "source": "Ocean",
+      "value": "oceán"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Rod Ocean Pro"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Oliheň oceánská"
+    },
+    {
+      "source": "Off",
+      "value": "Vypnuto"
+    },
+    {
+      "source": "Oh No!",
+      "value": "Ach ne!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Starý most"
+    },
+    {
+      "source": "On",
+      "value": "Zapnuto"
+    },
+    {
+      "source": "Open Water",
+      "value": "Otevřená voda"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Mimo návnadu"
+    },
+    {
+      "source": "Owned",
+      "value": "Vlastněno"
+    },
+    {
+      "source": "Pause",
+      "value": "Pauza"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Nabídka Pozastavit"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Pebble Run"
+    },
+    {
+      "source": "Perch",
+      "value": "Okoun říční"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Pine Point"
+    },
+    {
+      "source": "Play",
+      "value": "hrát"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Doba hraní: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Přehrávač"
+    },
+    {
+      "source": "Pollock",
+      "value": "Pollock"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Výkon: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Stiskněte A, když je červená čára v zelené zóně."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Stiskněte A, když je červená čára uvnitř zelené zóny."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Předchozí Ryba"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Postupujte dále a odemkněte tuto návnadu."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Pro odblokování této tyče postupujte dále."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Dýňová semena"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Tiché pobřeží"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "Pstruh duhový"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Rychlý dosah"
+    },
+    {
+      "source": "Rare",
+      "value": "Vzácné"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "parmice"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Reef Monarch"
+    },
+    {
+      "source": "Refill",
+      "value": "Doplňte"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Zbývající: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Vyžadováno:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Odměna: + {0} mince"
+    },
+    {
+      "source": "River",
+      "value": "Řeka"
+    },
+    {
+      "source": "River Dace",
+      "value": "River Dace"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "Říční mistr Rod"
+    },
+    {
+      "source": "River Worm",
+      "value": "říční červ"
+    },
+    {
+      "source": "Roach",
+      "value": "Plotice obecná"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Skalnaté pobřeží"
+    },
+    {
+      "source": "Rudd",
+      "value": "Rudd"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "Hlasitost SFX"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Plachetník"
+    },
+    {
+      "source": "Sardine",
+      "value": "Sardinka"
+    },
+    {
+      "source": "Sea",
+      "value": "moře"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "Mořský vlk"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Rod průzkumníka moře"
+    },
+    {
+      "source": "Seamount",
+      "value": "Seamount"
+    },
+    {
+      "source": "Select",
+      "value": "Vyberte"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Vyberte Návnada"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Vyberte Rybářský prut"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Vyberte úroveň"
+    },
+    {
+      "source": "Select a World",
+      "value": "Vyberte svět"
+    },
+    {
+      "source": "Sell",
+      "value": "prodat"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Prodám uskladněné ryby"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Prodám za +{0} coiny"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Prodej uskladněné ryby za +{0} mince"
+    },
+    {
+      "source": "Settings",
+      "value": "Nastavení"
+    },
+    {
+      "source": "Shop",
+      "value": "Obchod"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Cejn stříbrný"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Stříbrné vodopády"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Skipjack"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Malé krevety"
+    },
+    {
+      "source": "Snapper",
+      "value": "Chňapal"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Druh: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Návnada na přívlač"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Návnada na olihně"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Startovací tyč"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Jeseter"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Uskladněné ryby: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Zaútočit hned"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Jeseter královský"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Slunečné molo"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Jezero západu slunce"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Mečoun"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Návnada na mečouna"
+    },
+    {
+      "source": "Tench",
+      "value": "Lín obecný"
+    },
+    {
+      "source": "The Abyss",
+      "value": "Propast"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "Ryba utekla"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Přílivový útes"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Celkem uloveno: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Celkový počet ryb: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Zkuste to znovu"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Návnada na tuňáky"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Twilight Bank"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Typická hmotnost: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Pohyb pod vodou"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Hodnota: mince {0}"
+    },
+    {
+      "source": "Vibration",
+      "value": "Vibrace"
+    },
+    {
+      "source": "View Fish",
+      "value": "Zobrazit ryby"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Čekáme na záběr…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Walleye"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Hmotnost: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "Přísavník bílý"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Willow Bend"
+    },
+    {
+      "source": "Works for",
+      "value": "Pracuje pro"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Svět: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "světy"
+    },
+    {
+      "source": "Worm",
+      "value": "Červ"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Změnit svět"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "Žlutoploutvý"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Na tento prut potřebujete více mincí."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "K naplnění této návnady potřebujete více mincí."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Vaše vybavená návnada došla."
+    },
+    {
+      "source": "Zander",
+      "value": "Candát"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 druhů"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "Ryby {0} / {1}"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlin Návnada na lov propastných marlinů."
+    },
+    {
+      "source": "{0} World",
+      "value": "Svět {0}"
+    },
+    {
+      "source": "{0} coins",
+      "value": "Mince {0}"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "Vybaveno {0}."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg max • Návnada {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} k rybaření na {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "‹ Předchozí"
+    }
+  ]
+}

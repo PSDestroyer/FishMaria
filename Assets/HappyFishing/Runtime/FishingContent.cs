@@ -17,6 +17,7 @@ namespace HappyFishing
         public bool vibration = true;
         public bool hints = true;
         public bool easy;
+        public string language = "en";
         public int[] baitStock = new int[24];
         public bool[] ownedRods = new bool[6];
         public FishRecord[] fish = new FishRecord[64];

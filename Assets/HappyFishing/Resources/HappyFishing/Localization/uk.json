@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (рівень + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ CurrentLocation, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ профіль. Виявлено (далі) +"
+    },
+    {
+      "source": " Fish",
+      "value": "риба"
+    },
+    {
+      "source": " New Species",
+      "value": "Нові види"
+    },
+    {
+      "source": " World   ›",
+      "value": "Світ ›"
+    },
+    {
+      "source": " coins",
+      "value": "монети"
+    },
+    {
+      "source": " kg",
+      "value": "кг"
+    },
+    {
+      "source": " to unlock.",
+      "value": "щоб розблокувати."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Пауза"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Progress.caught) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", назад,"
+    },
+    {
+      "source": "-art",
+      "value": "-ст"
+    },
+    {
+      "source": "-chrome",
+      "value": "- хром"
+    },
+    {
+      "source": "-controls",
+      "value": "-контролі"
+    },
+    {
+      "source": "-empty",
+      "value": "- порожній"
+    },
+    {
+      "source": "-focus",
+      "value": "-фокус"
+    },
+    {
+      "source": "-lake",
+      "value": "- озеро"
+    },
+    {
+      "source": "-location-",
+      "value": "-розташування-"
+    },
+    {
+      "source": "-locked",
+      "value": "-замкнено"
+    },
+    {
+      "source": "-logo",
+      "value": "- логотип"
+    },
+    {
+      "source": "-menu-",
+      "value": "-меню-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-меню-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-попередній перегляд-"
+    },
+    {
+      "source": "-reel",
+      "value": "- котушка"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Підтвердити"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Гачок    +  Пауза"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Виберіть"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Виберіть    B  Назад"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Виберіть    B  Колекція"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Виберіть    B  Вибір рівня"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Виберіть    B  Вибір рівня    +  Пауза"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Виберіть    B  Світи"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Переглянути рибу    B  Назад"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Спокійне озеро зі знайомими рибками. Ідеально підходить для новачків!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Спокійне озеро з багатьма знайомими рибами. Ідеально підходить для новачків!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Марлін безодній"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Додати до колекції"
+    },
+    {
+      "source": "Adjust",
+      "value": "Налаштувати"
+    },
+    {
+      "source": "Albacore",
+      "value": "Альбакор"
+    },
+    {
+      "source": "All",
+      "value": "все"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Виявлено всі 64 види"
+    },
+    {
+      "source": "Amberjack",
+      "value": "Бурштиновий джек"
+    },
+    {
+      "source": "Anchovy",
+      "value": "анчоус"
+    },
+    {
+      "source": "Apply",
+      "value": "Застосувати"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "атлантичний лосось"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Приваблює обрані види."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Приваблює рибу-майстра."
+    },
+    {
+      "source": "Back",
+      "value": "Назад"
+    },
+    {
+      "source": "Bait",
+      "value": "наживка"
+    },
+    {
+      "source": "Barbel",
+      "value": "Вусач"
+    },
+    {
+      "source": "Barracuda",
+      "value": "барракуда"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Кращий улов: {0} кг"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "великоокий тунець"
+    },
+    {
+      "source": "Black Bream",
+      "value": "лящ"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Чорний марлін"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Синя полиця"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "блакитний тунець"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Синьожабра"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Блювотер Бей"
+    },
+    {
+      "source": "Bonito",
+      "value": "Боніто"
+    },
+    {
+      "source": "Bread",
+      "value": "Хліб"
+    },
+    {
+      "source": "Bream",
+      "value": "Лящ"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Стручкова форель"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Бичок бурий"
+    },
+    {
+      "source": "Burbot",
+      "value": "минь"
+    },
+    {
+      "source": "Buy",
+      "value": "купити"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Купуйте за монети {0}"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Закинути вудку"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Відкиньтеся від узбережжя та досліджуйте рифи, бухти та припливи."
+    },
+    {
+      "source": "Catch ",
+      "value": "Спіймати"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Спіймати рибу"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Спіймати рибу понад {0} кг (найкраще {1} кг)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Спіймати рибу {0} ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Наживка для сома"
+    },
+    {
+      "source": "Change World",
+      "value": "Змінити світ"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Канальний сом"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Виберіть приманку"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Виберіть іншу приманку або поповніть запаси в магазині."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Виберіть іншу приманку або поповніть свій запас."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Виберіть наживку і вудку, які підходять для цього місця."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Виберіть наживку для плотви або окуня."
+    },
+    {
+      "source": "Chub",
+      "value": "головень"
+    },
+    {
+      "source": "Cod",
+      "value": "Тріска"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Монети: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Колекція"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Колекція завершена!"
+    },
+    {
+      "source": "Common",
+      "value": "Поширений"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Короп звичайний"
+    },
+    {
+      "source": "Complete",
+      "value": "Повний"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Пройдіть попередній рівень, щоб розблокувати це місце."
+    },
+    {
+      "source": "Confirm",
+      "value": "Підтвердити"
+    },
+    {
+      "source": "Continue",
+      "value": "Продовжити"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Контроль: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Коралова бухта"
+    },
+    {
+      "source": "Corn",
+      "value": "Кукурудза"
+    },
+    {
+      "source": "Credits",
+      "value": "Кредити"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "Карась"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Deep Blue"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Глибокий канал"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Глибоководна наживка"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Складність"
+    },
+    {
+      "source": "Discover ",
+      "value": "Відкрийте для себе"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Відкрийте для себе всі види в"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Відкрийте всі види в {0}, щоб розблокувати."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Відкрийте для себе Рибу-майстра"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Відкрийте для себе нові види {0} ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Виявлені види:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Відображення підказок"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Лінія дрейфу"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Довговічність: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "легко"
+    },
+    {
+      "source": "Equip",
+      "value": "Обладнати"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Оснастити штангу"
+    },
+    {
+      "source": "Equipped",
+      "value": "Обладнаний"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Швидка вода, сильніша риба та нові види, які потрібно відкрити."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Наживка для риби"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Колекція риби"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Подробиці про рибу"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Клює!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Рибні шматочки"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Вудка"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Вудки"
+    },
+    {
+      "source": "Flounder",
+      "value": "Камбала"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Наживка для мух"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Летюча риба"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Приманка для летючої риби"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Кільце фокусування"
+    },
+    {
+      "source": "Free",
+      "value": "безкоштовно"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "прісноводний барабан"
+    },
+    {
+      "source": "Gar",
+      "value": "Гар"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Гігантська наживка для сома"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Дорадка"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Золота щука"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "білий амур"
+    },
+    {
+      "source": "Grayling",
+      "value": "харіус"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Чудово підходить для місцевої риби."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Чудово підходить для дрібних озерних риб."
+    },
+    {
+      "source": "Grouper",
+      "value": "окунь"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Середовище проживання: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "палтус"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Наживка для палтуса"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Щаслива риболовля Canvas"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Харбор-Маут"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Вирушайте у відкриту воду на пошуки найбільшої риби."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Важка наживка для риби"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Важка приманка"
+    },
+    {
+      "source": "Herring",
+      "value": "Оселедець"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Утримуй, щоб підмотувати."
+    },
+    {
+      "source": "Hook",
+      "value": "Гачок"
+    },
+    {
+      "source": "Ide",
+      "value": "язь"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Приманка для комах"
+    },
+    {
+      "source": "Keep",
+      "value": "Тримайте"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Зберегти • Додати до колекції"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Поки не натискай."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Сад водоростей"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "королівська скумбрія"
+    },
+    {
+      "source": "Lake",
+      "value": "озеро"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Озеро Про Род"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "Озерна форель"
+    },
+    {
+      "source": "Language",
+      "value": "Мова"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Ліворуч / Праворуч"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Ліворуч / Праворуч  Налаштувати    A  Виберіть    B  Назад"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Легендарний стрижень"
+    },
+    {
+      "source": "Let go!",
+      "value": "Відпусти кнопку!"
+    },
+    {
+      "source": "Level ",
+      "value": "Рівень"
+    },
+    {
+      "source": "Level Select",
+      "value": "Вибір рівня"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Рівень {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Лілі Хейвен"
+    },
+    {
+      "source": "Live values",
+      "value": "Живі цінності"
+    },
+    {
+      "source": "Locked",
+      "value": "Заблоковано"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Lvl."
+    },
+    {
+      "source": "Mackerel",
+      "value": "Скумбрія"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Наживка для скумбрії"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Махі-Махі"
+    },
+    {
+      "source": "Map",
+      "value": "Карта"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Марлін Бейт"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Майстер Фіш"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Майстер Фіш"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Майстер-риба спіймана!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Виявлено Master Fish"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Master Fish {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Максимум: {0} кг"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Гучність музики"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Далі Риба"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "наступна риба ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Гарний улов!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Без зберігання риби"
+    },
+    {
+      "source": "Normal",
+      "value": "нормальний"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Щука"
+    },
+    {
+      "source": "Now!",
+      "value": "зараз!"
+    },
+    {
+      "source": "OFF",
+      "value": "ВИМКНЕНО"
+    },
+    {
+      "source": "ON",
+      "value": "УВІМКНЕНО"
+    },
+    {
+      "source": "Ocean",
+      "value": "океан"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Вудилище Ocean Pro"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Океанський кальмар"
+    },
+    {
+      "source": "Off",
+      "value": "Вимкнено"
+    },
+    {
+      "source": "Oh No!",
+      "value": "О ні!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Старий міст"
+    },
+    {
+      "source": "On",
+      "value": "Увімкнено"
+    },
+    {
+      "source": "Open Water",
+      "value": "Відкрита вода"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "З наживки"
+    },
+    {
+      "source": "Owned",
+      "value": "У власності"
+    },
+    {
+      "source": "Pause",
+      "value": "Пауза"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Меню паузи"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Pebble Run"
+    },
+    {
+      "source": "Perch",
+      "value": "Окунь"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Pine Point"
+    },
+    {
+      "source": "Play",
+      "value": "грати"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Час відтворення: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "гравець"
+    },
+    {
+      "source": "Pollock",
+      "value": "Минтай"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Потужність: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Натисніть A, коли червона лінія буде в зеленій зоні."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Натисніть A, коли червона лінія буде всередині зеленої зони."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Попередня риба"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Просувайтеся далі, щоб розблокувати цю приманку."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Просувайтеся далі, щоб розблокувати цей стрижень."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Гарбузове насіння"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Тихий берег"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "Райдужна форель"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Швидкий доступ"
+    },
+    {
+      "source": "Rare",
+      "value": "Рідкісний"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "Барабулька"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Риф Монарх"
+    },
+    {
+      "source": "Refill",
+      "value": "Доповнити"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Залишилося: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "обов'язково:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Нагорода: +{0} монет"
+    },
+    {
+      "source": "River",
+      "value": "Річка"
+    },
+    {
+      "source": "River Dace",
+      "value": "Річка Даце"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "Річка Майстер Род"
+    },
+    {
+      "source": "River Worm",
+      "value": "Річка Ворм"
+    },
+    {
+      "source": "Roach",
+      "value": "Плітка"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Скелястий берег"
+    },
+    {
+      "source": "Rudd",
+      "value": "Червонопірка"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "Гучність SFX"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Риба-вітрильник"
+    },
+    {
+      "source": "Sardine",
+      "value": "Сардина"
+    },
+    {
+      "source": "Sea",
+      "value": "море"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "морський окунь"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Вудка дослідника моря"
+    },
+    {
+      "source": "Seamount",
+      "value": "Підводна гора"
+    },
+    {
+      "source": "Select",
+      "value": "Виберіть"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Виберіть Приманка"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Виберіть Вудку"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Виберіть рівень"
+    },
+    {
+      "source": "Select a World",
+      "value": "Виберіть світ"
+    },
+    {
+      "source": "Sell",
+      "value": "Продати"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Продам консервовану рибу"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Продати за монети +{0}"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Продайте збережену рибу за +{0} монет"
+    },
+    {
+      "source": "Settings",
+      "value": "Налаштування"
+    },
+    {
+      "source": "Shop",
+      "value": "Магазин"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Срібний лящ"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Срібний водоспад"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Струга"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Маленькі креветки"
+    },
+    {
+      "source": "Snapper",
+      "value": "луціан"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Порода: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Спіннер Бейт"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Наживка для кальмарів"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Штанга стартера"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Стерлядь"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Збережена риба: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Страйкуйте зараз"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Осетровий король"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Сонячна пристань"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Sunset Lake"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Риба-меч"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Приманка для риби-меч"
+    },
+    {
+      "source": "Tench",
+      "value": "Линь"
+    },
+    {
+      "source": "The Abyss",
+      "value": "Безодня"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "Рибка втекла"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Приливний риф"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Всього спіймано: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Всього риби: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Спробуйте знову"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Приманка для тунця"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Сутінковий банк"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Типова вага: {0}–{1} кг"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Підводний рух"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Вартість: {0} монет"
+    },
+    {
+      "source": "Vibration",
+      "value": "Вібрація"
+    },
+    {
+      "source": "View Fish",
+      "value": "Переглянути рибу"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Ваху"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Чекаємо на клювання…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Судак"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Вага: {0} кг"
+    },
+    {
+      "source": "White Sucker",
+      "value": "білий лох"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Вигин Верби"
+    },
+    {
+      "source": "Works for",
+      "value": "Працює для"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Світ: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "Світи"
+    },
+    {
+      "source": "Worm",
+      "value": "Черв'як"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Змінити світ"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "Жовтоперий"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Вам потрібно більше монет для цієї вудки."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Вам потрібно більше монет, щоб поповнити цю приманку."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Ваша оснащена наживка закінчилася."
+    },
+    {
+      "source": "Zander",
+      "value": "Судак"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 видів"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} риба"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlin Bait для риболовлі на Abyssal Marlin."
+    },
+    {
+      "source": "{0} World",
+      "value": "Світ {0}"
+    },
+    {
+      "source": "{0} coins",
+      "value": "Монети {0}"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "Обладнаний {0}."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} кг макс • Приманка {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} для риболовлі на {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "‹ Попередній"
+    }
+  ]
+}

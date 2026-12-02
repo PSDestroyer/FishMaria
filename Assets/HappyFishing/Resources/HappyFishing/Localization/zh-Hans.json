@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+（等级+1）+"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ 当前位置, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ 简介. 发现（下一个） +"
+    },
+    {
+      "source": " Fish",
+      "value": "鱼"
+    },
+    {
+      "source": " New Species",
+      "value": "新物种"
+    },
+    {
+      "source": " World   ›",
+      "value": "世界 ›"
+    },
+    {
+      "source": " coins",
+      "value": "硬币"
+    },
+    {
+      "source": " kg",
+      "value": "公斤"
+    },
+    {
+      "source": " to unlock.",
+      "value": "解锁。"
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  暂停"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", 进度.caught) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", 回来,"
+    },
+    {
+      "source": "-art",
+      "value": "-艺术"
+    },
+    {
+      "source": "-chrome",
+      "value": "-铬"
+    },
+    {
+      "source": "-controls",
+      "value": "-控制"
+    },
+    {
+      "source": "-empty",
+      "value": "-空"
+    },
+    {
+      "source": "-focus",
+      "value": "-焦点"
+    },
+    {
+      "source": "-lake",
+      "value": "-湖"
+    },
+    {
+      "source": "-location-",
+      "value": "-地点-"
+    },
+    {
+      "source": "-locked",
+      "value": "-锁定"
+    },
+    {
+      "source": "-logo",
+      "value": "-标志"
+    },
+    {
+      "source": "-menu-",
+      "value": "-菜单-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-菜单-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-预览-"
+    },
+    {
+      "source": "-reel",
+      "value": "-卷轴"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  确认"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  钩子    +  暂停"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  选择"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  选择    B  返回"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  选择    B  收藏"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  选择    B  级别选择"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  选择    B  级别选择    +  暂停"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  选择    B  世界赛"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  观鱼    B  返回"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "宁静的湖水里有熟悉的鱼儿。非常适合初学者！"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "宁静的湖水里有许多熟悉的鱼。非常适合初学者！"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "深海马林鱼"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "添加到收藏"
+    },
+    {
+      "source": "Adjust",
+      "value": "调整"
+    },
+    {
+      "source": "Albacore",
+      "value": "长鳍金枪鱼"
+    },
+    {
+      "source": "All",
+      "value": "全部"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "已发现全部 64 个物种"
+    },
+    {
+      "source": "Amberjack",
+      "value": "鰤鱼"
+    },
+    {
+      "source": "Anchovy",
+      "value": "凤尾鱼"
+    },
+    {
+      "source": "Apply",
+      "value": "申请"
+    },
+    {
+      "source": "Asp",
+      "value": "天冬氨酸"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "大西洋鲑鱼"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "吸引特定物种。"
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "吸引鱼大师。"
+    },
+    {
+      "source": "Back",
+      "value": "返回"
+    },
+    {
+      "source": "Bait",
+      "value": "诱饵"
+    },
+    {
+      "source": "Barbel",
+      "value": "触须"
+    },
+    {
+      "source": "Barracuda",
+      "value": "梭鱼"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "最佳捕获量：{0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "大眼金枪鱼"
+    },
+    {
+      "source": "Black Bream",
+      "value": "黑鲷"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "黑马林鱼"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "蓝色架子"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "蓝鳍金枪鱼"
+    },
+    {
+      "source": "Bluegill",
+      "value": "蓝鳃太阳鱼"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "蓝水湾"
+    },
+    {
+      "source": "Bonito",
+      "value": "鲣鱼"
+    },
+    {
+      "source": "Bread",
+      "value": "面包"
+    },
+    {
+      "source": "Bream",
+      "value": "鳊鱼"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "溪鳟"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "鱼种： 褐牛头鱼"
+    },
+    {
+      "source": "Burbot",
+      "value": "江鳕"
+    },
+    {
+      "source": "Buy",
+      "value": "购买"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "购买 {0} 硬币"
+    },
+    {
+      "source": "Cast Line",
+      "value": "抛竿"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "离开海岸，探索珊瑚礁、海湾和潮汐。"
+    },
+    {
+      "source": "Catch ",
+      "value": "抓住"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "钓到一条鱼"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "钓到一条超过{0}公斤的鱼（最好{1}公斤）"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "钓到{0}鱼（{1}）"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "鲶鱼饵"
+    },
+    {
+      "source": "Change World",
+      "value": "改变世界"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "斑点叉尾鮰"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "选择诱饵"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "选择其他鱼饵或在商店补充库存。"
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "选择其他诱饵或补充您的库存。"
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "选择适合该位置的鱼饵和鱼竿。"
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "选择蟑螂或鲈鱼的诱饵。"
+    },
+    {
+      "source": "Chub",
+      "value": "鲢鱼"
+    },
+    {
+      "source": "Cod",
+      "value": "鳕鱼"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "硬币：{0}"
+    },
+    {
+      "source": "Collection",
+      "value": "收藏"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "收藏完毕！"
+    },
+    {
+      "source": "Common",
+      "value": "常见"
+    },
+    {
+      "source": "Common Carp",
+      "value": "鲤鱼"
+    },
+    {
+      "source": "Complete",
+      "value": "完成"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "完成上一关即可解锁该位置。"
+    },
+    {
+      "source": "Confirm",
+      "value": "确认"
+    },
+    {
+      "source": "Continue",
+      "value": "继续"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "控制：{0}/6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "珊瑚湾"
+    },
+    {
+      "source": "Corn",
+      "value": "玉米"
+    },
+    {
+      "source": "Credits",
+      "value": "制作人员"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "鲫鱼"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "深蓝"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "深水道"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "深海鱼饵"
+    },
+    {
+      "source": "Difficulty",
+      "value": "难度"
+    },
+    {
+      "source": "Discover ",
+      "value": "发现"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "发现每一个物种"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "发现 {0} 中的每个物种并解锁。"
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "发现鱼大师"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "发现{0}新物种（{1}）"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "发现物种："
+    },
+    {
+      "source": "Display Hints",
+      "value": "显示提示"
+    },
+    {
+      "source": "Drift Line",
+      "value": "漂移线"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "耐久性：{0}/6"
+    },
+    {
+      "source": "Easy",
+      "value": "简单"
+    },
+    {
+      "source": "Equip",
+      "value": "装备"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "装备棒"
+    },
+    {
+      "source": "Equipped",
+      "value": "装备齐全"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "流速快的水，更强的鱼，还有新物种等待发现。"
+    },
+    {
+      "source": "Fish Bait",
+      "value": "鱼饵"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "鱼系列"
+    },
+    {
+      "source": "Fish Details",
+      "value": "鱼的详细信息"
+    },
+    {
+      "source": "Fish On!",
+      "value": "鱼上钩了！"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "鱼片"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "钓鱼竿"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "钓鱼竿"
+    },
+    {
+      "source": "Flounder",
+      "value": "比目鱼"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "苍蝇诱饵"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "飞鱼"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "飞鱼饵"
+    },
+    {
+      "source": "Focus ring",
+      "value": "对焦环"
+    },
+    {
+      "source": "Free",
+      "value": "免费"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "淡水鼓鱼"
+    },
+    {
+      "source": "Gar",
+      "value": "鳝鱼"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "巨型鲶鱼饵"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "金头鳊鱼"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "金梭鱼"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "草鱼"
+    },
+    {
+      "source": "Grayling",
+      "value": "河鳟"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "非常适合当地鱼类。"
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "非常适合小湖鱼。"
+    },
+    {
+      "source": "Grouper",
+      "value": "石斑鱼"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "栖息地：{0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "大比目鱼"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "大比目鱼饵"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "快乐钓鱼画布"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "港口口"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "进入开放水域寻找最大的鱼。"
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "重鱼饵"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "重饵"
+    },
+    {
+      "source": "Herring",
+      "value": "鲱鱼"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "按住收线。"
+    },
+    {
+      "source": "Hook",
+      "value": "钩子"
+    },
+    {
+      "source": "Ide",
+      "value": "井鱼"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "昆虫诱饵"
+    },
+    {
+      "source": "Keep",
+      "value": "保留"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "保留 • 添加到收藏"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "先别按。"
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "海带花园"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "鲭鱼"
+    },
+    {
+      "source": "Lake",
+      "value": "湖"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "湖临棒"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "湖鳟鱼"
+    },
+    {
+      "source": "Language",
+      "value": "语言"
+    },
+    {
+      "source": "Left / Right",
+      "value": "左/右"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "左/右  调整    A  选择    B  返回"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "传奇棒"
+    },
+    {
+      "source": "Let go!",
+      "value": "松开！"
+    },
+    {
+      "source": "Level ",
+      "value": "级别"
+    },
+    {
+      "source": "Level Select",
+      "value": "级别选择"
+    },
+    {
+      "source": "Level {0}",
+      "value": "等级{0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "莉莉港"
+    },
+    {
+      "source": "Live values",
+      "value": "实时值"
+    },
+    {
+      "source": "Locked",
+      "value": "锁定"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "等级。"
+    },
+    {
+      "source": "Mackerel",
+      "value": "鲭鱼"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "鲭鱼饵"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "鱼种：鲯鱼"
+    },
+    {
+      "source": "Map",
+      "value": "地图"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "马林鱼饵"
+    },
+    {
+      "source": "Master Fish",
+      "value": "鱼大师"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "鱼大师"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "鱼大师钓到了！"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "鱼大师发现了"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "鱼大师 {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "最大：{0}公斤"
+    },
+    {
+      "source": "Music Volume",
+      "value": "音乐音量"
+    },
+    {
+      "source": "Next Fish",
+      "value": "下一条鱼"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "下一条鱼 ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "钓得好！"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "没有储存鱼"
+    },
+    {
+      "source": "Normal",
+      "value": "正常"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "白斑狗鱼"
+    },
+    {
+      "source": "Now!",
+      "value": "现在！"
+    },
+    {
+      "source": "OFF",
+      "value": "关闭"
+    },
+    {
+      "source": "ON",
+      "value": "开"
+    },
+    {
+      "source": "Ocean",
+      "value": "海洋"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "海洋专业棒"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "海洋鱿鱼"
+    },
+    {
+      "source": "Off",
+      "value": "关闭"
+    },
+    {
+      "source": "Oh No!",
+      "value": "哦不！"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "老桥"
+    },
+    {
+      "source": "On",
+      "value": "开"
+    },
+    {
+      "source": "Open Water",
+      "value": "开放水域"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "脱离诱饵"
+    },
+    {
+      "source": "Owned",
+      "value": "拥有"
+    },
+    {
+      "source": "Pause",
+      "value": "暂停"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "暂停菜单"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "卵石跑"
+    },
+    {
+      "source": "Perch",
+      "value": "河鲈"
+    },
+    {
+      "source": "Pine Point",
+      "value": "松点"
+    },
+    {
+      "source": "Play",
+      "value": "玩"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "游玩时间：{0}"
+    },
+    {
+      "source": "Player",
+      "value": "玩家"
+    },
+    {
+      "source": "Pollock",
+      "value": "鳕鱼"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "功率：{0}/6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "当红线位于绿色区域时按 A。"
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "当红线位于绿色区域内时按 A。"
+    },
+    {
+      "source": "Previous Fish",
+      "value": "上一条鱼"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "进一步取得进展以解锁此诱饵。"
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "进一步进展以解锁该杆。"
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "南瓜子"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "安静的海岸"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "虹鳟鱼"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "快速到达"
+    },
+    {
+      "source": "Rare",
+      "value": "稀有"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "红鲻鱼"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "帝王珊瑚"
+    },
+    {
+      "source": "Refill",
+      "value": "补充装"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "剩余：{0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "要求："
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "奖励：+{0}金币"
+    },
+    {
+      "source": "River",
+      "value": "河"
+    },
+    {
+      "source": "River Dace",
+      "value": "鲮鱼"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "河流大师棒"
+    },
+    {
+      "source": "River Worm",
+      "value": "河虫"
+    },
+    {
+      "source": "Roach",
+      "value": "拟鲤"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "岩石海岸"
+    },
+    {
+      "source": "Rudd",
+      "value": "陆克鱼"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "音效音量"
+    },
+    {
+      "source": "Sailfish",
+      "value": "旗鱼"
+    },
+    {
+      "source": "Sardine",
+      "value": "沙丁鱼"
+    },
+    {
+      "source": "Sea",
+      "value": "海"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "鲈鱼"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "海洋探险棒"
+    },
+    {
+      "source": "Seamount",
+      "value": "海山"
+    },
+    {
+      "source": "Select",
+      "value": "选择"
+    },
+    {
+      "source": "Select Bait",
+      "value": "选择诱饵"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "选择钓鱼竿"
+    },
+    {
+      "source": "Select a Level",
+      "value": "选择级别"
+    },
+    {
+      "source": "Select a World",
+      "value": "选择一个世界"
+    },
+    {
+      "source": "Sell",
+      "value": "出售"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "出售储存的鱼"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "出售 +{0} 币"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "出售储存的鱼以获得+{0}金币"
+    },
+    {
+      "source": "Settings",
+      "value": "设置"
+    },
+    {
+      "source": "Shop",
+      "value": "商店"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "银鲷"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "银瀑布"
+    },
+    {
+      "source": "Skipjack",
+      "value": "鲣鱼"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "小虾"
+    },
+    {
+      "source": "Snapper",
+      "value": "鲷鱼"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "品种：{0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "旋转诱饵"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "鱿鱼饵"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "启动杆"
+    },
+    {
+      "source": "Sterlet",
+      "value": "小鲟鱼"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "储存鱼：{0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "立即罢工"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "鲟鱼王"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "阳光码头"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "日落湖"
+    },
+    {
+      "source": "Swordfish",
+      "value": "剑鱼"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "剑鱼诱饵"
+    },
+    {
+      "source": "Tench",
+      "value": "丁鳅"
+    },
+    {
+      "source": "The Abyss",
+      "value": "深渊"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "鱼逃走了"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "潮汐礁"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "捕获总数：{0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "鱼总数：{0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "再试一次"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "金枪鱼诱饵"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "暮光银行"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "典型重量：{0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "水下运动"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "价值：{0}币"
+    },
+    {
+      "source": "Vibration",
+      "value": "振动"
+    },
+    {
+      "source": "View Fish",
+      "value": "观鱼"
+    },
+    {
+      "source": "Wahoo",
+      "value": "瓦胡"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "等待鱼儿咬钩…"
+    },
+    {
+      "source": "Walleye",
+      "value": "斑眼鱼"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "重量：{0}公斤"
+    },
+    {
+      "source": "White Sucker",
+      "value": "白吸鱼"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "柳弯"
+    },
+    {
+      "source": "Works for",
+      "value": "适用于"
+    },
+    {
+      "source": "World: {0}",
+      "value": "世界：{0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "世界赛"
+    },
+    {
+      "source": "Worm",
+      "value": "蠕虫"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  改变世界"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "黄鳍金枪鱼"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "你需要更多的硬币来购买这根鱼竿。"
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "您需要更多的硬币来补充这个诱饵。"
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "您配备的诱饵已用完。"
+    },
+    {
+      "source": "Zander",
+      "value": "梭鲈"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0}/16种"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} 鱼"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} 马林鱼 钓深渊马林鱼的鱼饵。"
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} 世界"
+    },
+    {
+      "source": "{0} coins",
+      "value": "{0} 硬币"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} 装备。"
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} 最大千克 • 诱饵 {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} 钓鱼 {2}。"
+    },
+    {
+      "source": "‹  Previous",
+      "value": "<  以前的"
+    }
+  ]
+}

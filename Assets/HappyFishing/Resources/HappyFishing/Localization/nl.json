@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (niveau + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ Huidige locatie, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ profiel.Ontdekt(volgende) +"
+    },
+    {
+      "source": " Fish",
+      "value": "Vis"
+    },
+    {
+      "source": " New Species",
+      "value": "Nieuwe soorten"
+    },
+    {
+      "source": " World   ›",
+      "value": "Wereld ›"
+    },
+    {
+      "source": " coins",
+      "value": "munten"
+    },
+    {
+      "source": " kg",
+      "value": "kg"
+    },
+    {
+      "source": " to unlock.",
+      "value": "te ontgrendelen."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Pauze"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Vooruitgang.gevangen) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", terug,"
+    },
+    {
+      "source": "-art",
+      "value": "-kunst"
+    },
+    {
+      "source": "-chrome",
+      "value": "-chroom"
+    },
+    {
+      "source": "-controls",
+      "value": "-controles"
+    },
+    {
+      "source": "-empty",
+      "value": "-leeg"
+    },
+    {
+      "source": "-focus",
+      "value": "-focus"
+    },
+    {
+      "source": "-lake",
+      "value": "-meer"
+    },
+    {
+      "source": "-location-",
+      "value": "-locatie-"
+    },
+    {
+      "source": "-locked",
+      "value": "-vergrendeld"
+    },
+    {
+      "source": "-logo",
+      "value": "-logo"
+    },
+    {
+      "source": "-menu-",
+      "value": "-menu-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-menu-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-voorbeeld-"
+    },
+    {
+      "source": "-reel",
+      "value": "-haspel"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Bevestig"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Haak    +  Pauze"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Selecteer"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Selecteer    B  Terug"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Selecteer    B  Collectie"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Selecteer    B  Niveau selecteren"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Selecteer    B  Niveau selecteren    +  Pauze"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Selecteer    B  Werelden"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Vis bekijken    B  Terug"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Een vredig meer met bekende vissen. Perfect voor beginners!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Een vredig meer met veel bekende vissen. Perfect voor beginners!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Abyssal Marlin"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Toevoegen aan collectie"
+    },
+    {
+      "source": "Adjust",
+      "value": "Aanpassen"
+    },
+    {
+      "source": "Albacore",
+      "value": "Albacore"
+    },
+    {
+      "source": "All",
+      "value": "Allemaal"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Alle 64 soorten ontdekt"
+    },
+    {
+      "source": "Amberjack",
+      "value": "Amberjack"
+    },
+    {
+      "source": "Anchovy",
+      "value": "Ansjovis"
+    },
+    {
+      "source": "Apply",
+      "value": "Toepassen"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "Atlantische zalm"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Trekt geselecteerde soorten aan."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Trekt de meestervis aan."
+    },
+    {
+      "source": "Back",
+      "value": "Terug"
+    },
+    {
+      "source": "Bait",
+      "value": "Aas"
+    },
+    {
+      "source": "Barbel",
+      "value": "Barbeel"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barracuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Beste vangst: {0} kg"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "Grootoogtonijn"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Zwarte brasem"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Zwarte Marlijn"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Blauwe plank"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "blauwvintonijn"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Bluegill"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Blauwwaterbaai"
+    },
+    {
+      "source": "Bonito",
+      "value": "Bonito"
+    },
+    {
+      "source": "Bread",
+      "value": "Brood"
+    },
+    {
+      "source": "Bream",
+      "value": "Brasem"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "beekforel"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Bruine Donderpad"
+    },
+    {
+      "source": "Burbot",
+      "value": "Burbot"
+    },
+    {
+      "source": "Buy",
+      "value": "Koop"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Koop voor {0}-munten"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Werp de lijn uit"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Ga de kust uit en verken riffen, baaien en getijden."
+    },
+    {
+      "source": "Catch ",
+      "value": "Vangst"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Vang een vis"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Vang een vis van meer dan {0} kg (beste {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Vang {0} vis ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Meerval aas"
+    },
+    {
+      "source": "Change World",
+      "value": "Verander de wereld"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Kanaalmeerval"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Kies Aas"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Kies een ander aas of vul je voorraad aan in de winkel."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Kies een ander aas of vul je voorraad aan."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Kies aas en een hengel die geschikt is voor deze locatie."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Kies aas voor voorn of baars."
+    },
+    {
+      "source": "Chub",
+      "value": "Kopvoorn"
+    },
+    {
+      "source": "Cod",
+      "value": "Kabeljauw"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Munten: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Collectie"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Collectie compleet!"
+    },
+    {
+      "source": "Common",
+      "value": "Gemeenschappelijk"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Karper"
+    },
+    {
+      "source": "Complete",
+      "value": "Compleet"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Voltooi het vorige level om deze locatie te ontgrendelen."
+    },
+    {
+      "source": "Confirm",
+      "value": "Bevestig"
+    },
+    {
+      "source": "Continue",
+      "value": "Ga door"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Controle: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Koraal baai"
+    },
+    {
+      "source": "Corn",
+      "value": "Maïs"
+    },
+    {
+      "source": "Credits",
+      "value": "Kredieten"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "Kroeskarper"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Diep blauw"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Diep Kanaal"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Diepzee aas"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Moeilijkheidsgraad"
+    },
+    {
+      "source": "Discover ",
+      "value": "Ontdek"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Ontdek elke soort in"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Ontdek elke soort in {0} om te ontgrendelen."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Ontdek de Meestervis"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Ontdek {0} nieuwe soort ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Ontdekte soorten:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Toon tips"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Drift lijn"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Duurzaamheid: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "Gemakkelijk"
+    },
+    {
+      "source": "Equip",
+      "value": "Uitrusten"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Rust staaf uit"
+    },
+    {
+      "source": "Equipped",
+      "value": "Uitgerust"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Snel water, sterkere vissen en nieuwe soorten om te ontdekken."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Vis aas"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Vis collectie"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Visdetails"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Je hebt beet!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Vis stukken"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Hengel"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Hengels"
+    },
+    {
+      "source": "Flounder",
+      "value": "Bot"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Vliegen aas"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Vliegende Vis"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Vliegende vissen lokken"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Focusring"
+    },
+    {
+      "source": "Free",
+      "value": "Gratis"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "Zoetwatertrommel"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Reuze meerval aas"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Goudbrasem"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Gouden Snoek"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "Graskarper"
+    },
+    {
+      "source": "Grayling",
+      "value": "Vlagzalm"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Geweldig voor lokale vis."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Ideaal voor kleine meervissen."
+    },
+    {
+      "source": "Grouper",
+      "value": "Tandbaars"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Habitat: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "Heilbot"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Heilbot aas"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Gelukkig visdoek"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Havenmonding"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Ga het open water in op zoek naar de grootste vis."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Zwaar visaas"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Zwaar kunstaas"
+    },
+    {
+      "source": "Herring",
+      "value": "haring"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Houd ingedrukt om in te halen."
+    },
+    {
+      "source": "Hook",
+      "value": "Haak"
+    },
+    {
+      "source": "Ide",
+      "value": "Idee"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Insectenaas"
+    },
+    {
+      "source": "Keep",
+      "value": "Houd"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Behouden • Toevoegen aan verzameling"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Druk nog niet."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Kelptuin"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "Koningsmakreel"
+    },
+    {
+      "source": "Lake",
+      "value": "Meer"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Lake Pro-hengel"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "meerforel"
+    },
+    {
+      "source": "Language",
+      "value": "Taal"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Links / Rechts"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Links / Rechts  Aanpassen    A  Selecteer    B  Terug"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Legendarische staaf"
+    },
+    {
+      "source": "Let go!",
+      "value": "Laat los!"
+    },
+    {
+      "source": "Level ",
+      "value": "Niveau"
+    },
+    {
+      "source": "Level Select",
+      "value": "Niveau selecteren"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Niveau {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Lelie Haven"
+    },
+    {
+      "source": "Live values",
+      "value": "Levende waarden"
+    },
+    {
+      "source": "Locked",
+      "value": "Vergrendeld"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Niveau"
+    },
+    {
+      "source": "Mackerel",
+      "value": "Makreel"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Makreel aas"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "Kaart"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Marlijn Aas"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Meester vis"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Meester Vis"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Meestervis gevangen!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Meestervis ontdekt"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Meestervis {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Maximaal: {0} kg"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Muziekvolume"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Volgende Vis"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Volgende Vis ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Mooie vangst!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Geen opgeslagen vis"
+    },
+    {
+      "source": "Normal",
+      "value": "Normaal"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Snoek"
+    },
+    {
+      "source": "Now!",
+      "value": "Nu!"
+    },
+    {
+      "source": "OFF",
+      "value": "UIT"
+    },
+    {
+      "source": "ON",
+      "value": "AAN"
+    },
+    {
+      "source": "Ocean",
+      "value": "Oceaan"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Ocean Pro-hengel"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Oceaan inktvis"
+    },
+    {
+      "source": "Off",
+      "value": "Uit"
+    },
+    {
+      "source": "Oh No!",
+      "value": "O nee!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Oude Brug"
+    },
+    {
+      "source": "On",
+      "value": "Aan"
+    },
+    {
+      "source": "Open Water",
+      "value": "Openwater"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Uit aas"
+    },
+    {
+      "source": "Owned",
+      "value": "Eigendom"
+    },
+    {
+      "source": "Pause",
+      "value": "Pauze"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Pauzemenu"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Kiezelloop"
+    },
+    {
+      "source": "Perch",
+      "value": "Baars"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Pijnboompunt"
+    },
+    {
+      "source": "Play",
+      "value": "Spelen"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Speelduur: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Speler"
+    },
+    {
+      "source": "Pollock",
+      "value": "Koolvis"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Vermogen: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Druk op A als de rode lijn zich in de groene zone bevindt."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Druk op A als de rode lijn zich binnen de groene zone bevindt."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Vorige Vis"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Ga verder om dit aas te ontgrendelen."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Ga verder om deze hengel te ontgrendelen."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Pompoenzaad"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Rustige kust"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "regenboogforel"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Snel bereik"
+    },
+    {
+      "source": "Rare",
+      "value": "Zeldzaam"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "Zeebarbeel"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Reef Monarch"
+    },
+    {
+      "source": "Refill",
+      "value": "Bijvullen"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Resterend: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Vereist:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Beloning: +{0} munten"
+    },
+    {
+      "source": "River",
+      "value": "Rivier"
+    },
+    {
+      "source": "River Dace",
+      "value": "rivier Dace"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "Riviermeester Rod"
+    },
+    {
+      "source": "River Worm",
+      "value": "Rivierworm"
+    },
+    {
+      "source": "Roach",
+      "value": "Blankvoorn"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Rotsachtige kust"
+    },
+    {
+      "source": "Rudd",
+      "value": "Rudd"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "SFX-volume"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Zeilvis"
+    },
+    {
+      "source": "Sardine",
+      "value": "Sardine"
+    },
+    {
+      "source": "Sea",
+      "value": "Zee"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "Zeebaars"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Zee Ontdekkingshengel"
+    },
+    {
+      "source": "Seamount",
+      "value": "Onderzeese berg"
+    },
+    {
+      "source": "Select",
+      "value": "Selecteer"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Selecteer Aas"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Selecteer Hengel"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Selecteer een niveau"
+    },
+    {
+      "source": "Select a World",
+      "value": "Selecteer een wereld"
+    },
+    {
+      "source": "Sell",
+      "value": "Verkopen"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Verkoop opgeslagen vis"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Verkoop voor +{0}-munten"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Verkoop opgeslagen vis voor +{0} munten"
+    },
+    {
+      "source": "Settings",
+      "value": "Instellingen"
+    },
+    {
+      "source": "Shop",
+      "value": "Winkel"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Zilverbrasem"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Zilver valt"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Skipjack"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Kleine garnalen"
+    },
+    {
+      "source": "Snapper",
+      "value": "Snapper"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Soort: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Spinner aas"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Inktvis aas"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Starter staaf"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Sterlet"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Opgeslagen vis: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Sla nu toe"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Sturgeon King"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Zonnige pier"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Zonsondergangmeer"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Zwaardvis"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Zwaardvis lokken"
+    },
+    {
+      "source": "Tench",
+      "value": "Zeelt"
+    },
+    {
+      "source": "The Abyss",
+      "value": "De afgrond"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "De vis is ontsnapt"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Getijdenrif"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Totaal gevangen: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Totaal vis: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Probeer het opnieuw"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Tonijn lokken"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Schemerbank"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Typisch gewicht: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Onderwater beweging"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Waarde: {0}-munten"
+    },
+    {
+      "source": "Vibration",
+      "value": "Trillingen"
+    },
+    {
+      "source": "View Fish",
+      "value": "Vis bekijken"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Wachten op beet…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Snoekbaarzen"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Gewicht: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "Witte Sucker"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Wilgen bocht"
+    },
+    {
+      "source": "Works for",
+      "value": "Werkt voor"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Wereld: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "Werelden"
+    },
+    {
+      "source": "Worm",
+      "value": "Worm"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Verander de wereld"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "Geelvintonijn"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Voor deze hengel heb je meer munten nodig."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Je hebt meer munten nodig om dit aas bij te vullen."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Je uitgeruste aas is op."
+    },
+    {
+      "source": "Zander",
+      "value": "Zander"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 soorten"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} vis"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlijn Aas voor het vissen op de Abyssal Marlin."
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} Wereld"
+    },
+    {
+      "source": "{0} coins",
+      "value": "{0}-munten"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} uitgerust."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg max. • Aas {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} de {1} om te vissen bij {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "<  Vorig"
+    }
+  ]
+}

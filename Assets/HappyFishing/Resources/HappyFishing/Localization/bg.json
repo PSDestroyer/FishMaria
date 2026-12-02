@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (ниво + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ CurrentLocation, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ профил.Открит(следващ) +"
+    },
+    {
+      "source": " Fish",
+      "value": "Риба"
+    },
+    {
+      "source": " New Species",
+      "value": "Нови видове"
+    },
+    {
+      "source": " World   ›",
+      "value": "свят ›"
+    },
+    {
+      "source": " coins",
+      "value": "монети"
+    },
+    {
+      "source": " kg",
+      "value": "кг"
+    },
+    {
+      "source": " to unlock.",
+      "value": "за отключване."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Пауза"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Прогрес.хванат) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", обратно,"
+    },
+    {
+      "source": "-art",
+      "value": "-чл"
+    },
+    {
+      "source": "-chrome",
+      "value": "- хром"
+    },
+    {
+      "source": "-controls",
+      "value": "- контроли"
+    },
+    {
+      "source": "-empty",
+      "value": "- празен"
+    },
+    {
+      "source": "-focus",
+      "value": "- фокус"
+    },
+    {
+      "source": "-lake",
+      "value": "- езеро"
+    },
+    {
+      "source": "-location-",
+      "value": "-локация-"
+    },
+    {
+      "source": "-locked",
+      "value": "- заключено"
+    },
+    {
+      "source": "-logo",
+      "value": "- лого"
+    },
+    {
+      "source": "-menu-",
+      "value": "-меню-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-меню-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-преглед-"
+    },
+    {
+      "source": "-reel",
+      "value": "- макара"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Потвърдете"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Кука    +  Пауза"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Изберете"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Изберете    B  Назад"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Изберете    B  Колекция"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Изберете    B  Избор на ниво"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Изберете    B  Избор на ниво    +  Пауза"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Изберете    B  Светове"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Преглед на риба    B  Назад"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Спокойно езеро с познати риби. Перфектен за начинаещи!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Спокойно езеро с много познати риби. Перфектен за начинаещи!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Абисал Марлин"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Добавяне към колекция"
+    },
+    {
+      "source": "Adjust",
+      "value": "Настройте"
+    },
+    {
+      "source": "Albacore",
+      "value": "бял бял"
+    },
+    {
+      "source": "All",
+      "value": "Всички"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Открити са всички 64 вида"
+    },
+    {
+      "source": "Amberjack",
+      "value": "кехлибар"
+    },
+    {
+      "source": "Anchovy",
+      "value": "хамсия"
+    },
+    {
+      "source": "Apply",
+      "value": "Кандидатствайте"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "атлантическа сьомга"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Привлича избрани видове."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Привлича Master Fish."
+    },
+    {
+      "source": "Back",
+      "value": "Назад"
+    },
+    {
+      "source": "Bait",
+      "value": "стръв"
+    },
+    {
+      "source": "Barbel",
+      "value": "Мряна"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Баракуда"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Най-добър улов: {0} кг"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "Голям тон"
+    },
+    {
+      "source": "Black Bream",
+      "value": "платика"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Черен марлин"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Син рафт"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "Червен тон"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Bluegill"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Блууотър Бей"
+    },
+    {
+      "source": "Bonito",
+      "value": "Паламуд"
+    },
+    {
+      "source": "Bread",
+      "value": "хляб"
+    },
+    {
+      "source": "Bream",
+      "value": "платика"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Пъстърва"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "кафяв бик"
+    },
+    {
+      "source": "Burbot",
+      "value": "михалица"
+    },
+    {
+      "source": "Buy",
+      "value": "Купете"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Купете за {0} монети"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Хвърли въдицата"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Изхвърлете се от брега и изследвайте рифове, заливи и приливи."
+    },
+    {
+      "source": "Catch ",
+      "value": "Улов"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Хвани риба"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Хванете риба над {0} kg (най-добре {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Хвани {0} риба ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Стръв за сом"
+    },
+    {
+      "source": "Change World",
+      "value": "Промени света"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Каналски сом"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Изберете стръв"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Изберете друга стръв или презаредете запасите си в магазина."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Изберете друга стръв или попълнете запасите си."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Изберете стръв и въдица, подходящи за това място."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Изберете стръв за хлебарка или костур."
+    },
+    {
+      "source": "Chub",
+      "value": "Уклей"
+    },
+    {
+      "source": "Cod",
+      "value": "Треска"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Монети: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Колекция"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Колекцията е завършена!"
+    },
+    {
+      "source": "Common",
+      "value": "Чести"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Шаран"
+    },
+    {
+      "source": "Complete",
+      "value": "Завършено"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Завършете предишното ниво, за да отключите това местоположение."
+    },
+    {
+      "source": "Confirm",
+      "value": "Потвърдете"
+    },
+    {
+      "source": "Continue",
+      "value": "Продължи"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Контрол: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Корал Коув"
+    },
+    {
+      "source": "Corn",
+      "value": "царевица"
+    },
+    {
+      "source": "Credits",
+      "value": "Кредити"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "каракуда"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Deep Blue"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Дълбок канал"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Дълбоководна стръв"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Трудност"
+    },
+    {
+      "source": "Discover ",
+      "value": "Открийте"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Открийте всеки вид в"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Открийте всеки вид в {0}, за да го отключите."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Открийте Master Fish"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Открийте нови видове {0} ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Открити видове:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Показване на съвети"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Дрифт линия"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Издръжливост: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "лесно"
+    },
+    {
+      "source": "Equip",
+      "value": "Екипирайте"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Оборудвайте Род"
+    },
+    {
+      "source": "Equipped",
+      "value": "Оборудвана"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Бърза вода, по-силни риби и нови видове за откриване."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Стръв за риба"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Рибна колекция"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Подробности за рибата"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Риба клъвна!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Рибни парчета"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Въдица"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Въдици"
+    },
+    {
+      "source": "Flounder",
+      "value": "Камбала"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Стръв за мухи"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Летяща риба"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Примамка за летяща риба"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Пръстен за фокусиране"
+    },
+    {
+      "source": "Free",
+      "value": "безплатно"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "Сладководен барабан"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Стръв за гигантски сом"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "платика"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Златна щука"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "бял амур"
+    },
+    {
+      "source": "Grayling",
+      "value": "липан"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Чудесно за местна риба."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Чудесно за малки езерни риби."
+    },
+    {
+      "source": "Grouper",
+      "value": "групер"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Местообитание: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "камбала"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Примамка за камбала"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Честито платно за риболов"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Harbour Mouth"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Насочете се към открити води в търсене на най-голямата риба."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Стръв за тежка риба"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Тежка примамка"
+    },
+    {
+      "source": "Herring",
+      "value": "Херинга"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Задръж, за да навиеш."
+    },
+    {
+      "source": "Hook",
+      "value": "Кука"
+    },
+    {
+      "source": "Ide",
+      "value": "Ide"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Примамка за насекоми"
+    },
+    {
+      "source": "Keep",
+      "value": "Запазете"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Запазване • Добавяне към колекция"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Още не натискай."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Келп Градина"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "кралска скумрия"
+    },
+    {
+      "source": "Lake",
+      "value": "езеро"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Lake Pro Rod"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "езерна пъстърва"
+    },
+    {
+      "source": "Language",
+      "value": "език"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Ляво / дясно"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Ляво / дясно  Настройте    A  Изберете    B  Назад"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Легендарният прът"
+    },
+    {
+      "source": "Let go!",
+      "value": "Пусни!"
+    },
+    {
+      "source": "Level ",
+      "value": "Ниво"
+    },
+    {
+      "source": "Level Select",
+      "value": "Избор на ниво"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Ниво {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Лили Хейвън"
+    },
+    {
+      "source": "Live values",
+      "value": "Живи ценности"
+    },
+    {
+      "source": "Locked",
+      "value": "Заключено"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Lvl."
+    },
+    {
+      "source": "Mackerel",
+      "value": "Скумрия"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Стръв за скумрия"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Махи-Махи"
+    },
+    {
+      "source": "Map",
+      "value": "Карта"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Марлин Бейт"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Майсторска риба"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Майсторска риба"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Master Fish уловена!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Master Fish открит"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Master Fish {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Максимум: {0} кг"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Сила на звука на музиката"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Следваща риба"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Следваща риба ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Добър улов!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Без съхранявана риба"
+    },
+    {
+      "source": "Normal",
+      "value": "нормално"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Северна щука"
+    },
+    {
+      "source": "Now!",
+      "value": "Сега!"
+    },
+    {
+      "source": "OFF",
+      "value": "ИЗКЛ"
+    },
+    {
+      "source": "ON",
+      "value": "ВКЛ"
+    },
+    {
+      "source": "Ocean",
+      "value": "океан"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Ocean Pro прът"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Океански калмари"
+    },
+    {
+      "source": "Off",
+      "value": "Изкл"
+    },
+    {
+      "source": "Oh No!",
+      "value": "О, не!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Стария мост"
+    },
+    {
+      "source": "On",
+      "value": "включено"
+    },
+    {
+      "source": "Open Water",
+      "value": "Open Water"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Изчерпана стръв"
+    },
+    {
+      "source": "Owned",
+      "value": "Притежаван"
+    },
+    {
+      "source": "Pause",
+      "value": "Пауза"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Меню за пауза"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Pebble Run"
+    },
+    {
+      "source": "Perch",
+      "value": "Костур"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Пайн Пойнт"
+    },
+    {
+      "source": "Play",
+      "value": "Играйте"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Време за игра: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Играч"
+    },
+    {
+      "source": "Pollock",
+      "value": "Минтай"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Мощност: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Натиснете A, когато червената линия е в зелената зона."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Натиснете A, когато червената линия е вътре в зелената зона."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Предишна риба"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Напредвайте още, за да отключите тази стръв."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Продължете напред, за да отключите този прът."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Тиквено семе"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Тих бряг"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "Дъгова пъстърва"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Бърз обсег"
+    },
+    {
+      "source": "Rare",
+      "value": "рядко"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "кефал"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Reef Monarch"
+    },
+    {
+      "source": "Refill",
+      "value": "Допълнете"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Остават: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Задължително:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Награда: +{0} монети"
+    },
+    {
+      "source": "River",
+      "value": "река"
+    },
+    {
+      "source": "River Dace",
+      "value": "река Даце"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "Речен магистър Род"
+    },
+    {
+      "source": "River Worm",
+      "value": "Речен червей"
+    },
+    {
+      "source": "Roach",
+      "value": "Бабушка"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Скалист бряг"
+    },
+    {
+      "source": "Rudd",
+      "value": "червеноперка"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "Сила на звука на SFX"
+    },
+    {
+      "source": "Sailfish",
+      "value": "платноходка"
+    },
+    {
+      "source": "Sardine",
+      "value": "Сардини"
+    },
+    {
+      "source": "Sea",
+      "value": "Море"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "Лаврак"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Въдица Sea Explorer"
+    },
+    {
+      "source": "Seamount",
+      "value": "Подводна планина"
+    },
+    {
+      "source": "Select",
+      "value": "Изберете"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Изберете Примамка"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Изберете въдица"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Изберете ниво"
+    },
+    {
+      "source": "Select a World",
+      "value": "Изберете свят"
+    },
+    {
+      "source": "Sell",
+      "value": "продавам"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Продавам съхранявана риба"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Продайте за +{0} монети"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Продайте съхранявана риба за +{0} монети"
+    },
+    {
+      "source": "Settings",
+      "value": "Настройки"
+    },
+    {
+      "source": "Shop",
+      "value": "Магазин"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Сребърна платика"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Силвър Фолс"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Скипджак"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Малки скариди"
+    },
+    {
+      "source": "Snapper",
+      "value": "Скупер"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Вид: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Spinner Bait"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Стръв за калмари"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Стартерна щанга"
+    },
+    {
+      "source": "Sterlet",
+      "value": "стерляд"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Съхранена риба: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Стачкувайте сега"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Sturgeon King"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Слънчев кей"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Сънсет езеро"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Риба меч"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Примамка за риба меч"
+    },
+    {
+      "source": "Tench",
+      "value": "Лин"
+    },
+    {
+      "source": "The Abyss",
+      "value": "Бездната"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "Рибата избяга"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Приливен риф"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Общо уловени: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Общо риба: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Опитайте отново"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Примамка за риба тон"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Twilight Bank"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Типично тегло: {0}–{1} кг"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Подводно движение"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Стойност: {0} монети"
+    },
+    {
+      "source": "Vibration",
+      "value": "Вибрация"
+    },
+    {
+      "source": "View Fish",
+      "value": "Преглед на риба"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Чакаме да клъвне…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Съдия"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Тегло: {0} кг"
+    },
+    {
+      "source": "White Sucker",
+      "value": "Бяло смукало"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Уилоу Бенд"
+    },
+    {
+      "source": "Works for",
+      "value": "Работи за"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Свят: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "Светове"
+    },
+    {
+      "source": "Worm",
+      "value": "Червей"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Промени света"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "Жълтоперка"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Имате нужда от повече монети за тази пръчка."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Имате нужда от повече монети, за да презаредите тази стръв."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Вашата оборудвана стръв е свършила."
+    },
+    {
+      "source": "Zander",
+      "value": "Зандър"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 вида"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} риба"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlin Bait за риболов на Abyssal Marlin."
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} Свят"
+    },
+    {
+      "source": "{0} coins",
+      "value": "{0} монети"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} оборудван."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} кг макс • Стръв {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} за риболов на {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "‹ Предишен"
+    }
+  ]
+}

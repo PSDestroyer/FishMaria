@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (επίπεδο + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ Τρέχουσα τοποθεσία, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ Tr("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ profile.Discovered(next) +"
+    },
+    {
+      "source": " Fish",
+      "value": "Ψάρια"
+    },
+    {
+      "source": " New Species",
+      "value": "Νέο Είδος"
+    },
+    {
+      "source": " World   ›",
+      "value": "κόσμος ›"
+    },
+    {
+      "source": " coins",
+      "value": "νομίσματα"
+    },
+    {
+      "source": " kg",
+      "value": "κιλά"
+    },
+    {
+      "source": " to unlock.",
+      "value": "για να ξεκλειδώσετε."
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  Παύση"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", Progress.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", Πρόοδος.πιάστηκε) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", πίσω,"
+    },
+    {
+      "source": "-art",
+      "value": "-τέχνη"
+    },
+    {
+      "source": "-chrome",
+      "value": "- χρώμιο"
+    },
+    {
+      "source": "-controls",
+      "value": "- έλεγχοι"
+    },
+    {
+      "source": "-empty",
+      "value": "-άδειο"
+    },
+    {
+      "source": "-focus",
+      "value": "- εστίαση"
+    },
+    {
+      "source": "-lake",
+      "value": "- λίμνη"
+    },
+    {
+      "source": "-location-",
+      "value": "-τοποθεσία-"
+    },
+    {
+      "source": "-locked",
+      "value": "-κλειδωμένο"
+    },
+    {
+      "source": "-logo",
+      "value": "-λογότυπο"
+    },
+    {
+      "source": "-menu-",
+      "value": "-μενού-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-μενού-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-προεπισκόπηση-"
+    },
+    {
+      "source": "-reel",
+      "value": "-καρούλι"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  Επιβεβαίωση"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  Γάντζος    +  Παύση"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  Επιλέξτε"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  Επιλέξτε    B  Πίσω"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  Επιλέξτε    B  Συλλογή"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  Επιλέξτε    B  Επιλογή επιπέδου"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  Επιλέξτε    B  Επιλογή επιπέδου    +  Παύση"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  Επιλέξτε    B  Κόσμοι"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  Προβολή Ψαριών    B  Πίσω"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "Μια ήσυχη λίμνη με γνώριμα ψάρια. Ιδανικό για αρχάριους!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "Μια ήσυχη λίμνη με πολλά γνώριμα ψάρια. Ιδανικό για αρχάριους!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Abyssal Marlin"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "Προσθήκη στη Συλλογή"
+    },
+    {
+      "source": "Adjust",
+      "value": "Προσαρμογή"
+    },
+    {
+      "source": "Albacore",
+      "value": "Albacore"
+    },
+    {
+      "source": "All",
+      "value": "Όλα"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "Ανακαλύφθηκαν και τα 64 είδη"
+    },
+    {
+      "source": "Amberjack",
+      "value": "Amberjack"
+    },
+    {
+      "source": "Anchovy",
+      "value": "Γαύρος"
+    },
+    {
+      "source": "Apply",
+      "value": "Εφαρμόστε"
+    },
+    {
+      "source": "Asp",
+      "value": "Ασπ"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "Σολομός Ατλαντικού"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "Προσελκύει επιλεγμένα είδη."
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "Προσελκύει το Master Fish."
+    },
+    {
+      "source": "Back",
+      "value": "Πίσω"
+    },
+    {
+      "source": "Bait",
+      "value": "Δόλωμα"
+    },
+    {
+      "source": "Barbel",
+      "value": "Μπάρα"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barracuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "Καλύτερο αλιεύμα: {0} κιλά"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "Μεγαλόφθαλμος Τόνος"
+    },
+    {
+      "source": "Black Bream",
+      "value": "Μαύρη τσιπούρα"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "Black Marlin"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "Μπλε Ράφι"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "Ερυθρός τόνος"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Bluegill"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "Bluewater Bay"
+    },
+    {
+      "source": "Bonito",
+      "value": "Παλαμίδα"
+    },
+    {
+      "source": "Bread",
+      "value": "Ψωμί"
+    },
+    {
+      "source": "Bream",
+      "value": "Τσιπούρα"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "Πέστροφα"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "Brown Bullhead"
+    },
+    {
+      "source": "Burbot",
+      "value": "Burbot"
+    },
+    {
+      "source": "Buy",
+      "value": "Αγοράστε"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "Αγοράστε για νομίσματα {0}"
+    },
+    {
+      "source": "Cast Line",
+      "value": "Ρίξε την πετονιά"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "Πετάξτε από την ακτή και εξερευνήστε υφάλους, όρμους και παλίρροιες."
+    },
+    {
+      "source": "Catch ",
+      "value": "Πιάστε"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "Πιάσε ένα ψάρι"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "Πιάστε ένα ψάρι πάνω από {0} kg (καλύτερο {1} kg)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "Πιάστε ψάρια {0} ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "Δόλωμα γατόψαρου"
+    },
+    {
+      "source": "Change World",
+      "value": "Αλλαγή Κόσμου"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "Γατόψαρο καναλιού"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "Επιλέξτε Δόλωμα"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "Επιλέξτε άλλο δόλωμα ή ξαναγεμίστε το απόθεμά σας στο κατάστημα."
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "Επιλέξτε άλλο δόλωμα ή ξαναγεμίστε το απόθεμά σας."
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "Επιλέξτε δόλωμα και ένα καλάμι που ταιριάζει σε αυτήν την τοποθεσία."
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "Επιλέξτε δόλωμα για Roach ή Perch."
+    },
+    {
+      "source": "Chub",
+      "value": "Chub"
+    },
+    {
+      "source": "Cod",
+      "value": "μπακαλιάρος"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "Νομίσματα: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "Συλλογή"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "Η συλλογή ολοκληρώθηκε!"
+    },
+    {
+      "source": "Common",
+      "value": "Κοινή"
+    },
+    {
+      "source": "Common Carp",
+      "value": "Κοινός κυπρίνος"
+    },
+    {
+      "source": "Complete",
+      "value": "Ολοκληρώθηκε"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "Ολοκληρώστε το προηγούμενο επίπεδο για να ξεκλειδώσετε αυτήν την τοποθεσία."
+    },
+    {
+      "source": "Confirm",
+      "value": "Επιβεβαίωση"
+    },
+    {
+      "source": "Continue",
+      "value": "Συνέχεια"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "Έλεγχος: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "Coral Cove"
+    },
+    {
+      "source": "Corn",
+      "value": "καλαμπόκι"
+    },
+    {
+      "source": "Credits",
+      "value": "Πιστώσεις"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "Σταυροειδές κυπρίνος"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "Βαθύ μπλε"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "Deep Channel"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "Δόλωμα βαθιάς θάλασσας"
+    },
+    {
+      "source": "Difficulty",
+      "value": "Δυσκολία"
+    },
+    {
+      "source": "Discover ",
+      "value": "Ανακαλύψτε"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "Ανακαλύψτε κάθε είδος σε"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "Ανακαλύψτε κάθε είδος στο {0} για να ξεκλειδώσετε."
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "Ανακαλύψτε το Master Fish"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "Ανακαλύψτε τα νέα είδη {0} ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "Είδη που ανακαλύφθηκαν:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "Συμβουλές εμφάνισης"
+    },
+    {
+      "source": "Drift Line",
+      "value": "Drift Line"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "Ανθεκτικότητα: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "Εύκολο"
+    },
+    {
+      "source": "Equip",
+      "value": "Εξοπλισμός"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "Εξοπλίστε τη ράβδο"
+    },
+    {
+      "source": "Equipped",
+      "value": "Εξοπλισμένο"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "Γρήγορο νερό, πιο δυνατά ψάρια και νέα είδη για να ανακαλύψετε."
+    },
+    {
+      "source": "Fish Bait",
+      "value": "Δόλωμα ψαριού"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "Συλλογή ψαριών"
+    },
+    {
+      "source": "Fish Details",
+      "value": "Λεπτομέρειες ψαριού"
+    },
+    {
+      "source": "Fish On!",
+      "value": "Τσίμπησε!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "Κομμάτια Ψαριού"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "Καλάμι ψαρέματος"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "Καλάμια ψαρέματος"
+    },
+    {
+      "source": "Flounder",
+      "value": "Χλαμαρίνα"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "Fly Bait"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "Ιπτάμενα Ψάρια"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "Flying Fish Lure"
+    },
+    {
+      "source": "Focus ring",
+      "value": "Δαχτυλίδι εστίασης"
+    },
+    {
+      "source": "Free",
+      "value": "Δωρεάν"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "Τύμπανο γλυκού νερού"
+    },
+    {
+      "source": "Gar",
+      "value": "Γαρ"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "Δόλωμα γιγάντιο γατόψαρο"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "Τσιπούρα με χρυσοκέφαλο"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "Golden Pike"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "Χορτοφάγος κυπρίνος"
+    },
+    {
+      "source": "Grayling",
+      "value": "Grayling"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "Ιδανικό για ντόπια ψάρια."
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "Ιδανικό για μικρά ψάρια λίμνης."
+    },
+    {
+      "source": "Grouper",
+      "value": "Σφυρίδα"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "Βιότοπος: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "Halibut"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "Δόλωμα ιππόγλωσσας"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "Happy Fishing Canvas"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "Harbour Mouth"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "Κατευθυνθείτε σε ανοιχτά νερά αναζητώντας το μεγαλύτερο ψάρι."
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "Δόλωμα βαρέων ψαριών"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "Βαρύ Δέλεαρ"
+    },
+    {
+      "source": "Herring",
+      "value": "Ρέγγα"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "Κράτα πατημένο για να μαζέψεις."
+    },
+    {
+      "source": "Hook",
+      "value": "Γάντζος"
+    },
+    {
+      "source": "Ide",
+      "value": "Ιδ"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "Δόλωμα εντόμων"
+    },
+    {
+      "source": "Keep",
+      "value": "Κρατήστε"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "Διατήρηση • Προσθήκη στη Συλλογή"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "Μην πατήσεις ακόμα."
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "Κήπος Kelp"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "Σκουμπρί"
+    },
+    {
+      "source": "Lake",
+      "value": "Λίμνη"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "Lake Pro Rod"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "Πέστροφα λίμνης"
+    },
+    {
+      "source": "Language",
+      "value": "Γλώσσα"
+    },
+    {
+      "source": "Left / Right",
+      "value": "Αριστερά / Δεξιά"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "Αριστερά / Δεξιά  Προσαρμογή    A  Επιλέξτε    B  Πίσω"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "Θρυλικός Ροντ"
+    },
+    {
+      "source": "Let go!",
+      "value": "Άφησέ το!"
+    },
+    {
+      "source": "Level ",
+      "value": "Επίπεδο"
+    },
+    {
+      "source": "Level Select",
+      "value": "Επιλογή επιπέδου"
+    },
+    {
+      "source": "Level {0}",
+      "value": "Επίπεδο {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "Λίλι Χέιβεν"
+    },
+    {
+      "source": "Live values",
+      "value": "Ζωντανές αξίες"
+    },
+    {
+      "source": "Locked",
+      "value": "Κλειδωμένο"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "Lvl."
+    },
+    {
+      "source": "Mackerel",
+      "value": "Σκουμπρί"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "Δόλωμα σκουμπριού"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "Χάρτης"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "Marlin Bait"
+    },
+    {
+      "source": "Master Fish",
+      "value": "Master Fish"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "Master Fish"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "Κύριο ψάρι πιάστηκε!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "Ανακαλύφθηκε ο Master Fish"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "Master Fish {0} / 3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "Μέγιστο: {0} κιλά"
+    },
+    {
+      "source": "Music Volume",
+      "value": "Τόμος μουσικής"
+    },
+    {
+      "source": "Next Fish",
+      "value": "Επόμενο Ψάρι"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "Επόμενο Ψάρι ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "Καλή ψαριά!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "Χωρίς αποθηκευμένα ψάρια"
+    },
+    {
+      "source": "Normal",
+      "value": "Κανονικό"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "Βόρειος Λούτσος"
+    },
+    {
+      "source": "Now!",
+      "value": "Τώρα!"
+    },
+    {
+      "source": "OFF",
+      "value": "ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ"
+    },
+    {
+      "source": "ON",
+      "value": "ΕΝΕΡΓΟΠΟΙΗΣΗ"
+    },
+    {
+      "source": "Ocean",
+      "value": "Ωκεανός"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "Ocean Pro Rod"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "Ocean Squid"
+    },
+    {
+      "source": "Off",
+      "value": "Απενεργοποίηση"
+    },
+    {
+      "source": "Oh No!",
+      "value": "Ω Όχι!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "Παλιά Γέφυρα"
+    },
+    {
+      "source": "On",
+      "value": "Ενεργό"
+    },
+    {
+      "source": "Open Water",
+      "value": "Ανοιχτό νερό"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "Έξω από το δόλωμα"
+    },
+    {
+      "source": "Owned",
+      "value": "Ιδιοκτήτης"
+    },
+    {
+      "source": "Pause",
+      "value": "Παύση"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "Μενού παύσης"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "Pebble Run"
+    },
+    {
+      "source": "Perch",
+      "value": "Πέρκα"
+    },
+    {
+      "source": "Pine Point",
+      "value": "Pine Point"
+    },
+    {
+      "source": "Play",
+      "value": "Παίξτε"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "Χρόνος παιχνιδιού: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "Παίκτης"
+    },
+    {
+      "source": "Pollock",
+      "value": "Pollock"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "Ισχύς: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "Πατήστε A όταν η κόκκινη γραμμή είναι στην πράσινη ζώνη."
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "Πατήστε A όταν η κόκκινη γραμμή βρίσκεται μέσα στην πράσινη ζώνη."
+    },
+    {
+      "source": "Previous Fish",
+      "value": "Προηγούμενο Ψάρι"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "Προχωρήστε περαιτέρω για να ξεκλειδώσετε αυτό το δόλωμα."
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "Προχωρήστε περαιτέρω για να ξεκλειδώσετε αυτή τη ράβδο."
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "Κολοκυθόσπορος"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "Ήσυχη ακτή"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "Rainbow Trout"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "Γρήγορη πρόσβαση"
+    },
+    {
+      "source": "Rare",
+      "value": "Σπάνιο"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "Μπαρμπούνι"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Reef Monarch"
+    },
+    {
+      "source": "Refill",
+      "value": "Ξαναπλήρωση"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "Απομένει: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "Απαιτείται:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "Ανταμοιβή: +{0} νομίσματα"
+    },
+    {
+      "source": "River",
+      "value": "Ποταμός"
+    },
+    {
+      "source": "River Dace",
+      "value": "River Dace"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "River Master Rod"
+    },
+    {
+      "source": "River Worm",
+      "value": "River Worm"
+    },
+    {
+      "source": "Roach",
+      "value": "Κοκκινοφτέρα"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "Βραχώδης Ακτή"
+    },
+    {
+      "source": "Rudd",
+      "value": "Rudd"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "SFX Volume"
+    },
+    {
+      "source": "Sailfish",
+      "value": "Ιστιοφόρο"
+    },
+    {
+      "source": "Sardine",
+      "value": "Σαρδέλα"
+    },
+    {
+      "source": "Sea",
+      "value": "Θάλασσα"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "Λαβράκι"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "Sea Explorer Rod"
+    },
+    {
+      "source": "Seamount",
+      "value": "Seamount"
+    },
+    {
+      "source": "Select",
+      "value": "Επιλέξτε"
+    },
+    {
+      "source": "Select Bait",
+      "value": "Επιλέξτε Δόλωμα"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "Επιλέξτε καλάμι ψαρέματος"
+    },
+    {
+      "source": "Select a Level",
+      "value": "Επιλέξτε ένα επίπεδο"
+    },
+    {
+      "source": "Select a World",
+      "value": "Επιλέξτε έναν κόσμο"
+    },
+    {
+      "source": "Sell",
+      "value": "Πουλήστε"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "Πουλήστε αποθηκευμένα ψάρια"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "Πουλήστε για κέρματα +{0}"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "Πουλήστε αποθηκευμένα ψάρια για κέρματα +{0}"
+    },
+    {
+      "source": "Settings",
+      "value": "Ρυθμίσεις"
+    },
+    {
+      "source": "Shop",
+      "value": "Κατάστημα"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "Σιπούρα"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "Silver Falls"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Skipjack"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "Μικρές Γαρίδες"
+    },
+    {
+      "source": "Snapper",
+      "value": "Snapper"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "Είδος: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "Spinner Bait"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "Δόλωμα καλαμαριού"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "Ράβδος εκκίνησης"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Sterlet"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "Αποθηκευμένα ψάρια: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "Απεργία τώρα"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "Sturgeon King"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "Sunny Pier"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "Λίμνη ηλιοβασιλέματος"
+    },
+    {
+      "source": "Swordfish",
+      "value": "Ξιφίας"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "Δέλεαρ ξιφίας"
+    },
+    {
+      "source": "Tench",
+      "value": "Tench"
+    },
+    {
+      "source": "The Abyss",
+      "value": "Η Άβυσσος"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "Το ψάρι δραπέτευσε"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "Παλιρροιακός Ύφαλος"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "Σύνολο αλιευμάτων: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "Σύνολο ψαριών: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "Δοκιμάστε ξανά"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "Δέλεαρ τόνου"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "Τράπεζα Λυκόφωτος"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "Τυπικό βάρος: {0}–{1} kg"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "Υποβρύχια κίνηση"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "Αξία: νομίσματα {0}"
+    },
+    {
+      "source": "Vibration",
+      "value": "Δόνηση"
+    },
+    {
+      "source": "View Fish",
+      "value": "Προβολή Ψαριών"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "Περιμένουμε να τσιμπήσει…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Walleye"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "Βάρος: {0} kg"
+    },
+    {
+      "source": "White Sucker",
+      "value": "White Sucker"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "Willow Bend"
+    },
+    {
+      "source": "Works for",
+      "value": "Λειτουργεί για"
+    },
+    {
+      "source": "World: {0}",
+      "value": "Κόσμος: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "Κόσμοι"
+    },
+    {
+      "source": "Worm",
+      "value": "Σκουλήκι"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  Αλλαγή Κόσμου"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "Κιτρινόπτερο"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "Χρειάζεστε περισσότερα νομίσματα για αυτή τη ράβδο."
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "Χρειάζεστε περισσότερα νομίσματα για να ξαναγεμίσετε αυτό το δόλωμα."
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "Το εξοπλισμένο σας δόλωμα έχει τελειώσει."
+    },
+    {
+      "source": "Zander",
+      "value": "Ζάντερ"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 είδη"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} ψάρι"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlin Δόλωμα για να ψαρέψεις το Abyssal Marlin."
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} Κόσμος"
+    },
+    {
+      "source": "{0} coins",
+      "value": "Κέρματα {0}"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "{0} εξοπλισμένο."
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} kg max • Δόλωμα {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} το {1} για ψάρεμα στο {2}."
+    },
+    {
+      "source": "‹  Previous",
+      "value": "‹ Προηγούμενο"
+    }
+  ]
+}

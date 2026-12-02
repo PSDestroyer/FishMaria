@@ -1,0 +1,1256 @@
+{
+  "entries": [
+    {
+      "source": " + (level + 1) + ",
+      "value": "+ (ระดับ + 1) +"
+    },
+    {
+      "source": " + CurrentLocation, 34, ",
+      "value": "+ ตำแหน่งปัจจุบัน, 34,"
+    },
+    {
+      "source": " + Tr(",
+      "value": "+ ต("
+    },
+    {
+      "source": " + profile.Discovered(next) + ",
+      "value": "+ โปรไฟล์ค้นพบ(ถัดไป)"
+    },
+    {
+      "source": " Fish",
+      "value": "ปลา"
+    },
+    {
+      "source": " New Species",
+      "value": "สายพันธุ์ใหม่"
+    },
+    {
+      "source": " World   ›",
+      "value": "โลก ›"
+    },
+    {
+      "source": " coins",
+      "value": "เหรียญ"
+    },
+    {
+      "source": " kg",
+      "value": "กก"
+    },
+    {
+      "source": " to unlock.",
+      "value": "เพื่อปลดล็อค"
+    },
+    {
+      "source": "+  Pause",
+      "value": "+  หยุดชั่วคราว"
+    },
+    {
+      "source": ", Progress.best.ToString(",
+      "value": ", ความคืบหน้า.best.ToString("
+    },
+    {
+      "source": ", Progress.caught) + ",
+      "value": ", ความคืบหน้าจับ) +"
+    },
+    {
+      "source": ", back, ",
+      "value": ", กลับ,"
+    },
+    {
+      "source": "-art",
+      "value": "-ศิลปะ"
+    },
+    {
+      "source": "-chrome",
+      "value": "-โครเมียม"
+    },
+    {
+      "source": "-controls",
+      "value": "-ควบคุม"
+    },
+    {
+      "source": "-empty",
+      "value": "-ว่างเปล่า"
+    },
+    {
+      "source": "-focus",
+      "value": "-โฟกัส"
+    },
+    {
+      "source": "-lake",
+      "value": "-ทะเลสาบ"
+    },
+    {
+      "source": "-location-",
+      "value": "-สถานที่-"
+    },
+    {
+      "source": "-locked",
+      "value": "-ล็อค"
+    },
+    {
+      "source": "-logo",
+      "value": "-โลโก้"
+    },
+    {
+      "source": "-menu-",
+      "value": "-เมนู-"
+    },
+    {
+      "source": "-menu-0",
+      "value": "-เมนู-0"
+    },
+    {
+      "source": "-preview-",
+      "value": "-ดูตัวอย่าง-"
+    },
+    {
+      "source": "-reel",
+      "value": "-รีล"
+    },
+    {
+      "source": "A  Confirm",
+      "value": "A  ยืนยัน"
+    },
+    {
+      "source": "A  Hook    +  Pause",
+      "value": "A  ตะขอ    +  หยุดชั่วคราว"
+    },
+    {
+      "source": "A  Select",
+      "value": "A  เลือก"
+    },
+    {
+      "source": "A  Select    B  Back",
+      "value": "A  เลือก    B  กลับ"
+    },
+    {
+      "source": "A  Select    B  Collection",
+      "value": "A  เลือก    B  คอลเลกชัน"
+    },
+    {
+      "source": "A  Select    B  Level Select",
+      "value": "A  เลือก    B  เลือกระดับ"
+    },
+    {
+      "source": "A  Select    B  Level Select    +  Pause",
+      "value": "A  เลือก    B  เลือกระดับ    +  หยุดชั่วคราว"
+    },
+    {
+      "source": "A  Select    B  Worlds",
+      "value": "A  เลือก    B  โลก"
+    },
+    {
+      "source": "A  View Fish    B  Back",
+      "value": "A  ดูปลา    B  กลับ"
+    },
+    {
+      "source": "A peaceful lake with familiar fish. Perfect for beginners!",
+      "value": "ทะเลสาบอันเงียบสงบพร้อมปลาที่คุ้นเคย เหมาะสำหรับผู้เริ่มต้น!"
+    },
+    {
+      "source": "A peaceful lake with many familiar fish.\nPerfect for beginners!",
+      "value": "ทะเลสาบอันเงียบสงบพร้อมปลาที่คุ้นเคยมากมาย เหมาะสำหรับผู้เริ่มต้น!"
+    },
+    {
+      "source": "Abyssal Marlin",
+      "value": "Abyssal Marlin"
+    },
+    {
+      "source": "Add to Collection",
+      "value": "เพิ่มไปยังคอลเลกชัน"
+    },
+    {
+      "source": "Adjust",
+      "value": "ปรับ"
+    },
+    {
+      "source": "Albacore",
+      "value": "อัลบาคอร์"
+    },
+    {
+      "source": "All",
+      "value": "ทั้งหมด"
+    },
+    {
+      "source": "All 64 species discovered",
+      "value": "ค้นพบทั้งหมด 64 ชนิด"
+    },
+    {
+      "source": "Amberjack",
+      "value": "อำพันแจ็ก"
+    },
+    {
+      "source": "Anchovy",
+      "value": "แอนโชวี่"
+    },
+    {
+      "source": "Apply",
+      "value": "สมัคร"
+    },
+    {
+      "source": "Asp",
+      "value": "Asp"
+    },
+    {
+      "source": "Atlantic Salmon",
+      "value": "ปลาแซลมอนแอตแลนติก"
+    },
+    {
+      "source": "Attracts select species.",
+      "value": "ดึงดูดสายพันธุ์ที่เลือก"
+    },
+    {
+      "source": "Attracts the Master Fish.",
+      "value": "ดึงดูดมาสเตอร์ฟิช"
+    },
+    {
+      "source": "Back",
+      "value": "กลับ"
+    },
+    {
+      "source": "Bait",
+      "value": "เหยื่อ"
+    },
+    {
+      "source": "Barbel",
+      "value": "ปลาบาร์เบล"
+    },
+    {
+      "source": "Barracuda",
+      "value": "Barracuda"
+    },
+    {
+      "source": "Best catch: {0} kg",
+      "value": "จับได้ดีที่สุด: {0} กก"
+    },
+    {
+      "source": "Bigeye Tuna",
+      "value": "ปลาทูน่าตาโต"
+    },
+    {
+      "source": "Black Bream",
+      "value": "ทรายแดงดำ"
+    },
+    {
+      "source": "Black Marlin",
+      "value": "มาร์ลินดำ"
+    },
+    {
+      "source": "Blue Shelf",
+      "value": "ชั้นวางสีฟ้า"
+    },
+    {
+      "source": "Bluefin Tuna",
+      "value": "ปลาทูน่าครีบน้ำเงิน"
+    },
+    {
+      "source": "Bluegill",
+      "value": "Bluegill"
+    },
+    {
+      "source": "Bluewater Bay",
+      "value": "อ่าวบลูวอเตอร์"
+    },
+    {
+      "source": "Bonito",
+      "value": "โบนิโต"
+    },
+    {
+      "source": "Bread",
+      "value": "ขนมปัง"
+    },
+    {
+      "source": "Bream",
+      "value": "ทรายแดง"
+    },
+    {
+      "source": "Brook Trout",
+      "value": "บรูคเทราต์"
+    },
+    {
+      "source": "Brown Bullhead",
+      "value": "หัวกระทิงสีน้ำตาล"
+    },
+    {
+      "source": "Burbot",
+      "value": "Burbot"
+    },
+    {
+      "source": "Buy",
+      "value": "ซื้อ"
+    },
+    {
+      "source": "Buy for {0} coins",
+      "value": "รับซื้อเหรียญ {0}"
+    },
+    {
+      "source": "Cast Line",
+      "value": "เหวี่ยงเบ็ด"
+    },
+    {
+      "source": "Cast off the coast and explore reefs, coves and tides.",
+      "value": "ออกไปนอกชายฝั่งและสำรวจแนวปะการัง อ่าว และกระแสน้ำ"
+    },
+    {
+      "source": "Catch ",
+      "value": "จับ"
+    },
+    {
+      "source": "Catch a Fish over ",
+      "value": "จับปลามากกว่า"
+    },
+    {
+      "source": "Catch a fish over {0} kg (best {1} kg)",
+      "value": "จับปลาได้เกิน {0} กก. (ดีที่สุด {1} กก.)"
+    },
+    {
+      "source": "Catch {0} fish ({1})",
+      "value": "จับปลา {0} ({1})"
+    },
+    {
+      "source": "Catfish Bait",
+      "value": "เหยื่อปลาดุก"
+    },
+    {
+      "source": "Change World",
+      "value": "เปลี่ยนโลก"
+    },
+    {
+      "source": "Channel Catfish",
+      "value": "ปลาดุกแชนแนล"
+    },
+    {
+      "source": "Choose Bait",
+      "value": "เลือกเหยื่อ"
+    },
+    {
+      "source": "Choose another bait or refill your stock in the shop.",
+      "value": "เลือกเหยื่ออื่นหรือเติมสต็อกของคุณในร้าน"
+    },
+    {
+      "source": "Choose another bait or refill your stock.",
+      "value": "เลือกเหยื่ออื่นหรือเติมสต็อกของคุณ"
+    },
+    {
+      "source": "Choose bait and a rod suited to this location.",
+      "value": "เลือกเหยื่อและคันให้เหมาะกับสถานที่นี้"
+    },
+    {
+      "source": "Choose bait for Roach or Perch.",
+      "value": "เลือกเหยื่อสำหรับแมลงสาบหรือคอน"
+    },
+    {
+      "source": "Chub",
+      "value": "ปลาน้ำจืด"
+    },
+    {
+      "source": "Cod",
+      "value": "ปลาค็อด"
+    },
+    {
+      "source": "Coins: {0}",
+      "value": "เหรียญ: {0}"
+    },
+    {
+      "source": "Collection",
+      "value": "คอลเลกชัน"
+    },
+    {
+      "source": "Collection Complete!",
+      "value": "คอลเลกชันเสร็จสมบูรณ์!"
+    },
+    {
+      "source": "Common",
+      "value": "ทั่วไป"
+    },
+    {
+      "source": "Common Carp",
+      "value": "ปลาคาร์พทั่วไป"
+    },
+    {
+      "source": "Complete",
+      "value": "เสร็จสมบูรณ์"
+    },
+    {
+      "source": "Complete the previous level to unlock this location.",
+      "value": "ผ่านด่านก่อนหน้าเพื่อปลดล็อคตำแหน่งนี้"
+    },
+    {
+      "source": "Confirm",
+      "value": "ยืนยัน"
+    },
+    {
+      "source": "Continue",
+      "value": "ดำเนินการต่อ"
+    },
+    {
+      "source": "Control: {0} / 6",
+      "value": "ควบคุม: {0} / 6"
+    },
+    {
+      "source": "Coral Cove",
+      "value": "คอรัลโคฟ"
+    },
+    {
+      "source": "Corn",
+      "value": "ข้าวโพด"
+    },
+    {
+      "source": "Credits",
+      "value": "เครดิต"
+    },
+    {
+      "source": "Crucian Carp",
+      "value": "Crucian Carp"
+    },
+    {
+      "source": "Deep Blue",
+      "value": "ดีพบลู"
+    },
+    {
+      "source": "Deep Channel",
+      "value": "ช่องลึก"
+    },
+    {
+      "source": "Deep Sea Bait",
+      "value": "เหยื่อทะเลน้ำลึก"
+    },
+    {
+      "source": "Difficulty",
+      "value": "ความยาก"
+    },
+    {
+      "source": "Discover ",
+      "value": "ค้นพบ"
+    },
+    {
+      "source": "Discover every species in ",
+      "value": "ค้นพบทุกสายพันธุ์ใน"
+    },
+    {
+      "source": "Discover every species in {0} to unlock.",
+      "value": "ค้นพบทุกสายพันธุ์ใน {0} เพื่อปลดล็อค"
+    },
+    {
+      "source": "Discover the Master Fish",
+      "value": "ค้นพบมาสเตอร์ฟิช"
+    },
+    {
+      "source": "Discover {0} new species ({1})",
+      "value": "ค้นพบ {0} สายพันธุ์ใหม่ ({1})"
+    },
+    {
+      "source": "Discovered species:   ",
+      "value": "สายพันธุ์ที่ค้นพบ:"
+    },
+    {
+      "source": "Display Hints",
+      "value": "แสดงคำแนะนำ"
+    },
+    {
+      "source": "Drift Line",
+      "value": "เส้นดริฟท์"
+    },
+    {
+      "source": "Durability: {0} / 6",
+      "value": "ความทนทาน: {0} / 6"
+    },
+    {
+      "source": "Easy",
+      "value": "ง่าย"
+    },
+    {
+      "source": "Equip",
+      "value": "อุปกรณ์"
+    },
+    {
+      "source": "Equip Rod",
+      "value": "ติดตั้งร็อด"
+    },
+    {
+      "source": "Equipped",
+      "value": "พร้อมอุปกรณ์"
+    },
+    {
+      "source": "Fast water, stronger fish, and new species to discover.",
+      "value": "น้ำที่เร็ว ปลาที่แข็งแกร่งกว่า และสายพันธุ์ใหม่ๆ ที่จะค้นพบ"
+    },
+    {
+      "source": "Fish Bait",
+      "value": "เหยื่อปลา"
+    },
+    {
+      "source": "Fish Collection",
+      "value": "คอลเลกชันปลา"
+    },
+    {
+      "source": "Fish Details",
+      "value": "รายละเอียดปลา"
+    },
+    {
+      "source": "Fish On!",
+      "value": "ปลาติดเบ็ดแล้ว!"
+    },
+    {
+      "source": "Fish Pieces",
+      "value": "ชิ้นปลา"
+    },
+    {
+      "source": "Fishing Rod",
+      "value": "คันเบ็ด"
+    },
+    {
+      "source": "Fishing Rods",
+      "value": "คันเบ็ด"
+    },
+    {
+      "source": "Flounder",
+      "value": "ปลาลิ้นหมา"
+    },
+    {
+      "source": "Fly Bait",
+      "value": "เหยื่อบิน"
+    },
+    {
+      "source": "Flying Fish",
+      "value": "ปลาบิน"
+    },
+    {
+      "source": "Flying Fish Lure",
+      "value": "เหยื่อปลาบิน"
+    },
+    {
+      "source": "Focus ring",
+      "value": "วงแหวนปรับโฟกัส"
+    },
+    {
+      "source": "Free",
+      "value": "ฟรี"
+    },
+    {
+      "source": "Freshwater Drum",
+      "value": "ปลาน้ำจืด"
+    },
+    {
+      "source": "Gar",
+      "value": "Gar"
+    },
+    {
+      "source": "Giant Catfish Bait",
+      "value": "เหยื่อปลาดุกยักษ์"
+    },
+    {
+      "source": "Gilt-head Bream",
+      "value": "ปลาทรายแดงหัวทอง"
+    },
+    {
+      "source": "Golden Pike",
+      "value": "หอกทอง"
+    },
+    {
+      "source": "Grass Carp",
+      "value": "ปลาคาร์พหญ้า"
+    },
+    {
+      "source": "Grayling",
+      "value": "เกรย์ลิง"
+    },
+    {
+      "source": "Great for local fish.",
+      "value": "เหมาะสำหรับปลาท้องถิ่น"
+    },
+    {
+      "source": "Great for small lake fish.",
+      "value": "เหมาะสำหรับปลาทะเลสาบขนาดเล็ก"
+    },
+    {
+      "source": "Grouper",
+      "value": "ปลาเก๋า"
+    },
+    {
+      "source": "Habitat: {0}",
+      "value": "ที่อยู่อาศัย: {0}"
+    },
+    {
+      "source": "Halibut",
+      "value": "ฮาลิบัต"
+    },
+    {
+      "source": "Halibut Bait",
+      "value": "เหยื่อปลาฮาลิบัต"
+    },
+    {
+      "source": "Happy Fishing Canvas",
+      "value": "ผ้าใบตกปลาแห่งความสุข"
+    },
+    {
+      "source": "Harbor Mouth",
+      "value": "ปากอ่าว"
+    },
+    {
+      "source": "Head into open water in search of the largest fish.",
+      "value": "มุ่งหน้าสู่แหล่งน้ำเปิดเพื่อค้นหาปลาที่ใหญ่ที่สุด"
+    },
+    {
+      "source": "Heavy Fish Bait",
+      "value": "เหยื่อปลาหนัก"
+    },
+    {
+      "source": "Heavy Lure",
+      "value": "ล่อหนัก"
+    },
+    {
+      "source": "Herring",
+      "value": "แฮร์ริ่ง"
+    },
+    {
+      "source": "Hold to reel.",
+      "value": "กดค้างเพื่อเก็บสาย"
+    },
+    {
+      "source": "Hook",
+      "value": "ตะขอ"
+    },
+    {
+      "source": "Ide",
+      "value": "ไอดี"
+    },
+    {
+      "source": "Insect Bait",
+      "value": "เหยื่อแมลง"
+    },
+    {
+      "source": "Keep",
+      "value": "เก็บ"
+    },
+    {
+      "source": "Keep  •  Add to Collection",
+      "value": "เก็บ • เพิ่มเข้าคอลเลกชัน"
+    },
+    {
+      "source": "Keep it released.",
+      "value": "อย่าเพิ่งกด"
+    },
+    {
+      "source": "Kelp Garden",
+      "value": "สวนสาหร่ายทะเล"
+    },
+    {
+      "source": "King Mackerel",
+      "value": "ปลาแมคเคอเรล"
+    },
+    {
+      "source": "Lake",
+      "value": "ทะเลสาบ"
+    },
+    {
+      "source": "Lake Pro Rod",
+      "value": "เลคโปรร็อด"
+    },
+    {
+      "source": "Lake Trout",
+      "value": "ทะเลสาบเทราท์"
+    },
+    {
+      "source": "Language",
+      "value": "ภาษา"
+    },
+    {
+      "source": "Left / Right",
+      "value": "ซ้าย / ขวา"
+    },
+    {
+      "source": "Left / Right  Adjust    A  Select    B  Back",
+      "value": "ซ้าย / ขวา  ปรับ    A  เลือก    B  กลับ"
+    },
+    {
+      "source": "Legendary Rod",
+      "value": "ร็อดในตำนาน"
+    },
+    {
+      "source": "Let go!",
+      "value": "ปล่อยปุ่ม!"
+    },
+    {
+      "source": "Level ",
+      "value": "ระดับ"
+    },
+    {
+      "source": "Level Select",
+      "value": "เลือกระดับ"
+    },
+    {
+      "source": "Level {0}",
+      "value": "ระดับ {0}"
+    },
+    {
+      "source": "Lily Haven",
+      "value": "ลิลลี่ ฮาเว่น"
+    },
+    {
+      "source": "Live values",
+      "value": "ค่านิยมสด"
+    },
+    {
+      "source": "Locked",
+      "value": "ล็อคแล้ว"
+    },
+    {
+      "source": "Lvl. ",
+      "value": "เลเวล"
+    },
+    {
+      "source": "Mackerel",
+      "value": "ปลาแมคเคอเรล"
+    },
+    {
+      "source": "Mackerel Bait",
+      "value": "เหยื่อปลาทู"
+    },
+    {
+      "source": "Mahi-Mahi",
+      "value": "Mahi-Mahi"
+    },
+    {
+      "source": "Map",
+      "value": "แผนที่"
+    },
+    {
+      "source": "Marlin Bait",
+      "value": "เหยื่อมาร์ลิน"
+    },
+    {
+      "source": "Master Fish",
+      "value": "อาจารย์ปลา"
+    },
+    {
+      "source": "Master Fish  ",
+      "value": "อาจารย์ปลา"
+    },
+    {
+      "source": "Master Fish Caught!",
+      "value": "จับปลามาสเตอร์ได้แล้ว!"
+    },
+    {
+      "source": "Master Fish discovered",
+      "value": "มาสเตอร์ฟิชค้นพบ"
+    },
+    {
+      "source": "Master Fish {0} / 3",
+      "value": "มาสเตอร์ฟิช {0} /3"
+    },
+    {
+      "source": "Maximum: {0} kg",
+      "value": "สูงสุด: {0} กก"
+    },
+    {
+      "source": "Music Volume",
+      "value": "ระดับเสียงเพลง"
+    },
+    {
+      "source": "Next Fish",
+      "value": "ปลาตัวต่อไป"
+    },
+    {
+      "source": "Next Fish  ›",
+      "value": "ปลาตัวต่อไป ›"
+    },
+    {
+      "source": "Nice Catch!",
+      "value": "จับได้สวย!"
+    },
+    {
+      "source": "No Stored Fish",
+      "value": "ไม่มีปลาเก็บไว้"
+    },
+    {
+      "source": "Normal",
+      "value": "ปกติ"
+    },
+    {
+      "source": "Northern Pike",
+      "value": "หอกเหนือ"
+    },
+    {
+      "source": "Now!",
+      "value": "ตอนนี้!"
+    },
+    {
+      "source": "OFF",
+      "value": "ปิด"
+    },
+    {
+      "source": "ON",
+      "value": "เปิด"
+    },
+    {
+      "source": "Ocean",
+      "value": "มหาสมุทร"
+    },
+    {
+      "source": "Ocean Pro Rod",
+      "value": "โอเชี่ยน โปร ร็อด"
+    },
+    {
+      "source": "Ocean Squid",
+      "value": "ปลาหมึกทะเล"
+    },
+    {
+      "source": "Off",
+      "value": "ปิด"
+    },
+    {
+      "source": "Oh No!",
+      "value": "โอ้ไม่!"
+    },
+    {
+      "source": "Old Bridge",
+      "value": "สะพานเก่า"
+    },
+    {
+      "source": "On",
+      "value": "เปิด"
+    },
+    {
+      "source": "Open Water",
+      "value": "เปิดน้ำ"
+    },
+    {
+      "source": "Out of Bait",
+      "value": "ออกจากเหยื่อ"
+    },
+    {
+      "source": "Owned",
+      "value": "เป็นเจ้าของ"
+    },
+    {
+      "source": "Pause",
+      "value": "หยุดชั่วคราว"
+    },
+    {
+      "source": "Pause Menu",
+      "value": "เมนูหยุดชั่วคราว"
+    },
+    {
+      "source": "Pebble Run",
+      "value": "กรวดรัน"
+    },
+    {
+      "source": "Perch",
+      "value": "ปลาคอน"
+    },
+    {
+      "source": "Pine Point",
+      "value": "ไพน์พอยต์"
+    },
+    {
+      "source": "Play",
+      "value": "เล่น"
+    },
+    {
+      "source": "Play time: {0}",
+      "value": "เวลาเล่น: {0}"
+    },
+    {
+      "source": "Player",
+      "value": "ผู้เล่น"
+    },
+    {
+      "source": "Pollock",
+      "value": "พอลล็อค"
+    },
+    {
+      "source": "Power: {0} / 6",
+      "value": "พาวเวอร์: {0} / 6"
+    },
+    {
+      "source": "Press A when the red line is in the green zone.",
+      "value": "กด A เมื่อเส้นสีแดงอยู่ในโซนสีเขียว"
+    },
+    {
+      "source": "Press A when the red line is inside the green zone.",
+      "value": "กด A เมื่อเส้นสีแดงอยู่ในโซนสีเขียว"
+    },
+    {
+      "source": "Previous Fish",
+      "value": "ปลาก่อนหน้า"
+    },
+    {
+      "source": "Progress further to unlock this bait.",
+      "value": "ก้าวหน้าต่อไปเพื่อปลดล็อคเหยื่อนี้"
+    },
+    {
+      "source": "Progress further to unlock this rod.",
+      "value": "ก้าวหน้าต่อไปเพื่อปลดล็อคคันนี้"
+    },
+    {
+      "source": "Pumpkinseed",
+      "value": "เมล็ดฟักทอง"
+    },
+    {
+      "source": "Quiet Shore",
+      "value": "ชายฝั่งอันเงียบสงบ"
+    },
+    {
+      "source": "Rainbow Trout",
+      "value": "เรนโบว์เทราต์"
+    },
+    {
+      "source": "Rapid Reach",
+      "value": "การเข้าถึงอย่างรวดเร็ว"
+    },
+    {
+      "source": "Rare",
+      "value": "หายาก"
+    },
+    {
+      "source": "Red Mullet",
+      "value": "ปลากระบอกแดง"
+    },
+    {
+      "source": "Reef Monarch",
+      "value": "Reef Monarch"
+    },
+    {
+      "source": "Refill",
+      "value": "เติมเงิน"
+    },
+    {
+      "source": "Remaining: {0}/10",
+      "value": "ที่เหลืออยู่: {0}/10"
+    },
+    {
+      "source": "Required: ",
+      "value": "จำเป็น:"
+    },
+    {
+      "source": "Reward: +{0} coins",
+      "value": "รางวัล: +{0} เหรียญ"
+    },
+    {
+      "source": "River",
+      "value": "แม่น้ำ"
+    },
+    {
+      "source": "River Dace",
+      "value": "ริเวอร์เดซ"
+    },
+    {
+      "source": "River Master Rod",
+      "value": "ริเวอร์มาสเตอร์ร็อด"
+    },
+    {
+      "source": "River Worm",
+      "value": "หนอนแม่น้ำ"
+    },
+    {
+      "source": "Roach",
+      "value": "ปลาโรช"
+    },
+    {
+      "source": "Rocky Coast",
+      "value": "ชายฝั่งร็อคกี้"
+    },
+    {
+      "source": "Rudd",
+      "value": "รัดด์"
+    },
+    {
+      "source": "SFX Volume",
+      "value": "ปริมาณ SFX"
+    },
+    {
+      "source": "Sailfish",
+      "value": "ปลาเซลฟิช"
+    },
+    {
+      "source": "Sardine",
+      "value": "ปลาซาร์ดีน"
+    },
+    {
+      "source": "Sea",
+      "value": "ทะเล"
+    },
+    {
+      "source": "Sea Bass",
+      "value": "ปลากะพงขาว"
+    },
+    {
+      "source": "Sea Explorer Rod",
+      "value": "คันเบ็ดนักสำรวจทะเล"
+    },
+    {
+      "source": "Seamount",
+      "value": "ซีเมาท์"
+    },
+    {
+      "source": "Select",
+      "value": "เลือก"
+    },
+    {
+      "source": "Select Bait",
+      "value": "เลือกเหยื่อ"
+    },
+    {
+      "source": "Select Fishing Rod",
+      "value": "เลือกเบ็ดตกปลา"
+    },
+    {
+      "source": "Select a Level",
+      "value": "เลือกระดับ"
+    },
+    {
+      "source": "Select a World",
+      "value": "เลือกโลก"
+    },
+    {
+      "source": "Sell",
+      "value": "ขาย"
+    },
+    {
+      "source": "Sell Stored Fish",
+      "value": "ขายปลาที่เก็บไว้"
+    },
+    {
+      "source": "Sell for +{0} coins",
+      "value": "ขายในราคา +{0} เหรียญ"
+    },
+    {
+      "source": "Sell stored fish for +{0} coins",
+      "value": "ขายปลาที่เก็บไว้ในราคา +{0} เหรียญ"
+    },
+    {
+      "source": "Settings",
+      "value": "การตั้งค่า"
+    },
+    {
+      "source": "Shop",
+      "value": "ร้านค้า"
+    },
+    {
+      "source": "Silver Bream",
+      "value": "ทรายแดงสีเงิน"
+    },
+    {
+      "source": "Silver Falls",
+      "value": "น้ำตกซิลเวอร์"
+    },
+    {
+      "source": "Skipjack",
+      "value": "Skipjack"
+    },
+    {
+      "source": "Small Shrimp",
+      "value": "กุ้งตัวเล็ก"
+    },
+    {
+      "source": "Snapper",
+      "value": "ปลากะพง"
+    },
+    {
+      "source": "Species: {0} / 64",
+      "value": "ชนิด: {0} / 64"
+    },
+    {
+      "source": "Spinner Bait",
+      "value": "เหยื่อปินเนอร์"
+    },
+    {
+      "source": "Squid Bait",
+      "value": "เหยื่อปลาหมึก"
+    },
+    {
+      "source": "Starter Rod",
+      "value": "คันสตาร์ท"
+    },
+    {
+      "source": "Sterlet",
+      "value": "Sterlet"
+    },
+    {
+      "source": "Stored fish: {0}",
+      "value": "ปลาที่เก็บไว้: {0}"
+    },
+    {
+      "source": "Strike now",
+      "value": "โจมตีตอนนี้"
+    },
+    {
+      "source": "Sturgeon King",
+      "value": "สเตอร์เจียนคิง"
+    },
+    {
+      "source": "Sunny Pier",
+      "value": "ท่าเรือซันนี่"
+    },
+    {
+      "source": "Sunset Lake",
+      "value": "ทะเลสาบพระอาทิตย์ตก"
+    },
+    {
+      "source": "Swordfish",
+      "value": "ปลานาก"
+    },
+    {
+      "source": "Swordfish Lure",
+      "value": "เหยื่อล่อปลานาก"
+    },
+    {
+      "source": "Tench",
+      "value": "Tench"
+    },
+    {
+      "source": "The Abyss",
+      "value": "เหว"
+    },
+    {
+      "source": "The Fish Escaped",
+      "value": "ปลาหนี"
+    },
+    {
+      "source": "Tidal Reef",
+      "value": "แนวปะการังน้ำขึ้นน้ำลง"
+    },
+    {
+      "source": "Total caught: {0}",
+      "value": "จับได้ทั้งหมด: {0}"
+    },
+    {
+      "source": "Total fish: {0}",
+      "value": "ปลาทั้งหมด: {0}"
+    },
+    {
+      "source": "Try Again",
+      "value": "ลองอีกครั้ง"
+    },
+    {
+      "source": "Tuna Lure",
+      "value": "ทูน่าล่อ"
+    },
+    {
+      "source": "Twilight Bank",
+      "value": "ธนาคารทไวไลท์"
+    },
+    {
+      "source": "Typical weight: {0}–{1} kg",
+      "value": "น้ำหนักโดยทั่วไป: {0}–{1} กก"
+    },
+    {
+      "source": "Underwater movement",
+      "value": "การเคลื่อนไหวใต้น้ำ"
+    },
+    {
+      "source": "Value: {0} coins",
+      "value": "มูลค่า: เหรียญ {0}"
+    },
+    {
+      "source": "Vibration",
+      "value": "การสั่นสะเทือน"
+    },
+    {
+      "source": "View Fish",
+      "value": "ดูปลา"
+    },
+    {
+      "source": "Wahoo",
+      "value": "Wahoo"
+    },
+    {
+      "source": "Waiting for a bite…",
+      "value": "รอปลากินเหยื่อ…"
+    },
+    {
+      "source": "Walleye",
+      "value": "Walleye"
+    },
+    {
+      "source": "Weight: {0} kg",
+      "value": "น้ำหนัก: {0} กก"
+    },
+    {
+      "source": "White Sucker",
+      "value": "White Sucker"
+    },
+    {
+      "source": "Willow Bend",
+      "value": "วิลโลว์ เบนด์"
+    },
+    {
+      "source": "Works for",
+      "value": "ทำงานเพื่อ"
+    },
+    {
+      "source": "World: {0}",
+      "value": "โลก: {0}"
+    },
+    {
+      "source": "Worlds",
+      "value": "โลก"
+    },
+    {
+      "source": "Worm",
+      "value": "หนอน"
+    },
+    {
+      "source": "X  Change World",
+      "value": "X  เปลี่ยนโลก"
+    },
+    {
+      "source": "Yellowfin",
+      "value": "ครีบเหลือง"
+    },
+    {
+      "source": "You need more coins for this rod.",
+      "value": "คุณต้องมีเหรียญเพิ่มสำหรับคันนี้"
+    },
+    {
+      "source": "You need more coins to refill this bait.",
+      "value": "คุณต้องมีเหรียญเพิ่มเพื่อเติมเหยื่อนี้"
+    },
+    {
+      "source": "Your equipped bait has run out.",
+      "value": "เหยื่อที่คุณติดตั้งไว้หมดแล้ว"
+    },
+    {
+      "source": "Zander",
+      "value": "แซนเดอร์"
+    },
+    {
+      "source": "{0} / 16 species",
+      "value": "{0} / 16 ชนิด"
+    },
+    {
+      "source": "{0} / {1} fish",
+      "value": "{0} / {1} ปลา"
+    },
+    {
+      "source": "{0} Marlin Bait to fish for the Abyssal Marlin.",
+      "value": "{0} Marlin เหยื่อตกปลาสำหรับ Abyssal Marlin"
+    },
+    {
+      "source": "{0} World",
+      "value": "{0} เวิลด์"
+    },
+    {
+      "source": "{0} coins",
+      "value": "เหรียญ {0}"
+    },
+    {
+      "source": "{0} equipped.",
+      "value": "ติดตั้ง {0} แล้ว"
+    },
+    {
+      "source": "{0} kg max  •  Bait {1}/10",
+      "value": "{0} กก. สูงสุด • เหยื่อ {1}/10"
+    },
+    {
+      "source": "{0} the {1} to fish at {2}.",
+      "value": "{0} {1} ไปตกปลาที่ {2}"
+    },
+    {
+      "source": "‹  Previous",
+      "value": "<  ก่อนหน้า"
+    }
+  ]
+}
